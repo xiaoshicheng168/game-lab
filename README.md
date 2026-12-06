@@ -11,7 +11,7 @@
 | `Guandan-Lab/` | 掼蛋：规则入门（6 节）、从 2 打到过 A 的完整场次（升级/进贡/抗贡）、会解释理由的 AI、复盘与导出 |
 | `Poker-Lab-handoff/` | 德州各轮任务书与评审说明（TASK.md / TASK-FIX.md / REVIEW-BRIEF.md） |
 | `Guandan-Lab-handoff/` | 掼蛋各轮任务书 |
-| `site-publish/` | 公网静态包（单文件打包产物，入口 `index.html`） |
+| `docs/` | 公网静态包（单文件打包产物，入口 `index.html`；GitHub Pages 从该目录发布） |
 | `tools/bundle_site.py` | 把 ES 模块打包成单文件静态站点 |
 
 ## 本地运行
@@ -47,4 +47,14 @@ python3 tests/check-files.py # 静态检查
 
 ## 公网版本
 
-<https://42-static-website-interactive-web-9ayzx3mgfe.openbot.site>
+- GitHub Pages：<https://xiaoshicheng168.github.io/game-lab/>（源头 `docs/`，更新后约 1 分钟生效）
+- OpenBot 托管（备用）：<https://42-static-website-interactive-web-9ayzx3mgfe.openbot.site>
+
+更新公网包：
+
+```bash
+cd "$(git rev-parse --show-toplevel)"
+python3 tools/bundle_site.py /tmp/pub poker   # 产物在 /tmp/pub/poker/app.bundle.js
+cp /tmp/pub/poker/app.bundle.js docs/poker/app.bundle.js
+git add docs && git commit -m "update site bundle" && git -c http.proxy=http://127.0.0.1:10090 push
+```
