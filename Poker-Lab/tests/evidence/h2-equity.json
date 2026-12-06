@@ -1,0 +1,201 @@
+[
+  {
+    "holes": [
+      [
+        "As",
+        "Ah"
+      ],
+      [
+        "Ks",
+        "Kh"
+      ],
+      [
+        "Qs",
+        "Qh"
+      ]
+    ],
+    "expected": [
+      67.67,
+      17.232,
+      15.098
+    ],
+    "samples": 1370754,
+    "samplingIterations": 20000,
+    "samplingTolerance": 1,
+    "exact": {
+      "equities": [
+        0.6767025058229285,
+        0.1723173280301931,
+        0.15098016614702472
+      ],
+      "samples": 1370754,
+      "method": "exact"
+    },
+    "sampled": {
+      "equity": 0.675850000000001,
+      "equities": [
+        0.675850000000001,
+        0.17210000000000028,
+        0.15205000000000024
+      ],
+      "samples": 20000,
+      "method": "monte-carlo"
+    },
+    "failures": [],
+    "passed": true
+  },
+  {
+    "holes": [
+      [
+        "As",
+        "Ah"
+      ],
+      [
+        "7s",
+        "6s"
+      ],
+      [
+        "Ad",
+        "Kc"
+      ]
+    ],
+    "expected": [
+      68.4438,
+      24.017,
+      7.5392
+    ],
+    "samples": 1370754,
+    "samplingIterations": 20000,
+    "samplingTolerance": 1,
+    "exact": {
+      "equities": [
+        0.684438394246303,
+        0.2401697654478188,
+        0.07539184030589083
+      ],
+      "samples": 1370754,
+      "method": "exact"
+    },
+    "sampled": {
+      "equity": 0.6882416666666671,
+      "equities": [
+        0.6882416666666671,
+        0.23706666666666656,
+        0.07469166666666663
+      ],
+      "samples": 20000,
+      "method": "monte-carlo"
+    },
+    "failures": [],
+    "passed": true
+  },
+  {
+    "holes": [
+      [
+        "As",
+        "Ah"
+      ],
+      [
+        "Ks",
+        "Kh"
+      ],
+      [
+        "Qs",
+        "Qh"
+      ],
+      [
+        "Js",
+        "Jh"
+      ]
+    ],
+    "expected": [
+      54.986,
+      17.423,
+      14.674,
+      12.916
+    ],
+    "samples": 1086008,
+    "samplingIterations": 20000,
+    "samplingTolerance": 1.2,
+    "exact": {
+      "equities": [
+        0.5498633527561492,
+        0.1742344439451643,
+        0.14674477536077082,
+        0.12915742793791574
+      ],
+      "samples": 1086008,
+      "method": "exact"
+    },
+    "sampled": {
+      "equity": 0.5498625,
+      "equities": [
+        0.5498625,
+        0.1722625,
+        0.1480125,
+        0.1298625
+      ],
+      "samples": 20000,
+      "method": "monte-carlo"
+    },
+    "failures": [],
+    "passed": true
+  },
+  {
+    "holes": [
+      [
+        "As",
+        "Ah"
+      ],
+      [
+        "Ks",
+        "Kh"
+      ],
+      [
+        "Qs",
+        "Qh"
+      ],
+      [
+        "Js",
+        "Jh"
+      ]
+    ],
+    "board": [
+      "Kd",
+      "7c",
+      "2h"
+    ],
+    "expected": [
+      9.39,
+      90.366,
+      0.122,
+      0.122
+    ],
+    "samples": 820,
+    "samplingIterations": 20000,
+    "samplingTolerance": 1.2,
+    "exact": {
+      "equities": [
+        0.09390243902439024,
+        0.9036585365853659,
+        0.0012195121951219512,
+        0.0012195121951219512
+      ],
+      "samples": 820,
+      "method": "exact"
+    },
+    "sampled": {
+      "equity": 0.0939,
+      "equities": [
+        0.0939,
+        0.9032,
+        0.00135,
+        0.00155
+      ],
+      "samples": 20000,
+      "method": "monte-carlo"
+    },
+    "failures": [],
+    "passed": true
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "node": "/Applications/ChatGPT.app/Contents/Resources/node",
+  "nodeVersion": "v24.22.3",
+  "limitMs": 300,
+  "runs": [
+    {
+      "stage": "lightweight cache key",
+      "distribution": {
+        "hands": 1000,
+        "steps": 9940,
+        "maxHandSteps": 25,
+        "ai": {
+          "count": 6556,
+          "p50": 16.39433399999689,
+          "p95": 45.96983400001773,
+          "p99": 106.21087499999703,
+          "max": 1018.2017500000075
+        },
+        "hero": {
+          "count": 3384,
+          "p50": 15.074250000005122,
+          "p95": 42.01699999999255,
+          "p99": 94.78683399999863,
+          "max": 950.8963750000112
+        }
+      },
+      "passed": false
+    },
+    {
+      "stage": "lightweight key and reused sample scratch storage",
+      "distribution": {
+        "hands": 1000,
+        "steps": 9940,
+        "maxHandSteps": 25,
+        "ai": {
+          "count": 6556,
+          "p50": 18.465792000002693,
+          "p95": 46.150290999998106,
+          "p99": 92.22983399999794,
+          "max": 558.5358330000017
+        },
+        "hero": {
+          "count": 3384,
+          "p50": 16.863040999989607,
+          "p95": 43.454750000004424,
+          "p99": 82.79637499999808,
+          "max": 543.9307499999995
+        }
+      },
+      "passed": false
+    }
+  ],
+  "samplingEquivalence": {
+    "cases": 24,
+    "seeds": [
+      1,
+      20261206
+    ],
+    "opponentCounts": [
+      1,
+      2,
+      3
+    ],
+    "boardLengths": [
+      0,
+      3,
+      4,
+      5
+    ],
+    "passed": true
+  }
+}

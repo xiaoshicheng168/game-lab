@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "skills": {
+    "local-skill-3722a526-cb02-40ac-bfea-9d0649a7cfda": {
+      "skillId": "local-skill-3722a526-cb02-40ac-bfea-9d0649a7cfda",
+      "versionId": "1",
+      "slug": "openbot-agent",
+      "name": "OpenBot 跨 Agent 委派评审",
+      "version": 1,
+      "bundleSha256": "7acca701af49a247349b27713174caad73a1eb345944c3bbbdb44689017b6cf9",
+      "receiptId": "1935182f-2522-4833-82ff-39d6d82aa18d",
+      "files": {
+        "SKILL.md": "e03cca45c12af1adf646a3630fe025d5a228cb8c3854b282bf802c95954d81ac"
+      },
+      "description": "在 OpenBot 中向其他 Agent 委派独立只读评审并自主汇总：用 list_agents 确认接收者，send_message 并行委派并设 expectsReply=true，记录回传证据，区分贡献、处理分歧并输出统一报告；与 Codex 交接走 Shared/Transfers 的 TASK.md/RECEIPT.md 回执，关键施工前用 ask_ui 留人工审批。"
+    }
+  }
+}

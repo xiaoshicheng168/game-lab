@@ -1,10 +1,12 @@
 import { QUESTIONS, QUESTION_MAP, TOPICS, POSITIONS, POSITION_NAMES, BANK_VERSION } from './questions.js';
 import { APP_VERSION, availableActions, validateDecision, evaluate, summarize, latestByQuestion, describeDecision, fmt, REASON_TAGS } from './engine.js';
-import { openDatabase, saveAttempt, readAttempts, savePlayHand, DB_NAME } from './storage.js';
+import { openDatabase, saveAttempt, readAttempts, savePlayHand, readPlayHands, DB_NAME } from './storage.js';
 import { downloadReport } from './reports.js';
 import { ATTRIBUTION_TAGS, DIAGNOSTIC_ITEMS, normalizeAttribution, diagnosisSummary, stageProgress, topicEntry } from './learning.js';
 import { mountRules } from './rules-view.js';
 import { mountPlay } from './play-view.js';
+import { mountMulti } from './multi-view.js';
+import { renderPlayHistory } from './play-history.js';
 
 const $ = selector => document.querySelector(selector);
 const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -12,9 +14,10 @@ const uuid = () => crypto.randomUUID ? crypto.randomUUID() : Array.from(crypto.g
 const date = iso => new Date(iso).toLocaleString('zh-CN', { hour12: false });
 const pct = n => n == null ? '—' : `${Math.round(n * 100)}%`;
 const stageNames = { preflop: '翻前', flop: '翻牌', turn: '转牌', river: '河牌' };
-const viewNames = { rules: '规则入门', play: '打一局', practice: '练习室', review: '错题回顾', history: '训练记录', stats: '数据概览' };
+const viewNames = { rules: '规则入门', play: '打一局', multi: '四人桌', hands: '历史对局', practice: '练习室', review: '错题回顾', history: '训练记录', stats: '数据概览' };
 let rulesView = null;
 let playView = null;
+let multiView = null;
 const testName = new URLSearchParams(location.search).get('testdb');
 const isTest = /^poker-lab-test-[a-zA-Z0-9-]+$/.test(testName || '');
 const databaseName = isTest ? testName : DB_NAME;
@@ -205,6 +208,14 @@ function showView(view, focus = false) {
   state.view = view;
   if (view === 'rules' && !rulesView) rulesView = mountRules($('#rules-view'), { card, renderTable, escape, storageKey: `${databaseName}:rules-progress` });
   if (view === 'play') mountPlayView();
+  if (view === 'multi' && !multiView) multiView = mountMulti($('#multi-view'), { onFinish: record => {
+    if (!state.db) return Promise.reject(new Error('本地数据库不可用'));
+    return savePlayHand(state.db, record);
+  } });
+  if (view === 'hands') void renderPlayHistory($('#hands-view'), () => {
+    if (!state.db) throw new Error('本地数据库尚未就绪或不可用');
+    return readPlayHands(state.db);
+  });
   for (const key of Object.keys(viewNames)) $(`#${key}-view`).hidden = key !== view;
   for (const btn of document.querySelectorAll('.main-nav button')) {
     if (btn.dataset.view === view) btn.setAttribute('aria-current', 'page'); else btn.removeAttribute('aria-current');

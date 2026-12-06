@@ -1,6 +1,6 @@
 {
   "scope": "Offline fixed-content acceptance, V0.1 compatibility, independent hand-rule checks and actual renderer string output; no HTTP, browser layout or IndexedDB integration.",
-  "executedAt": "2026-12-05T22:04:45.541Z",
+  "executedAt": "2026-12-06T04:06:30.597Z",
   "nodeVersion": "v24.22.3",
   "totals": {
     "tests": 49,

@@ -182,11 +182,13 @@ function straightHigh(mask) {
   return 0;
 }
 
-function packTop(mask, count) {
-  const out = [];
-  for (let v = 14; v >= 2 && out.length < count; v--) if (mask & (1 << v)) out.push(v);
-  while (out.length < count) out.push(0);
-  return out;
+// Pack kickers directly into score digits without allocating per evaluated hand.
+function packTop(mask, count, weight = 1e8) {
+  let packed = 0, found = 0;
+  for (let v = 14; v >= 2 && found < count; v--) if (mask & (1 << v)) {
+    packed += v * weight; weight /= 100; found++;
+  }
+  return packed;
 }
 
 function scoreBest(cards) {
@@ -223,7 +225,7 @@ function score7(cards) {
   }
 
   if (quad) {
-    const kicker = topRankExcluding(mask, [quad]);
+    const kicker = topRankExcluding(mask, quad);
     return 7e10 + quad * 1e8 + kicker * 1e6;
   }
   if (trip && (pair || trip2)) {
@@ -231,29 +233,25 @@ function score7(cards) {
     return 6e10 + trip * 1e8 + second * 1e6;
   }
   if (flushSuit >= 0) {
-    const [a, b, c, d, e] = packTop(suitMask[flushSuit], 5);
-    return 5e10 + a * 1e8 + b * 1e6 + c * 1e4 + d * 1e2 + e;
+    return 5e10 + packTop(suitMask[flushSuit], 5);
   }
   const straight = straightHigh(mask);
   if (straight) return 4e10 + straight * 1e8;
   if (trip) {
-    const [a, b] = packTop(singles, 2);
-    return 3e10 + trip * 1e8 + a * 1e6 + b * 1e4;
+    return 3e10 + trip * 1e8 + packTop(singles, 2, 1e6);
   }
   if (pair && pair2) {
-    const kicker = topRankExcluding(mask, [pair, pair2]);
+    const kicker = topRankExcluding(mask, pair, pair2);
     return 2e10 + pair * 1e8 + pair2 * 1e6 + kicker * 1e4;
   }
   if (pair) {
-    const [a, b, c] = packTop(singles, 3);
-    return 1e10 + pair * 1e8 + a * 1e6 + b * 1e4 + c * 1e2;
+    return 1e10 + pair * 1e8 + packTop(singles, 3, 1e6);
   }
-  const [a, b, c, d, e] = packTop(mask, 5);
-  return a * 1e8 + b * 1e6 + c * 1e4 + d * 1e2 + e;
+  return packTop(mask, 5);
 }
 
-function topRankExcluding(mask, excluded) {
-  for (let v = 14; v >= 2; v--) if ((mask & (1 << v)) && !excluded.includes(v)) return v;
+function topRankExcluding(mask, first, second = 0) {
+  for (let v = 14; v >= 2; v--) if ((mask & (1 << v)) && v !== first && v !== second) return v;
   return 0;
 }
 
@@ -1905,7 +1903,9 @@ function legalFor(state, seat) {
   const toCall = Math.min(toCallRaw, stack);
   const maxRaiseTo = roundHalf(state.streetInvested[seat] + stack);
   const minRaiseTo = Math.min(roundHalf(state.currentBet + state.lastRaiseSize), maxRaiseTo);
-  const opponentAllIn = state.stacks[opponent(seat)] === 0;
+  const opponentAllIn = state.seats
+    ? state.seats.some(other => other !== seat && !state.folded[other] && state.stacks[other] === 0)
+    : state.stacks[opponent(seat)] === 0;
   const canBet = !opponentAllIn && state.currentBet === 0 && stack > 0;
   const canRaise = !opponentAllIn && state.currentBet > 0 && stack > toCallRaw && stack > 0;
   return {
@@ -2533,15 +2533,470 @@ function mountPlay(root, { escape, fmt, onFinish } = {}) {
   return __exports;
 })();
 
+// ---- js/multi-engine.js ----
+__m['js/multi-engine.js'] = (() => {
+  const { FULL_DECK: FULL_DECK, shuffle: shuffle, makeRng: makeRng, seedFromText: seedFromText } = __m['js/cards.js'];
+  const { scoreBest: scoreBest, bestFive: bestFive, categoryOf: categoryOf } = __m['js/evaluator.js'];
+  const { legalFor: legalFor, validatePlayAction: validatePlayAction, STREETS: STREETS, STREET_CARDS: STREET_CARDS } = __m['js/play-engine.js'];
+  const __exports = {};
+const SEATS = ['hero', 'ai1', 'ai2', 'ai3']; // clockwise; physical seats never change
+const map = value => Object.fromEntries(SEATS.map(s => [s, value]));
+function createHand({ seed = 'h2', handNo = 1, button = 0 } = {}) {
+  const deck = shuffle(FULL_DECK, makeRng(seedFromText(`${seed}:${handNo}`)));
+  const positions = {};
+  ['BTN', 'SB', 'BB', 'UTG'].forEach((p, i) => { positions[SEATS[(button + i) % 4]] = p; });
+  const sbSeat = SEATS.find(s => positions[s] === 'SB'), bbSeat = SEATS.find(s => positions[s] === 'BB');
+  const stacks = map(100), invested = map(0);
+  stacks[sbSeat] -= 0.5; stacks[bbSeat] -= 1; invested[sbSeat] = 0.5; invested[bbSeat] = 1;
+  return { seed, handNo, button, seats: [...SEATS], positions, sbSeat, bbSeat,
+    hole: Object.fromEntries(SEATS.map((s, i) => [s, [deck[i], deck[i + 4]]])), deck: deck.slice(8),
+    stacks, startStacks: map(100), invested, streetInvested: { ...invested }, folded: map(false), acted: map(false),
+    street: 'preflop', board: [], pot: 1.5, currentBet: 1, lastRaiseSize: 1, raiseCount: 0,
+    toAct: SEATS.find(s => positions[s] === 'UTG'), actions: [], finished: false, result: null };
+}
+const activeSeats = state => state.seats.filter(s => !state.folded[s]);
+const actionOrder = state => (state.street === 'preflop' ? ['UTG', 'BTN', 'SB', 'BB'] : ['SB', 'BB', 'UTG', 'BTN']).map(p => state.seats.find(s => state.positions[s] === p));
+function assertNoSidePot(state) {
+  const live = activeSeats(state), first = state.invested[live[0]];
+  if (live.some(s => state.invested[s] !== first)) throw new Error('需要边池：摊牌时未弃牌玩家累计投入不等，停止结算。');
+}
+function showdown(state) {
+  assertNoSidePot(state);
+  const scores = Object.fromEntries(activeSeats(state).map(s => [s, scoreBest([...state.hole[s], ...state.board])]));
+  const best = Math.max(...Object.values(scores));
+  return settle(state, Object.keys(scores).filter(s => scores[s] === best), 'showdown', scores);
+}
+function settle(state, winners, type, scores = {}) {
+  // Award whole half-BB units clockwise starting left of the button; dead money stays in pot.
+  const order = Array.from({ length: 4 }, (_, i) => SEATS[(state.button + i + 1) % 4]).filter(s => winners.includes(s));
+  const units = Math.round(state.pot * 2), each = Math.floor(units / winners.length), odd = units % winners.length;
+  order.forEach((s, i) => { state.stacks[s] += (each + (i < odd ? 1 : 0)) / 2; });
+  state.finished = true; state.toAct = null;
+  state.result = { type, winner: winners.length > 1 ? 'split' : winners[0], winners, pot: state.pot,
+    heroDelta: state.stacks.hero - 100, deltas: Object.fromEntries(SEATS.map(s => [s, state.stacks[s] - 100])),
+    categories: Object.fromEntries(Object.entries(scores).map(([s, score]) => [s, categoryOf(score)])),
+    best: Object.fromEntries(Object.keys(scores).map(s => [s, bestFive([...state.hole[s], ...state.board])])) };
+  return state;
+}
+function closeStreet(state) {
+  if (state.street === 'river' || activeSeats(state).some(s => state.stacks[s] === 0)) {
+    while (state.board.length < 5) state.board.push(state.deck.shift());
+    return showdown(state);
+  }
+  state.street = STREETS[STREETS.indexOf(state.street) + 1];
+  while (state.board.length < STREET_CARDS[state.street]) state.board.push(state.deck.shift());
+  state.currentBet = 0; state.lastRaiseSize = 1; state.raiseCount = 0;
+  state.streetInvested = map(0); state.acted = map(false);
+  state.toAct = actionOrder(state).find(s => !state.folded[s]);
+  return state;
+}
+function applyAction(state, seat, decision) {
+  const valid = validatePlayAction(state, seat, decision);
+  if (!valid.valid) throw new Error(valid.message);
+  const next = structuredClone(state), legal = legalFor(state, seat);
+  const action = decision.action;
+  let paid = 0;
+  if (action === 'fold') next.folded[seat] = true;
+  else if (action === 'call') paid = legal.toCall;
+  else if (action === 'bet' || action === 'raise') {
+    paid = Number(decision.amount) - next.streetInvested[seat];
+    next.lastRaiseSize = Number(decision.amount) - next.currentBet;
+    next.currentBet = Number(decision.amount); next.raiseCount++;
+    next.acted = map(false);
+  }
+  next.stacks[seat] -= paid; next.invested[seat] += paid; next.streetInvested[seat] += paid; next.pot += paid;
+  next.acted[seat] = true;
+  next.actions.push({ seat, position: state.positions[seat], street: state.street, action,
+    amount: ['bet', 'raise'].includes(action) ? Number(decision.amount) : action === 'call' ? paid : null,
+    paid, pot: state.pot, board: [...state.board], allIn: next.stacks[seat] === 0,
+    legalBefore: { ...legal, requiredEquity: legal.toCall / (legal.pot + legal.toCall) } });
+  const live = activeSeats(next);
+  if (live.length === 1) return settle(next, live, 'fold');
+  const pending = live.filter(s => next.stacks[s] > 0 && (!next.acted[s] || next.streetInvested[s] < next.currentBet));
+  if (!pending.length) return closeStreet(next);
+  const order = actionOrder(next), index = order.indexOf(seat);
+  next.toAct = Array.from({ length: 4 }, (_, i) => order[(index + i + 1) % 4]).find(s => pending.includes(s));
+  return next;
+}
+
+  __exports['SEATS'] = SEATS;
+  __exports['createHand'] = createHand;
+  __exports['activeSeats'] = activeSeats;
+  __exports['actionOrder'] = actionOrder;
+  __exports['assertNoSidePot'] = assertNoSidePot;
+  __exports['showdown'] = showdown;
+  __exports['applyAction'] = applyAction;
+  __exports['legalFor'] = legalFor;
+  __exports['validatePlayAction'] = validatePlayAction;
+  return __exports;
+})();
+
+// ---- js/multi-ai.js ----
+__m['js/multi-ai.js'] = (() => {
+  const { SB_OPEN: SB_OPEN, BB_DEFEND: BB_DEFEND, BB_VALUE_3BET: BB_VALUE_3BET, CONTINUE_VS_3BET: CONTINUE_VS_3BET, postflopAction: postflopAction } = __m['js/ai.js'];
+  const { expandRange: expandRange, comboKey: comboKey } = __m['js/equity.js'];
+  const __exports = {};
+const UTG_OPEN = ['22+','A2s+','A2o+','KTs+','QTs+','JTs','T9s','98s'];
+const UTG_DEFEND = ['22+','A2s+','A2o+','K9s+','KTo+','QTs+','JTs','T9s'];
+const OPEN_RANGES = { UTG: expandRange(UTG_OPEN), BTN: expandRange(SB_OPEN), SB: expandRange(SB_OPEN), BB: expandRange(BB_DEFEND) };
+const sets = Object.fromEntries(Object.entries({ UTG_OPEN, UTG_DEFEND, SB_OPEN, BB_DEFEND, BB_VALUE_3BET, CONTINUE_VS_3BET }).map(([k, v]) => [k, new Set(expandRange(v).map(comboKey))]));
+function preflopAction({ position, hole, raiseCount, currentBet, legal }) {
+  const has = key => sets[key].has(comboKey(hole));
+  const choose = (action, reason, amount = null) => ({ action, reason, amount });
+  const raise = (amount, reason) => legal.raise ? choose('raise', reason, Math.min(legal.maxRaiseTo, Math.max(legal.minRaiseTo, amount))) : choose(legal.call ? 'call' : 'check', `${reason}；无加注空间`);
+  if (raiseCount === 0) {
+    if (position === 'BB') return has('BB_VALUE_3BET') ? raise(4, 'BB 价值范围，加注到 4 BB') : choose('check', '无人加注，BB 过牌');
+    return has(position === 'UTG' ? 'UTG_OPEN' : 'SB_OPEN') ? raise(position === 'SB' ? 3 : 2.5, `${position} 开池范围内`) : choose('fold', `${position} 开池范围外，弃牌`);
+  }
+  if (raiseCount === 1) {
+    if (has('BB_VALUE_3BET')) return raise(Math.ceil(currentBet * 3 * 2) / 2, '价值范围，3bet 到开池额 × 3');
+    return has(position === 'UTG' ? 'UTG_DEFEND' : 'BB_DEFEND') ? choose('call', '防守范围内，跟注') : choose('fold', '防守范围外，弃牌');
+  }
+  return has('CONTINUE_VS_3BET') ? choose('call', '99+ / AK，面对 3bet 继续') : choose('fold', '面对 3bet，范围外弃牌');
+}
+function multiPostflopAction({ eAll, opponentCount, ...args }) {
+  const decision = postflopAction({ ...args, equity: eAll ** (1 / opponentCount) });
+  decision.reason = decision.reason.replace(/(?:河牌)?胜率约 \d+%/g, `${opponentCount + 1} 家胜率约 ${Math.round(eAll * 100)}%`);
+  return decision;
+}
+
+  __exports['UTG_OPEN'] = UTG_OPEN;
+  __exports['UTG_DEFEND'] = UTG_DEFEND;
+  __exports['OPEN_RANGES'] = OPEN_RANGES;
+  __exports['preflopAction'] = preflopAction;
+  __exports['multiPostflopAction'] = multiPostflopAction;
+  return __exports;
+})();
+
+// ---- js/multi-equity.js ----
+__m['js/multi-equity.js'] = (() => {
+  const { FULL_DECK: FULL_DECK, makeRng: makeRng, seedFromText: seedFromText } = __m['js/cards.js'];
+  const { scoreBest: scoreBest } = __m['js/evaluator.js'];
+  const __exports = {};
+// Joint range sampling: reject the entire tuple on collision, preserving equal
+// weight for every compatible combination of opponents' starting ranges.
+
+const CARD_INDEX = Object.fromEntries(FULL_DECK.map((card, index) => [card, index]));
+
+function shares(holes, board, totals, scores, cards) {
+  let best = -Infinity, count = 0;
+  for (let i = 0; i < holes.length; i++) {
+    cards[0] = holes[i][0]; cards[1] = holes[i][1];
+    for (let j = 0; j < board.length; j++) cards[j + 2] = board[j];
+    cards.length = board.length + 2;
+    const score = scores[i] = scoreBest(cards);
+    if (score > best) { best = score; count = 1; }
+    else if (score === best) count++;
+  }
+  for (let i = 0; i < holes.length; i++) if (scores[i] === best) totals[i] += 1 / count;
+}
+function multiEquity({ hole, board = [], opponents, iterations = 3000, rng = makeRng(1) }) {
+  const dead = new Set([...hole, ...board]);
+  const ranges = opponents.map(o => o.range.filter(c => c.every(x => !dead.has(x))));
+  if (!ranges.length || ranges.some(r => !r.length)) throw new Error('多路胜率：对手范围为空');
+  const totals = Array(ranges.length + 1).fill(0);
+  // Reuse scratch storage across samples to avoid GC pressure during decisions.
+  const used = new Uint8Array(52), deadMask = new Uint8Array(52);
+  for (const card of dead) deadMask[CARD_INDEX[card]] = 1;
+  const holes = new Array(ranges.length + 1), deck = new Array(52), runout = new Array(5);
+  holes[0] = hole;
+  for (let i = 0; i < board.length; i++) runout[i] = board[i];
+  const scores = new Float64Array(holes.length), cards = new Array(7);
+  let accepted = 0, attempts = 0;
+  while (accepted < iterations) {
+    if (++attempts > iterations * 1000) throw new Error('多路胜率：找不到足够的不冲突手牌组合');
+    used.set(deadMask);
+    let collision = false;
+    for (let i = 0; i < ranges.length; i++) {
+      const range = ranges[i];
+      const h = range.length === 1 ? range[0] : range[Math.floor(rng() * range.length)];
+      const a = CARD_INDEX[h[0]], b = CARD_INDEX[h[1]];
+      if (used[a] || used[b]) { collision = true; break; }
+      used[a] = used[b] = 1; holes[i + 1] = h;
+    }
+    if (collision) continue;
+    let deckLength = 0;
+    for (let i = 0; i < FULL_DECK.length; i++) if (!used[i]) deck[deckLength++] = FULL_DECK[i];
+    for (let k = 0; k < 5 - board.length; k++) {
+      const j = k + Math.floor(rng() * (deckLength - k));
+      const swap = deck[k]; deck[k] = deck[j]; deck[j] = swap;
+      runout[board.length + k] = deck[k];
+    }
+    shares(holes, runout, totals, scores, cards); accepted++;
+  }
+  return { equity: totals[0] / iterations, equities: totals.map(v => v / iterations), samples: iterations, method: 'monte-carlo' };
+}
+// Every recursive push is paired with a pop, including non-leaf branches.
+function forEachRunout(deck, needed, visit) {
+  const picked = [];
+  function walk(start) {
+    if (picked.length === needed) { visit(picked); return; }
+    for (let i = start; i <= deck.length - (needed - picked.length); i++) {
+      picked.push(deck[i]);
+      walk(i + 1);
+      picked.pop();
+    }
+  }
+  walk(0);
+}
+function exactMultiEquity({ holes, board = [] }) {
+  const cards = [...holes.flat(), ...board];
+  if (new Set(cards).size !== cards.length) throw new Error('重复牌');
+  const dead = new Set(cards), deck = FULL_DECK.filter(c => !dead.has(c));
+  const totals = holes.map(() => 0), needed = 5 - board.length;
+  const scores = [], evaluatedCards = [];
+  let samples = 0;
+  forEachRunout(deck, needed, picked => {
+    shares(holes, [...board, ...picked], totals, scores, evaluatedCards);
+    samples++;
+  });
+  return { equities: totals.map(v => v / samples), samples, method: 'exact' };
+}
+function createMultiEquityCache() {
+  const cache = new Map();
+  return ({ seed, handNo, hole, board, opponents }) => {
+    // Ranges are static by position within a hand. Keep opponent order because
+    // it also determines sampling order and the returned equities array.
+    const canonicalHole = [...hole].sort();
+    const key = JSON.stringify([seed, handNo, canonicalHole, board, opponents.map(o => [o.seat, o.position])]);
+    if (!cache.has(key)) {
+      if (cache.size > 128) cache.clear();
+      cache.set(key, multiEquity({ hole: canonicalHole, board, opponents, rng: makeRng(seedFromText(`${key}:equity`)) }));
+    }
+    return cache.get(key);
+  };
+}
+
+  __exports['multiEquity'] = multiEquity;
+  __exports['forEachRunout'] = forEachRunout;
+  __exports['exactMultiEquity'] = exactMultiEquity;
+  __exports['createMultiEquityCache'] = createMultiEquityCache;
+  return __exports;
+})();
+
+// ---- js/play-review.js ----
+__m['js/play-review.js'] = (() => {
+  const __exports = {};
+function reviewHand(actions) {
+  const flags = [];
+  for (const a of actions) {
+    if (a.seat !== 'hero' || !Number.isFinite(a.eAll)) continue;
+    const { toCall, pot } = a.legalBefore;
+    const required = toCall / (pot + toCall);
+    const type = a.action === 'call' && a.eAll < required ? 'price'
+      : a.action === 'fold' && a.eAll >= required + 0.15 ? 'fold-lead' : null;
+    if (type) flags.push({ street: a.street, action: a.action, eAll: a.eAll, required, type });
+  }
+  const severity = f => f.type === 'price' ? f.required - f.eAll : f.eAll - f.required;
+  return { flags, worst: flags.reduce((w, f) => !w || severity(f) > severity(w) ? f : w, null) };
+}
+const flagText = f => `${f.type === 'price' ? '跟注价格不足' : '弃掉领先'}：胜率约 ${Math.round(f.eAll * 100)}%，${f.type === 'price' ? '需要' : '只需'} ${Math.round(f.required * 100)}%`;
+
+  __exports['reviewHand'] = reviewHand;
+  __exports['flagText'] = flagText;
+  return __exports;
+})();
+
+// ---- js/multi-session.js ----
+__m['js/multi-session.js'] = (() => {
+  const { createHand: createHand, legalFor: legalFor, validatePlayAction: validatePlayAction, applyAction: applyAction, activeSeats: activeSeats } = __m['js/multi-engine.js'];
+  const { OPEN_RANGES: OPEN_RANGES, preflopAction: preflopAction, multiPostflopAction: multiPostflopAction } = __m['js/multi-ai.js'];
+  const { createMultiEquityCache: createMultiEquityCache } = __m['js/multi-equity.js'];
+  const { makeRng: makeRng, seedFromText: seedFromText } = __m['js/cards.js'];
+  const { reviewHand: reviewHand } = __m['js/play-review.js'];
+  const __exports = {};
+const APPROXIMATION = 'eHu = e_all^(1/n) 假设对手之间独立，真实多路胜率会略高于该换算，因此 AI 在多人桌会偏保守一点。对手按开局范围等权抽样，不逐街收窄；BB 使用 BB_DEFEND。翻前按范围表；翻牌、转牌、河牌各 3000 次抽样，均为近似（多路河牌不做精确枚举，组合数到千万级）。';
+function createSession({ seed = 'h2-session', handNo = 1, button = 0, equityCache = createMultiEquityCache() } = {}) {
+  let hand = createHand({ seed, handNo, button }), saved = false, startedAt = new Date().toISOString();
+  const hands = [];
+  function equity(seat) {
+    if (hand.street === 'preflop') return null;
+    const opponents = activeSeats(hand).filter(s => s !== seat).map(s => ({ seat: s, range: OPEN_RANGES[hand.positions[s]] }));
+    return equityCache({ seed, handNo: hand.handNo, hole: hand.hole[seat], board: hand.board, opponents });
+  }
+  function act(seat, decision, sampled, reason = null, elapsedMs = null) {
+    hand = applyAction(hand, seat, decision);
+    Object.assign(hand.actions.at(-1), { by: seat === 'hero' ? 'hero' : 'ai', eAll: sampled?.equity ?? null, equity: sampled?.equity ?? null,
+      equitySamples: sampled?.samples ?? null, equityMethod: sampled?.method ?? null, reason, elapsedMs });
+    if (hand.finished) hand.review = reviewHand(hand.actions);
+  }
+  return {
+    get hand() { return hand; }, get hands() { return hands; }, get position() { return hand.positions.hero; },
+    legal(seat = 'hero') { return legalFor(hand, seat); },
+    validate(decision) { return validatePlayAction(hand, 'hero', decision); },
+    heroToAct() { return !hand.finished && hand.toAct === 'hero'; },
+    needsAi() { return !hand.finished && hand.toAct !== 'hero'; },
+    heroAct(decision) {
+      const valid = validatePlayAction(hand, 'hero', decision);
+      if (!valid.valid) return { ok: false, message: valid.message };
+      act('hero', decision, ['call', 'fold'].includes(decision.action) ? equity('hero') : null); return { ok: true };
+    },
+    aiTurn() {
+      if (hand.finished || hand.toAct === 'hero') return null;
+      const start = performance.now(), seat = hand.toAct, legal = legalFor(hand, seat), sampled = equity(seat);
+      const rng = makeRng(seedFromText(JSON.stringify([seed, hand.handNo, hand.street, hand.actions.length, 'action'])));
+      const decision = hand.street === 'preflop'
+        ? preflopAction({ position: hand.positions[seat], hole: hand.hole[seat], raiseCount: hand.raiseCount, currentBet: hand.currentBet, legal })
+        : multiPostflopAction({ street: hand.street, eAll: sampled?.equity ?? null, opponentCount: activeSeats(hand).length - 1,
+          pot: hand.pot, toCall: legal.toCall, currentBet: hand.currentBet, streetInvested: hand.streetInvested[seat],
+          stackLeft: hand.stacks[seat], rng, canBet: legal.bet, canRaise: legal.raise });
+      if (['bet', 'raise'].includes(decision.action)) decision.amount = Math.min(legal.maxRaiseTo, Math.max(legal.minRaiseTo, decision.amount));
+      // No silent fallback: an illegal AI decision must fail the simulation and stop the UI.
+      const elapsedMs = performance.now() - start;
+      act(seat, decision, sampled, decision.reason, elapsedMs);
+      return { decision, eAll: sampled?.equity ?? null, elapsedMs, fallback: null };
+    },
+    heroEquityOnDemand() { return equity('hero'); },
+    finishRecord() {
+      if (!hand.finished || saved) return null;
+      saved = true;
+      const record = structuredClone({ id: `play-h2-${seed}-${hand.handNo}-${startedAt}`, kind: 'play-hand', seed,
+        handNo: hand.handNo, button: hand.button, seats: hand.seats, positions: hand.positions, position: hand.positions.hero,
+        street: hand.street, board: hand.board, hole: hand.hole, result: hand.result, actions: hand.actions, review: hand.review,
+        net: this.sessionNet(), createdAt: startedAt, startedAt, finishedAt: new Date().toISOString(), notes: APPROXIMATION });
+      hands.push(record); return record;
+    },
+    nextHand() {
+      if (!hand.finished) throw new Error('请先完成当前手');
+      this.finishRecord();
+      hand = createHand({ seed, handNo: hand.handNo + 1, button: (hand.button + 1) % 4 }); saved = false; startedAt = new Date().toISOString();
+      return hand;
+    },
+    sessionNet() {
+      const net = Object.fromEntries(hand.seats.map(s => [s, 0]));
+      const results = hands.map(h => h.result);
+      if (hand.finished && !hands.some(h => h.handNo === hand.handNo)) results.push(hand.result);
+      for (const r of results) for (const s of hand.seats) net[s] += r.deltas[s];
+      return net;
+    },
+  };
+}
+
+  __exports['APPROXIMATION'] = APPROXIMATION;
+  __exports['createSession'] = createSession;
+  return __exports;
+})();
+
+// ---- js/play-history.js ----
+__m['js/play-history.js'] = (() => {
+  const { cardLabel: cardLabel } = __m['js/cards.js'];
+  const { STREET_NAMES: STREET_NAMES } = __m['js/play-engine.js'];
+  const { flagText: flagText } = __m['js/play-review.js'];
+  const __exports = {};
+const ACTION_NAMES = { fold: '弃牌', check: '过牌', call: '跟注', bet: '下注到', raise: '加注到' };
+const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const pct = e => Number.isFinite(e) ? `${Math.round(e * 100)}%` : '未记录';
+function traceHTML(actions = []) {
+  return `<ol class="multi-trace">${actions.map(a => `<li>${escape(STREET_NAMES[a.street] || a.street)} · ${escape(a.seat === 'hero' ? '你' : a.seat)} ${escape(a.position || '')} · ${escape(ACTION_NAMES[a.action] || a.action)} ${a.amount == null ? '' : `${escape(a.amount)} BB`} ${a.allIn ? '（全下）' : ''}<small>当时底池 ${escape(a.legalBefore?.pot ?? a.pot ?? '未记录')} BB · 需补 ${escape(a.legalBefore?.toCall ?? '未记录')} BB · ${a.street === 'preflop' ? '翻前按范围表' : `e_all ${pct(a.eAll ?? a.equity)}`}</small>${a.reason ? `<small>${escape(a.reason)}</small>` : ''}</li>`).join('')}</ol>`;
+}
+function reviewHTML(review) {
+  if (!review) return '<p>旧记录：未生成自动复盘标记。</p>';
+  return review.flags.length ? `<div class="multi-flags" role="status"><strong>${review.flags.length} 项价格标记</strong>${review.flags.map(f => `<p>${escape(STREET_NAMES[f.street])} · ${escape(flagText(f))}</p>`).join('')}</div>` : '<p>0 项标记 · 本手无可证实的价格错误</p>';
+}
+function exportPayload(hands) {
+  return { format: 'poker-lab-play-session', schemaVersion: 1, exportedAt: new Date().toISOString(), hands };
+}
+function downloadHands(hands) {
+  const url = URL.createObjectURL(new Blob([JSON.stringify(exportPayload(hands), null, 2)], { type: 'application/json;charset=utf-8' }));
+  const link = document.createElement('a'); link.href = url; link.download = 'poker-lab-play-hands.json';
+  document.body.append(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 10000);
+}
+function historyHTML(records) {
+  const list = [...records].sort((a, b) => String(b.createdAt || b.startedAt || '').localeCompare(String(a.createdAt || a.startedAt || ''))).slice(0, 50);
+  return `<h1>历史对局</h1><p>最近 50 手 · 共 ${records.length} 手；导出包含全部对局。</p><button class="button secondary" data-hands-export>导出全部对局 JSON</button>${list.length ? list.map(r => {
+    const delta = r.result?.heroDelta ?? 0, position = r.position || r.positions?.hero || (r.button === 'hero' ? 'SB' : 'BB');
+    return `<details class="history-record multi-history"><summary>${escape(r.createdAt || r.startedAt || '时间未记录')} · ${escape(position)} · ${delta > 0 ? '赢' : delta < 0 ? '输' : '平'} · 你 ${delta >= 0 ? '+' : ''}${escape(delta)} BB · 标记 ${r.review?.flags?.length ?? '未记录'}</summary><div class="record-body"><p>公共牌：${escape((r.board || []).map(cardLabel).join(' ') || '无')}</p>${Object.entries(r.hole || {}).map(([s, h]) => `<p>${escape(s === 'hero' ? '你' : s)}：${escape(h.map(cardLabel).join(' '))}</p>`).join('')}${reviewHTML(r.review)}${traceHTML(r.actions)}</div></details>`;
+  }).join('') : '<div class="empty"><h2>还没有可读取的对局</h2><p>完成一手后会出现在这里。请使用保存记录时的浏览器与访问地址。</p></div>'}`;
+}
+async function renderPlayHistory(root, readRecords) {
+  root.innerHTML = '<p role="status">正在读取历史对局…</p>';
+  try {
+    const records = await readRecords(); root.innerHTML = historyHTML(records);
+    root.querySelector('[data-hands-export]').onclick = () => downloadHands(records);
+  } catch (error) { root.innerHTML = `<h1>历史对局</h1><p role="alert">无法读取对局记录：${escape(error.message)}</p><p>请恢复本地数据库后重新进入此页。</p>`; }
+}
+
+  __exports['ACTION_NAMES'] = ACTION_NAMES;
+  __exports['escape'] = escape;
+  __exports['traceHTML'] = traceHTML;
+  __exports['reviewHTML'] = reviewHTML;
+  __exports['exportPayload'] = exportPayload;
+  __exports['downloadHands'] = downloadHands;
+  __exports['historyHTML'] = historyHTML;
+  __exports['renderPlayHistory'] = renderPlayHistory;
+  return __exports;
+})();
+
+// ---- js/multi-view.js ----
+__m['js/multi-view.js'] = (() => {
+  const { createSession: createSession, APPROXIMATION: APPROXIMATION } = __m['js/multi-session.js'];
+  const { STREET_NAMES: STREET_NAMES } = __m['js/play-engine.js'];
+  const { cardLabel: cardLabel } = __m['js/cards.js'];
+  const { escape: escape, ACTION_NAMES: ACTION_NAMES, traceHTML: traceHTML, reviewHTML: reviewHTML, downloadHands: downloadHands } = __m['js/play-history.js'];
+  const __exports = {};
+function mountMulti(root, { onFinish } = {}) {
+  const session = createSession({ seed: `h2-${Date.now()}` });
+  let busy = false, error = '', storage = '', selected = '', amount = '', stopped = false;
+  const cards = list => list.map(c => `<span class="multi-card ${/[hd]$/.test(c) ? 'red' : ''}">${escape(cardLabel(c))}</span>`).join('');
+  function render() {
+    const h = session.hand, legal = session.legal(), net = session.sessionNet().hero;
+    root.innerHTML = `<div class="view-header"><div><div class="eyebrow">FOUR PLAYER TABLE</div><h1>四人桌：你 + 3 个 AI</h1><p>每手各 100 BB · 盲注 0.5 / 1 BB · 无前注、无抽水</p><p>第 ${h.handNo} 手 · 你在 ${session.position} · 本场 ${net >= 0 ? '+' : ''}${net} BB</p></div></div>
+      <div class="multi-layout"><article class="table-card"><div class="multi-table">${['ai2','ai1','ai3','hero'].map(s => `<section class="multi-seat seat-${s} ${h.toAct === s ? 'acting' : ''}" aria-label="${s === 'hero' ? '你的座位' : s}"><strong>${s === 'hero' ? '你' : s.toUpperCase()} · ${h.positions[s]} ${h.positions[s] === 'BTN' ? 'Ⓓ' : ''}</strong><small>${h.stacks[s]} BB ${h.folded[s] ? '· 已弃牌' : ''}</small><div>${s === 'hero' || h.finished ? cards(h.hole[s]) : '<span class="multi-card">♠</span><span class="multi-card">♠</span>'}</div></section>`).join('')}
+      <div class="multi-center"><strong>底池 ${h.pot} BB</strong><div class="multi-board">${cards(h.board)}</div><small>${STREET_NAMES[h.street]} · ${h.finished ? '本手结束' : `轮到 ${h.toAct === 'hero' ? '你' : h.toAct}`}</small></div></div></article>
+      <aside class="decision-card">${error ? `<p role="alert">${escape(error)}</p>` : ''}${busy ? '<p role="status">AI 思考中…</p>' : ''}${h.finished ? `<h2>本手结束 · 你 ${h.result.heroDelta >= 0 ? '+' : ''}${h.result.heroDelta} BB</h2>${reviewHTML(h.review)}<p role="status">${escape(storage)}</p><button class="button primary" data-multi-next ${busy ? 'disabled' : ''}>再来一手 →</button><button class="button secondary" data-multi-export>导出本场记录</button>` : session.heroToAct() && !busy && !stopped ? `<h2>你的行动</h2><p>需补 ${legal.toCall} BB · 跟注需要 ${Math.round(100 * legal.toCall / (legal.pot + legal.toCall))}%</p><div class="actions">${['fold','check','call', h.currentBet ? 'raise' : 'bet'].map(a => `<button class="action-button" data-multi-action="${a}" aria-pressed="${selected === a}" ${legal[a] ? '' : 'disabled'}>${ACTION_NAMES[a]}</button>`).join('')}</div>${['bet','raise'].includes(selected) ? `<label for="multi-amount">本轮总投入（BB）</label><input id="multi-amount" type="number" step="0.5" min="${legal.minRaiseTo}" max="${legal.maxRaiseTo}" value="${escape(amount)}"><p>最少 ${legal.minRaiseTo} · 最多 ${legal.maxRaiseTo}（全下）</p>` : ''}<button class="button primary" data-multi-submit ${selected ? '' : 'disabled'}>确认行动</button>` : !h.finished && !busy ? '<p>等待对手行动</p>' : ''}</aside></div>
+      <details class="multi-log" open><summary>逐街行动与理由</summary>${traceHTML(h.actions)}</details><p class="field-note">${APPROXIMATION}</p><p class="field-note">AI 使用范围表与胜率阈值，非 GTO。位置每手轮转，你的物理座位固定在下方。平分底池的不足 0.5 BB 份额，按按钮左侧起顺时针分配奇数筹码。</p>`;
+  }
+  async function finish() {
+    const record = session.finishRecord();
+    if (!record) return;
+    busy = true; storage = '正在保存本地记录…'; render();
+    try { if (!onFinish) throw new Error('本地保存不可用'); await onFinish(record); storage = '记录已保存到本浏览器。'; }
+    catch (e) { storage = `保存失败：${e.message}。请导出本场记录，刷新后未保存记录会丢失。`; }
+    busy = false; render();
+  }
+  function drive() {
+    if (session.hand.finished) { void finish(); return; }
+    if (!session.needsAi()) { busy = false; render(); return; }
+    busy = true; render();
+    setTimeout(() => {
+      try { session.aiTurn(); busy = false; drive(); }
+      catch (e) { busy = false; stopped = true; error = `对局停止：${e.message}`; render(); }
+    }, 40);
+  }
+  root.addEventListener('input', e => { if (e.target.id === 'multi-amount') amount = e.target.value; });
+  root.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b || b.disabled) return;
+    if (b.hasAttribute('data-multi-export')) { downloadHands(session.hands); return; }
+    if (busy || stopped) return;
+    if (b.dataset.multiAction) { selected = b.dataset.multiAction; amount = String(session.legal().minRaiseTo); error = ''; render(); }
+    if (b.hasAttribute('data-multi-submit')) {
+      try {
+        const result = session.heroAct({ action: selected, amount });
+        if (!result.ok) { error = result.message; render(); return; }
+        selected = ''; error = ''; drive();
+      } catch (e) { stopped = true; error = `对局停止：${e.message}`; render(); }
+    }
+    if (b.hasAttribute('data-multi-next')) { session.nextHand(); selected = ''; amount = ''; storage = ''; drive(); }
+  });
+  render(); drive();
+  return { session };
+}
+
+  __exports['mountMulti'] = mountMulti;
+  return __exports;
+})();
+
 // ---- js/app.js ----
 __m['js/app.js'] = (() => {
   const { QUESTIONS: QUESTIONS, QUESTION_MAP: QUESTION_MAP, TOPICS: TOPICS, POSITIONS: POSITIONS, POSITION_NAMES: POSITION_NAMES, BANK_VERSION: BANK_VERSION } = __m['js/questions.js'];
   const { APP_VERSION: APP_VERSION, availableActions: availableActions, validateDecision: validateDecision, evaluate: evaluate, summarize: summarize, latestByQuestion: latestByQuestion, describeDecision: describeDecision, fmt: fmt, REASON_TAGS: REASON_TAGS } = __m['js/engine.js'];
-  const { openDatabase: openDatabase, saveAttempt: saveAttempt, readAttempts: readAttempts, savePlayHand: savePlayHand, DB_NAME: DB_NAME } = __m['js/storage.js'];
+  const { openDatabase: openDatabase, saveAttempt: saveAttempt, readAttempts: readAttempts, savePlayHand: savePlayHand, readPlayHands: readPlayHands, DB_NAME: DB_NAME } = __m['js/storage.js'];
   const { downloadReport: downloadReport } = __m['js/reports.js'];
   const { ATTRIBUTION_TAGS: ATTRIBUTION_TAGS, DIAGNOSTIC_ITEMS: DIAGNOSTIC_ITEMS, normalizeAttribution: normalizeAttribution, diagnosisSummary: diagnosisSummary, stageProgress: stageProgress, topicEntry: topicEntry } = __m['js/learning.js'];
   const { mountRules: mountRules } = __m['js/rules-view.js'];
   const { mountPlay: mountPlay } = __m['js/play-view.js'];
+  const { mountMulti: mountMulti } = __m['js/multi-view.js'];
+  const { renderPlayHistory: renderPlayHistory } = __m['js/play-history.js'];
   const __exports = {};
 
 const $ = selector => document.querySelector(selector);
@@ -2550,9 +3005,10 @@ const uuid = () => crypto.randomUUID ? crypto.randomUUID() : Array.from(crypto.g
 const date = iso => new Date(iso).toLocaleString('zh-CN', { hour12: false });
 const pct = n => n == null ? '—' : `${Math.round(n * 100)}%`;
 const stageNames = { preflop: '翻前', flop: '翻牌', turn: '转牌', river: '河牌' };
-const viewNames = { rules: '规则入门', play: '打一局', practice: '练习室', review: '错题回顾', history: '训练记录', stats: '数据概览' };
+const viewNames = { rules: '规则入门', play: '打一局', multi: '四人桌', hands: '历史对局', practice: '练习室', review: '错题回顾', history: '训练记录', stats: '数据概览' };
 let rulesView = null;
 let playView = null;
+let multiView = null;
 const testName = new URLSearchParams(location.search).get('testdb');
 const isTest = /^poker-lab-test-[a-zA-Z0-9-]+$/.test(testName || '');
 const databaseName = isTest ? testName : DB_NAME;
@@ -2743,6 +3199,14 @@ function showView(view, focus = false) {
   state.view = view;
   if (view === 'rules' && !rulesView) rulesView = mountRules($('#rules-view'), { card, renderTable, escape, storageKey: `${databaseName}:rules-progress` });
   if (view === 'play') mountPlayView();
+  if (view === 'multi' && !multiView) multiView = mountMulti($('#multi-view'), { onFinish: record => {
+    if (!state.db) return Promise.reject(new Error('本地数据库不可用'));
+    return savePlayHand(state.db, record);
+  } });
+  if (view === 'hands') void renderPlayHistory($('#hands-view'), () => {
+    if (!state.db) throw new Error('本地数据库尚未就绪或不可用');
+    return readPlayHands(state.db);
+  });
   for (const key of Object.keys(viewNames)) $(`#${key}-view`).hidden = key !== view;
   for (const btn of document.querySelectorAll('.main-nav button')) {
     if (btn.dataset.view === view) btn.setAttribute('aria-current', 'page'); else btn.removeAttribute('aria-current');

@@ -1,6 +1,6 @@
 {
   "scope": "Offline static file and direct Python handler checks; no server startup, HTTP or browser verification.",
-  "executedAt": "2026-12-05T22:05:02.216032+00:00",
+  "executedAt": "2026-12-06T04:07:17.212093+00:00",
   "pythonVersion": "3.12.10",
   "totals": {
     "checks": 4,
@@ -35,13 +35,34 @@
         "js/app.js -> ./learning.js",
         "js/app.js -> ./rules-view.js",
         "js/app.js -> ./play-view.js",
+        "js/app.js -> ./multi-view.js",
+        "js/app.js -> ./play-history.js",
         "js/equity.js -> ./cards.js",
         "js/equity.js -> ./evaluator.js",
         "js/evaluator.js -> ./cards.js",
         "js/learning.js -> ./questions.js",
         "js/learning.js -> ./engine.js",
+        "js/multi-ai.js -> ./ai.js",
+        "js/multi-ai.js -> ./equity.js",
+        "js/multi-engine.js -> ./cards.js",
+        "js/multi-engine.js -> ./evaluator.js",
+        "js/multi-engine.js -> ./play-engine.js",
+        "js/multi-equity.js -> ./cards.js",
+        "js/multi-equity.js -> ./evaluator.js",
+        "js/multi-session.js -> ./multi-engine.js",
+        "js/multi-session.js -> ./multi-ai.js",
+        "js/multi-session.js -> ./multi-equity.js",
+        "js/multi-session.js -> ./cards.js",
+        "js/multi-session.js -> ./play-review.js",
+        "js/multi-view.js -> ./multi-session.js",
+        "js/multi-view.js -> ./play-engine.js",
+        "js/multi-view.js -> ./cards.js",
+        "js/multi-view.js -> ./play-history.js",
         "js/play-engine.js -> ./cards.js",
         "js/play-engine.js -> ./evaluator.js",
+        "js/play-history.js -> ./cards.js",
+        "js/play-history.js -> ./play-engine.js",
+        "js/play-history.js -> ./play-review.js",
         "js/play-session.js -> ./play-engine.js",
         "js/play-session.js -> ./ai.js",
         "js/play-session.js -> ./cards.js",
@@ -130,20 +151,20 @@
       "passed": true,
       "detail": {
         "root": "/Users/xiaoshicheng168/OpenBot/Agents/agent-cb8bea18-527f-4e3a-8cf9-cab0ccbbc3cb/Poker-Lab",
-        "filesChecked": 48
+        "filesChecked": 65
       }
     }
   ],
   "productManifest": [
     {
       "path": "index.html",
-      "bytes": 4773,
-      "sha256": "b298022bec4b49dcb718a548974951404ab398848c9064ed70e1ecb9c390acae"
+      "bytes": 5095,
+      "sha256": "9039e64335698054dc22589967b1bef9446df55c707cb167e0a9c4066b70e830"
     },
     {
       "path": "styles.css",
-      "bytes": 40477,
-      "sha256": "3d68d381eabedf7bdaa13a82f9107273e144b13f315426a1dd027e70fe37d568"
+      "bytes": 42400,
+      "sha256": "5a0da3c5ee7bd6ca8a80f18c03184244b1b727781d571e2f8c6294b5bef1291c"
     },
     {
       "path": "favicon.svg",
@@ -157,8 +178,8 @@
     },
     {
       "path": "js/app.js",
-      "bytes": 48020,
-      "sha256": "bff3932c6dd083d2881efc3e03049fadbabbf6a6f7a276cc57534922039d5cac"
+      "bytes": 48630,
+      "sha256": "e6c435cde81db872771d0a066c6c0b9ee4d8b6496bfb854b63165715224cea6d"
     },
     {
       "path": "js/engine.js",

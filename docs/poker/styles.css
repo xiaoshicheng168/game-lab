@@ -109,3 +109,31 @@
 @media(max-width:780px){.reason-tags{grid-template-columns:repeat(2,minmax(0,1fr))}.play-grid{grid-template-columns:1fr;gap:18px}.play-scores{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.play-table{padding:15px}.play-hole .card{width:34px;height:47px}.play-center .card{width:35px;height:49px}.play-actions{grid-template-columns:repeat(2,1fr)}.reason-tags{grid-template-columns:repeat(2,minmax(0,1fr))}.play-log{max-height:260px}}
 @media(max-width:400px){.play-scores{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px}.play-table{padding:12px}.play-seat{padding:10px 12px}.play-avatar{width:28px;height:28px;font-size:10px}.play-center .card{width:30px;height:42px;font-size:15px}.play-hole .card{width:29px;height:40px;font-size:14px}.play-center{padding:12px 6px}.play-result h2{font-size:17px}}
 @media(max-width:340px){.play-center .card{width:26px;height:37px;font-size:13px}.play-hole .card{width:26px;height:36px;font-size:13px}.play-board{gap:3px}}
+
+/* H2: fixed physical seats; normal-flow grid prevents overlap at 320px. */
+.multi-layout { display:grid; grid-template-columns:minmax(0, 1.4fr) minmax(240px, 1fr); gap:20px; }
+.multi-layout > * { min-width:0; }
+.multi-table { display:grid; grid-template-columns:1fr 1fr; gap:16px 8px; padding:20px 12px; background:#e5eee8; border-radius:20px; }
+.multi-seat { text-align:center; min-width:0; padding:10px 3px; border:2px solid transparent; border-radius:12px; }
+.multi-seat strong, .multi-seat small { display:block; }
+.multi-seat small { margin:5px 0; }
+.multi-seat.acting { border-color:#28735a; background:#fff; }
+.seat-ai2 { grid-column:1 / -1; grid-row:1; }
+.seat-ai1 { grid-column:1; grid-row:2; }
+.seat-ai3 { grid-column:2; grid-row:2; }
+.multi-center { grid-column:1 / -1; grid-row:3; text-align:center; }
+.seat-hero { grid-column:1 / -1; grid-row:4; }
+.multi-card { display:inline-flex; align-items:center; justify-content:center; background:white; color:#24382e; border:1px solid #b8c7be; border-radius:5px; width:34px; height:46px; margin:3px; font-weight:700; }
+.multi-card.red { color:#b43b3b; }
+.multi-board { min-height:54px; display:flex; justify-content:center; flex-wrap:wrap; }
+.multi-center small { display:block; }
+.multi-trace { padding-left:22px; overflow-wrap:anywhere; }
+.multi-trace li { margin:12px 0; }
+.multi-trace small { display:block; color:#56665e; line-height:1.6; }
+.multi-flags { border-left:4px solid #b35125; background:#fff1e8; padding:12px; color:#873b19; }
+.multi-log { margin:24px 0; }
+.multi-history summary { display:block; overflow-wrap:anywhere; padding:18px; cursor:pointer; }
+#multi-amount { width:100%; min-width:0; }
+#multi-view, #hands-view { overflow-wrap:anywhere; }
+@media (max-width:800px) { .multi-layout { grid-template-columns:minmax(0,1fr); } }
+@media (max-width:400px) { .multi-table { padding:12px 4px; gap:8px 4px; } .multi-card { width:30px; margin:2px; } }

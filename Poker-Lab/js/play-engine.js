@@ -43,7 +43,9 @@ export function legalFor(state, seat) {
   const toCall = Math.min(toCallRaw, stack);
   const maxRaiseTo = roundHalf(state.streetInvested[seat] + stack);
   const minRaiseTo = Math.min(roundHalf(state.currentBet + state.lastRaiseSize), maxRaiseTo);
-  const opponentAllIn = state.stacks[opponent(seat)] === 0;
+  const opponentAllIn = state.seats
+    ? state.seats.some(other => other !== seat && !state.folded[other] && state.stacks[other] === 0)
+    : state.stacks[opponent(seat)] === 0;
   const canBet = !opponentAllIn && state.currentBet === 0 && stack > 0;
   const canRaise = !opponentAllIn && state.currentBet > 0 && stack > toCallRaw && stack > 0;
   return {

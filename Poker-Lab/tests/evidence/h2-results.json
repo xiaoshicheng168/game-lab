@@ -1,0 +1,88 @@
+{
+  "checks": [
+    {
+      "label": "H1 测试文件与 Git 基线逐字相同",
+      "passed": true,
+      "detail": "b47ecc9d7e95524f9102fdbfff60f3c830f9e771847c9549af55de172274b27a"
+    },
+    {
+      "label": "盲注、四街顺序、固定物理座位和按钮四次轮转",
+      "passed": true
+    },
+    {
+      "label": "全下后只有跟注/弃牌；摊牌才检查活跃玩家累计投入",
+      "passed": true
+    },
+    {
+      "label": "BB 特殊规则及各位置开池/防守/3bet",
+      "passed": true
+    },
+    {
+      "label": "多路复用所有单挑阈值且理由用 e_all",
+      "passed": true
+    },
+    {
+      "label": "复盘价格与领先阈值边界、全下跟注、worst",
+      "passed": true
+    },
+    {
+      "label": "缓存区分对手集合；各街 3000 抽样；平分按 1/N",
+      "passed": true
+    },
+    {
+      "label": "枚举牌面数等于组合数，且每个组合唯一",
+      "passed": true
+    },
+    {
+      "label": "缓存不序列化范围；命中、冷缓存和清空后行动重放一致",
+      "passed": true
+    },
+    {
+      "label": "旧记录显示/导出原样保留、空状态、HTML 转义",
+      "passed": true
+    },
+    {
+      "label": "正式 createSession 同 seed 重放一致",
+      "passed": true
+    },
+    {
+      "label": "FIX2 翻前零调用；hero 仅翻后 call/fold 取行动前真实胜率",
+      "passed": true
+    },
+    {
+      "label": "1000 手正式 createSession 模拟：合法、终止、400 BB、单步 ≤300ms",
+      "passed": true,
+      "detail": {
+        "startedAt": "2026-12-06T04:08:05.460Z",
+        "finishedAt": "2026-12-06T04:08:28.188Z",
+        "node": "v24.22.3",
+        "seed": "h2-simulation",
+        "heroRngSeed": 20261206,
+        "hands": 1000,
+        "steps": 9977,
+        "maxHandSteps": 25,
+        "ai": {
+          "count": 6593,
+          "p50": 0.014666000000033819,
+          "p95": 8.482834000002185,
+          "p99": 12.662959000000228,
+          "max": 31.257542000000285,
+          "over300ms": 0
+        },
+        "hero": {
+          "count": 3384,
+          "p50": 0.06375000000116415,
+          "p95": 6.7508340000003955,
+          "p99": 10.054374999999709,
+          "max": 114.44104199999947,
+          "over300ms": 0
+        },
+        "slowDecisions": []
+      }
+    }
+  ],
+  "totals": {
+    "passed": 13,
+    "checks": 13
+  }
+}

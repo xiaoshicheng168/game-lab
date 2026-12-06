@@ -133,7 +133,7 @@
     "js/engine.js": "289c5d52579fa971906f0d71b68a3e3bde727a5e7bf4db6f9f8831dcc65e47dd",
     "js/storage.js": "54ac6ef23ebad34495eaa3be826de5a494c59dd8e26598acd32f9ed0b45babf9",
     "server.py": "47125f8198018d70a8b5dc2f7cfd1acf5c5000af18deb5e5cb6d7b3eca838356",
-    "tests/browser.js": "8a7c5680bbb4141c38c0c9d0988335d2e2b9b804b4ddb6d3ca566aabd17a1e4b",
+    "tests/browser.js": "f142d80fb8be62380f58fcab2d426022e401c7a65ca101328afe2955f9301571",
     "tests/run-engine.mjs": "12615baac89a2278ef129750933ad951a6dbbe27f3658398c432a281615d5380",
     "tests/check-files.py": "ba380e593e58c6d944981d335d702c076edd95867d585c360c70fbc4cd14ca77",
     "DELIVERY.md": "a8b16193acb80d59155fd9e215b435fe3f5281cdb01267f28bcbe1256ad10af3"

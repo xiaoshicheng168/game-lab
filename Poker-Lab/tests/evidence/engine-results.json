@@ -1,14 +1,14 @@
 {
   "scope": "Pure JavaScript engine, question bank, report generation and JavaScript syntax only; no browser, IndexedDB or HTTP integration tested.",
-  "executedAt": "2026-12-05T22:04:45.078Z",
+  "executedAt": "2026-12-06T04:06:30.474Z",
   "nodeVersion": "v24.22.3",
   "executable": "/Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node",
   "totals": {
     "tests": 49,
     "passed": 49,
     "failed": 0,
-    "syntaxFiles": 23,
-    "syntaxPassed": 23
+    "syntaxFiles": 32,
+    "syntaxPassed": 32
   },
   "results": [
     {
@@ -238,7 +238,35 @@
       "passed": true
     },
     {
+      "path": "js/multi-ai.js",
+      "passed": true
+    },
+    {
+      "path": "js/multi-engine.js",
+      "passed": true
+    },
+    {
+      "path": "js/multi-equity.js",
+      "passed": true
+    },
+    {
+      "path": "js/multi-session.js",
+      "passed": true
+    },
+    {
+      "path": "js/multi-view.js",
+      "passed": true
+    },
+    {
       "path": "js/play-engine.js",
+      "passed": true
+    },
+    {
+      "path": "js/play-history.js",
+      "passed": true
+    },
+    {
+      "path": "js/play-review.js",
       "passed": true
     },
     {
@@ -287,6 +315,14 @@
     },
     {
       "path": "tests/run-h1.mjs",
+      "passed": true
+    },
+    {
+      "path": "tests/run-h2-equity.mjs",
+      "passed": true
+    },
+    {
+      "path": "tests/run-h2.mjs",
       "passed": true
     },
     {

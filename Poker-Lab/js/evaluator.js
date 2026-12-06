@@ -97,11 +97,13 @@ function straightHigh(mask) {
   return 0;
 }
 
-function packTop(mask, count) {
-  const out = [];
-  for (let v = 14; v >= 2 && out.length < count; v--) if (mask & (1 << v)) out.push(v);
-  while (out.length < count) out.push(0);
-  return out;
+// Pack kickers directly into score digits without allocating per evaluated hand.
+function packTop(mask, count, weight = 1e8) {
+  let packed = 0, found = 0;
+  for (let v = 14; v >= 2 && found < count; v--) if (mask & (1 << v)) {
+    packed += v * weight; weight /= 100; found++;
+  }
+  return packed;
 }
 
 export function scoreBest(cards) {
@@ -138,7 +140,7 @@ function score7(cards) {
   }
 
   if (quad) {
-    const kicker = topRankExcluding(mask, [quad]);
+    const kicker = topRankExcluding(mask, quad);
     return 7e10 + quad * 1e8 + kicker * 1e6;
   }
   if (trip && (pair || trip2)) {
@@ -146,29 +148,25 @@ function score7(cards) {
     return 6e10 + trip * 1e8 + second * 1e6;
   }
   if (flushSuit >= 0) {
-    const [a, b, c, d, e] = packTop(suitMask[flushSuit], 5);
-    return 5e10 + a * 1e8 + b * 1e6 + c * 1e4 + d * 1e2 + e;
+    return 5e10 + packTop(suitMask[flushSuit], 5);
   }
   const straight = straightHigh(mask);
   if (straight) return 4e10 + straight * 1e8;
   if (trip) {
-    const [a, b] = packTop(singles, 2);
-    return 3e10 + trip * 1e8 + a * 1e6 + b * 1e4;
+    return 3e10 + trip * 1e8 + packTop(singles, 2, 1e6);
   }
   if (pair && pair2) {
-    const kicker = topRankExcluding(mask, [pair, pair2]);
+    const kicker = topRankExcluding(mask, pair, pair2);
     return 2e10 + pair * 1e8 + pair2 * 1e6 + kicker * 1e4;
   }
   if (pair) {
-    const [a, b, c] = packTop(singles, 3);
-    return 1e10 + pair * 1e8 + a * 1e6 + b * 1e4 + c * 1e2;
+    return 1e10 + pair * 1e8 + packTop(singles, 3, 1e6);
   }
-  const [a, b, c, d, e] = packTop(mask, 5);
-  return a * 1e8 + b * 1e6 + c * 1e4 + d * 1e2 + e;
+  return packTop(mask, 5);
 }
 
-function topRankExcluding(mask, excluded) {
-  for (let v = 14; v >= 2; v--) if ((mask & (1 << v)) && !excluded.includes(v)) return v;
+function topRankExcluding(mask, first, second = 0) {
+  for (let v = 14; v >= 2; v--) if ((mask & (1 << v)) && v !== first && v !== second) return v;
   return 0;
 }
 

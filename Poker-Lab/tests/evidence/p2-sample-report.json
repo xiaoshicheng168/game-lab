@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "appVersion": "0.1.0-alpha",
   "bankVersion": "1.1.0",
-  "exportedAt": "2026-12-05T22:04:45.909Z",
+  "exportedAt": "2026-12-06T04:06:30.758Z",
   "storageMode": "indexeddb",
   "units": "BB（大盲，虚拟筹码）",
   "coachBrief": "请作为 Game Theory Coach 阅读本报告：先区分客观错误、策略偏离和信息不足；结合题设、判断理由、信心与重复作答分析思维模式。策略参考不是 GTO 解，不将合法的不同策略直接判错。优先讨论高信心客观错误与重复卡点，再给出一个下一步练习建议。不要推断真实资金盈亏，也不要把样本内正确率当作实战水平。",
@@ -299,12 +299,12 @@
       "persistence": "indexeddb"
     },
     {
-      "id": "6879bbb0-d976-47ae-8429-4791fd7fe6df",
+      "id": "6d72040f-631d-4995-8212-5f4909fa000c",
       "schemaVersion": 1,
       "appVersion": "0.1.0-alpha",
       "bankVersion": "1.1.0",
-      "sessionId": "a627180f-4fc1-4290-8d6d-b1a6c5afefee",
-      "createdAt": "2026-12-05T22:04:45.753Z",
+      "sessionId": "e35fa528-0a9d-4e2b-a893-7e6e24fa2163",
+      "createdAt": "2026-12-06T04:06:30.707Z",
       "questionId": "HR01-b",
       "familyId": "HR01",
       "topic": "handRanking",
@@ -459,10 +459,10 @@
         "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
       },
       "validationEvents": [],
-      "durationMs": 2,
+      "durationMs": 1,
       "persistence": "indexeddb",
       "diagnosis": {
-        "runId": "5b109394-0389-4258-aca1-7a684fd38457",
+        "runId": "aad3e500-fab2-4280-8907-39d0f0d66ed9",
         "index": 1,
         "total": 6,
         "category": "牌型识别",
@@ -486,12 +486,12 @@
       }
     },
     {
-      "id": "d90dd98d-5280-4b77-aae4-5ad5e2e748a7",
+      "id": "3d0b189f-0619-4ad5-a584-698469fd86b7",
       "schemaVersion": 1,
       "appVersion": "0.1.0-alpha",
       "bankVersion": "1.1.0",
-      "sessionId": "a627180f-4fc1-4290-8d6d-b1a6c5afefee",
-      "createdAt": "2026-12-05T22:04:45.757Z",
+      "sessionId": "e35fa528-0a9d-4e2b-a893-7e6e24fa2163",
+      "createdAt": "2026-12-06T04:06:30.709Z",
       "questionId": "HR02-v",
       "familyId": "HR02",
       "topic": "handRanking",
@@ -647,7 +647,7 @@
       "durationMs": 1,
       "persistence": "indexeddb",
       "diagnosis": {
-        "runId": "5b109394-0389-4258-aca1-7a684fd38457",
+        "runId": "aad3e500-fab2-4280-8907-39d0f0d66ed9",
         "index": 2,
         "total": 6,
         "category": "牌型识别",
@@ -671,12 +671,12 @@
       }
     },
     {
-      "id": "8a40b47c-8d22-4a01-8710-740444a24e86",
+      "id": "0ddf80f3-60b0-4085-b2f4-fbcf1fe766dc",
       "schemaVersion": 1,
       "appVersion": "0.1.0-alpha",
       "bankVersion": "1.1.0",
-      "sessionId": "a627180f-4fc1-4290-8d6d-b1a6c5afefee",
-      "createdAt": "2026-12-05T22:04:45.762Z",
+      "sessionId": "e35fa528-0a9d-4e2b-a893-7e6e24fa2163",
+      "createdAt": "2026-12-06T04:06:30.710Z",
       "questionId": "PO01-v",
       "familyId": "PO01",
       "topic": "position",
@@ -826,10 +826,10 @@
         "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
       },
       "validationEvents": [],
-      "durationMs": 2,
+      "durationMs": 0,
       "persistence": "indexeddb",
       "diagnosis": {
-        "runId": "5b109394-0389-4258-aca1-7a684fd38457",
+        "runId": "aad3e500-fab2-4280-8907-39d0f0d66ed9",
         "index": 3,
         "total": 6,
         "category": "位置",
@@ -853,12 +853,12 @@
       }
     },
     {
-      "id": "d205bc39-750c-486f-8322-f07bb6760e3c",
+      "id": "04ac8f6c-28f8-45fe-8012-252c9e63415a",
       "schemaVersion": 1,
       "appVersion": "0.1.0-alpha",
       "bankVersion": "1.1.0",
-      "sessionId": "a627180f-4fc1-4290-8d6d-b1a6c5afefee",
-      "createdAt": "2026-12-05T22:04:45.769Z",
+      "sessionId": "e35fa528-0a9d-4e2b-a893-7e6e24fa2163",
+      "createdAt": "2026-12-06T04:06:30.712Z",
       "questionId": "OD01-b",
       "familyId": "OD01",
       "topic": "odds",
@@ -1006,10 +1006,10 @@
         "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
       },
       "validationEvents": [],
-      "durationMs": 3,
+      "durationMs": 1,
       "persistence": "indexeddb",
       "diagnosis": {
-        "runId": "5b109394-0389-4258-aca1-7a684fd38457",
+        "runId": "aad3e500-fab2-4280-8907-39d0f0d66ed9",
         "index": 4,
         "total": 6,
         "category": "赔率",
@@ -1033,12 +1033,12 @@
       }
     },
     {
-      "id": "9ecd549f-2a28-455e-8a1b-3ff79a12ef3c",
+      "id": "badc8617-db33-48c7-a640-812ec2185eb5",
       "schemaVersion": 1,
       "appVersion": "0.1.0-alpha",
       "bankVersion": "1.1.0",
-      "sessionId": "a627180f-4fc1-4290-8d6d-b1a6c5afefee",
-      "createdAt": "2026-12-05T22:04:45.776Z",
+      "sessionId": "e35fa528-0a9d-4e2b-a893-7e6e24fa2163",
+      "createdAt": "2026-12-06T04:06:30.713Z",
       "questionId": "RF01-b",
       "familyId": "RF01",
       "topic": "handRanking",
@@ -1183,10 +1183,10 @@
         "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
       },
       "validationEvents": [],
-      "durationMs": 2,
+      "durationMs": 1,
       "persistence": "indexeddb",
       "diagnosis": {
-        "runId": "5b109394-0389-4258-aca1-7a684fd38457",
+        "runId": "aad3e500-fab2-4280-8907-39d0f0d66ed9",
         "index": 5,
         "total": 6,
         "category": "下注流程",
@@ -1210,12 +1210,12 @@
       }
     },
     {
-      "id": "dc9ad960-fffb-4ad2-93f1-f36f3b17b238",
+      "id": "b4b645aa-7462-41f4-8d7f-cb5eb993cd5f",
       "schemaVersion": 1,
       "appVersion": "0.1.0-alpha",
       "bankVersion": "1.1.0",
-      "sessionId": "a627180f-4fc1-4290-8d6d-b1a6c5afefee",
-      "createdAt": "2026-12-05T22:04:45.786Z",
+      "sessionId": "e35fa528-0a9d-4e2b-a893-7e6e24fa2163",
+      "createdAt": "2026-12-06T04:06:30.715Z",
       "questionId": "RF03-v",
       "familyId": "RF03",
       "topic": "handRanking",
@@ -1364,16 +1364,16 @@
         "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
       },
       "validationEvents": [],
-      "durationMs": 4,
+      "durationMs": 0,
       "persistence": "indexeddb",
       "diagnosis": {
-        "runId": "5b109394-0389-4258-aca1-7a684fd38457",
+        "runId": "aad3e500-fab2-4280-8907-39d0f0d66ed9",
         "index": 6,
         "total": 6,
         "category": "下注流程",
         "status": "completed",
         "mistakenTopic": null,
-        "finishedAt": "2026-12-05T22:04:45.786Z",
+        "finishedAt": "2026-12-06T04:06:30.715Z",
         "result": {
           "answeredCount": 6,
           "total": 6,
@@ -1392,12 +1392,12 @@
       }
     },
     {
-      "id": "d5f80f9d-80ee-462f-a18e-7be46f3b8866",
+      "id": "dca22e61-ab0b-4ec3-9abe-ff04e4246ac5",
       "schemaVersion": 1,
       "appVersion": "0.1.0-alpha",
       "bankVersion": "1.1.0",
-      "sessionId": "57cb9c4c-d341-4df5-a796-1d73607f22fc",
-      "createdAt": "2026-12-05T22:04:45.837Z",
+      "sessionId": "93cda376-3be8-479f-8a4b-85255f64a4e7",
+      "createdAt": "2026-12-06T04:06:30.730Z",
       "questionId": "HR01-b",
       "familyId": "HR01",
       "topic": "handRanking",
@@ -1552,7 +1552,7 @@
         "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
       },
       "validationEvents": [],
-      "durationMs": 1,
+      "durationMs": 0,
       "persistence": "indexeddb",
       "attribution": {
         "selfNote": "我把同花误当成答案。\n## <script> [复盘](x)",
@@ -1565,12 +1565,12 @@
       }
     },
     {
-      "id": "c74348f1-f7db-420e-8461-b8f9a4fc7a66",
+      "id": "bb2bbb6c-6d73-46d9-b302-47aa1fb551ae",
       "schemaVersion": 1,
       "appVersion": "0.1.0-alpha",
       "bankVersion": "1.1.0",
-      "sessionId": "1e86aa01-92e2-48f7-a5e9-30de955150cf",
-      "createdAt": "2026-12-05T22:04:45.905Z",
+      "sessionId": "eb7c9f28-a352-4c93-b387-0b1bf0b8511b",
+      "createdAt": "2026-12-06T04:06:30.757Z",
       "questionId": "HR03-b",
       "familyId": "HR03",
       "topic": "handRanking",
@@ -1736,7 +1736,7 @@
         "accuracyThreshold": 0.6,
         "coverageTarget": 8,
         "nextTopic": "position",
-        "checkedAt": "2026-12-05T22:04:45.905Z"
+        "checkedAt": "2026-12-06T04:06:30.757Z"
       }
     }
   ]
