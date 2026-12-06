@@ -1,0 +1,75 @@
+{
+  "scope": "Offline R1 content, real render/event integration, P2 memory IndexedDB transactions, exact comparison to the current TASK.md, independent 21-combination oracle and static width arithmetic. No HTTP server, browser layout or real browser storage accessed.",
+  "executedAt": "2026-12-05T22:04:46.294Z",
+  "nodeVersion": "v24.22.3",
+  "taskSource": "/Users/xiaoshicheng168/OpenBot/Agents/agent-cb8bea18-527f-4e3a-8cf9-cab0ccbbc3cb/Poker-Lab-handoff/R1-%E8%A7%84%E5%88%99%E5%85%A5%E9%97%A8/TASK.md",
+  "taskSha256": "2131ac1e141160e3ddf9c12876c73ba10e0be84357215194a28fc0552ce3781c",
+  "totals": {
+    "tests": 15,
+    "passed": 15,
+    "failed": 0
+  },
+  "stoppedOnFirstFailure": false,
+  "results": [
+    {
+      "label": "施工边界：42 题、引擎、存储、服务器、统计/报告和原测试字节不变",
+      "passed": true
+    },
+    {
+      "label": "真实导航：入口在练习室之前，#rules 可直达，离开/返回不重复挂载",
+      "passed": true
+    },
+    {
+      "label": "第 1 节：六座位逐步高亮，翻前/翻后顺序及弃牌跳过正确",
+      "passed": true
+    },
+    {
+      "label": "第 2 节：真实点击逐街发牌 0/3/4/5、轮次及重置",
+      "passed": true
+    },
+    {
+      "label": "第 3 节：四个局面 × 五个行动 × 金额边界，直接与引擎返回逐项比对",
+      "passed": true
+    },
+    {
+      "label": "第 4 节：十档名称降序、每档五张实际牌型与点击示例正确",
+      "passed": true
+    },
+    {
+      "label": "7 选 5：穷举全部 21 组合，唯一最强五张及真实高亮一致",
+      "passed": true
+    },
+    {
+      "label": "第 5 节：边界/来源原文、起手牌全部核定值逐字比对且降序",
+      "passed": true
+    },
+    {
+      "label": "第 5 节：A/B/C 牌面与每街胜率直接比对当前 TASK.md，点击和胜率条同步",
+      "passed": true
+    },
+    {
+      "label": "牌面唯一性：每组完整用牌及所有街均无重复，同一物理牌仅出现一次",
+      "passed": true
+    },
+    {
+      "label": "人数影响：四项百分比逐字比对任务书、切换人数同步展示",
+      "passed": true
+    },
+    {
+      "label": "真实小测事件：缺答不落盘，错答/纠正可保存，刷新恢复五节；attempts/统计/导出不变",
+      "passed": true
+    },
+    {
+      "label": "localStorage 独立键、不可用/损坏降级及内容规范化，不接入训练存储",
+      "passed": true
+    },
+    {
+      "label": "学后跳转：五节均进入对应练习方向，跳转本身不新增作答",
+      "passed": true
+    },
+    {
+      "label": "窄屏静态约束：五列导航可收缩、内容可换行，320/375px 牌桌/五张牌几何留在容器内",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+POKER-ITER-002 · P1 收尾跟进（仅修测试环境，不改产品逻辑）。
+
+背景：P1 的 24 道新题已落盘且功能正确（浏览器已验证新方向「规则与牌型」渲染、选项与答案正确；引擎回归 49/49、语法 9/9 通过）。当前唯一失败项是 tests/run-p1.mjs 的「离线执行真实视图函数」测试：你在 VM 中移除了 app.js 的 import 后没有提供 DB_NAME，导致 app.js 顶层计算 databaseName 时抛 ReferenceError: DB_NAME is not defined。
+
+请完成以下收尾：
+1. 修复 tests/run-p1.mjs 的离线视图测试环境：为 VM 提供 storage.js 导出的 DB_NAME（或等效地 mock 出 databaseName 计算所需的依赖），使该测试真正执行方向筛选、题型计数、配对导航、统计/历史断言。
+2. 重新运行 `/Applications/ChatGPT.app/Contents/Resources/node tests/run-p1.mjs`，确保 49/49 全部通过。
+3. 运行完工静态检查 `python3 -B tests/check-files.py`，确认链接与资源引用仍通过（README/DELIVERY/index 等引用新文件后仍完整）。
+4. 更新 tests/evidence/p1-results.json（49/49）与 RECEIPT.md（把「停止于 1 失败」改为「已闭环」，并记录静态检查结果）。
+
+严格边界：只改 tests/run-p1.mjs 与证据/RECEIPT 文档；不改 js/app.js、js/questions.js、js/engine.js、js/storage.js、js/reports.js 等产品逻辑；不启动 HTTP 服务器；不进入 P2/P3；不修改 Poker-Lab 之外的文件。若修复后仍有真实失败，如实汇报，不要为了通过而放松断言。

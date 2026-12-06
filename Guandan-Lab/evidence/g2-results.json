@@ -1,0 +1,186 @@
+{
+  "task": "GUANDAN-G2",
+  "startedAt": "2026-11-28T14:11:33.521Z",
+  "completedAt": "2026-11-28T14:11:36.126Z",
+  "durationMs": 2604,
+  "passed": true,
+  "passedCount": 23,
+  "total": 23,
+  "httpServerStarted": false,
+  "browserLayoutVerified": false,
+  "geometry": [
+    {
+      "viewport": 320,
+      "contentWidth": 296,
+      "handViewport": 266,
+      "handTrackWidth": 840,
+      "rows": 2,
+      "columns": 14,
+      "cardWidth": 52,
+      "cardHeight": 76,
+      "seatWidth": 84,
+      "pageRight": 293,
+      "pageOverflow": 0,
+      "method": "CSS cascade + border-box arithmetic + explicit grid/scroll containment; not browser layout"
+    },
+    {
+      "viewport": 375,
+      "contentWidth": 351,
+      "handViewport": 321,
+      "handTrackWidth": 840,
+      "rows": 2,
+      "columns": 14,
+      "cardWidth": 52,
+      "cardHeight": 76,
+      "seatWidth": 102.33,
+      "pageRight": 348,
+      "pageOverflow": 0,
+      "method": "CSS cascade + border-box arithmetic + explicit grid/scroll containment; not browser layout"
+    }
+  ],
+  "cardLayout": [
+    {
+      "viewport": 320,
+      "cards": 135,
+      "lines": 1,
+      "cardWidth": 52,
+      "cardHeight": 76,
+      "contentWidth": 34,
+      "maxFaceWidth": 34,
+      "maxTenWidth": 31.328125,
+      "maxCardScrollWidth": 48,
+      "minCardClientWidth": 48,
+      "wildcardBadges": 4,
+      "minimumBadgeGap": 24.421875,
+      "pageOverflow": 0,
+      "method": "Offline headless Chrome; actual game-view DOM + production CSS in file-based iframes; no HTTP server"
+    },
+    {
+      "viewport": 375,
+      "cards": 135,
+      "lines": 1,
+      "cardWidth": 52,
+      "cardHeight": 76,
+      "contentWidth": 34,
+      "maxFaceWidth": 34,
+      "maxTenWidth": 31.328125,
+      "maxCardScrollWidth": 48,
+      "minCardClientWidth": 48,
+      "wildcardBadges": 4,
+      "minimumBadgeGap": 24.421875,
+      "pageOverflow": 0,
+      "method": "Offline headless Chrome; actual game-view DOM + production CSS in file-based iframes; no HTTP server"
+    },
+    {
+      "viewport": 1098,
+      "cards": 135,
+      "lines": 1,
+      "cardWidth": 52,
+      "cardHeight": 76,
+      "contentWidth": 34,
+      "maxFaceWidth": 34,
+      "maxTenWidth": 31.328125,
+      "maxCardScrollWidth": 48,
+      "minCardClientWidth": 48,
+      "wildcardBadges": 4,
+      "minimumBadgeGap": 24.421875,
+      "pageOverflow": 0,
+      "method": "Offline headless Chrome; actual game-view DOM + production CSS in file-based iframes; no HTTP server"
+    }
+  ],
+  "coverage": "TASK §2.4 DOM fixture 与 320/375px 静态几何；320/375/1098px 离线真实排版夹具覆盖全部点数、宽度、aria-label 和配角标；路由、存储隔离与 G0 源码指纹；页面交互由发起方浏览器复验",
+  "results": [
+    {
+      "name": "手牌排版 · 全点数完整牌面与 aria-label；10 与逢人配保留完整可读文本",
+      "passed": true
+    },
+    {
+      "name": "手牌排版 · 320px 全点数单行、scrollWidth ≤ clientWidth、配角标不遮挡",
+      "passed": true
+    },
+    {
+      "name": "手牌排版 · 375px 全点数单行、scrollWidth ≤ clientWidth、配角标不遮挡",
+      "passed": true
+    },
+    {
+      "name": "手牌排版 · 1098px 全点数单行、scrollWidth ≤ clientWidth、配角标不遮挡",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 视图渲染：27 张独立手牌、四家剩牌、队友、级牌、领出、最大牌与 AI 提示",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 点选、取消、清空；不重建手牌 DOM，保留键盘焦点与滚动位置",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 同花同点两张实体可分别选中、分别取消",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 非法出牌给出牌型、固定张数原因，失败不扣牌",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 两小王不能成对，显示王的限制而非泛化错误",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 不能压过当前牌的具体原因；跟牌时过牌可用",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 失效实体由真实 Table 校验并显示“你手里没有这些牌”",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 领出过牌禁用且说明原因，强制派发 click 也不会改变状态",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 三家无法压牌时逐个自动过牌，本圈结束清场并再次由你领出；对手不扣牌",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 提示牌型来自 Table.hints，点击建议选中真实牌和合法声明",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 逢人配的多种解释可明确切换，按所选声明出牌",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 重新发牌取消旧 AI 任务，恢复27张且不会串局",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 你出完后 AI 继续合法出牌，三人出完后才显示完整游数",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 320px CSS 静态几何：两行手牌可滚动、页面无横向溢出",
+      "passed": true
+    },
+    {
+      "name": "2.4 · 375px CSS 静态几何：两行手牌可滚动、页面无横向溢出",
+      "passed": true
+    },
+    {
+      "name": "2.3 · app 实际路由切换：G0/G2独立视图、题目/演示/手牌状态保留、小测进度零额外写入",
+      "passed": true
+    },
+    {
+      "name": "G0 内容/演示/进度模块、原55项测试与服务代码保持原始哈希",
+      "passed": true
+    },
+    {
+      "name": "只用本地原生模块，递归检查引擎语法、无远程/模型/数据库/依赖安装",
+      "passed": true
+    },
+    {
+      "name": "收尾边界：Poker-Lab 全目录与 G1/G2 开工前快照一致",
+      "passed": true
+    }
+  ]
+}

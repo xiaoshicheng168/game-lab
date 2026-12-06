@@ -1,0 +1,1743 @@
+{
+  "format": "poker-lab-coach-report",
+  "schemaVersion": 1,
+  "appVersion": "0.1.0-alpha",
+  "bankVersion": "1.1.0",
+  "exportedAt": "2026-12-05T22:04:45.909Z",
+  "storageMode": "indexeddb",
+  "units": "BB（大盲，虚拟筹码）",
+  "coachBrief": "请作为 Game Theory Coach 阅读本报告：先区分客观错误、策略偏离和信息不足；结合题设、判断理由、信心与重复作答分析思维模式。策略参考不是 GTO 解，不将合法的不同策略直接判错。优先讨论高信心客观错误与重复卡点，再给出一个下一步练习建议。不要推断真实资金盈亏，也不要把样本内正确率当作实战水平。",
+  "scoringPolicy": {
+    "objective": "每次完整作答的客观检查全部通过才记一次正确；未将策略偏离混入客观错误。",
+    "strategy": "策略一致率排除信息不足题；参考由人工编写，非求解器。",
+    "review": "按每题最新一次记录计算，包含客观错误、规则拦截、策略待讨论、信息不足或低信心。",
+    "reasoning": "判断依据标签与理由原文保留，未进行自动语义评分。",
+    "diagnosis": "诊断是完整情境作答，与普通练习一起计入作答和覆盖统计；跳过未作答题不计数。",
+    "attribution": "自释与归因标签为学员自我报告，不评分，不修改决策反馈，也不表示真实输赢。",
+    "stage": "每方向按不同题最新客观结果：至少 5 题且通过率 ≥60%，或覆盖 min(8, 该方向总题数) 题。只提示与标记，覆盖达标不代表掌握。"
+  },
+  "summary": {
+    "attempts": 9,
+    "uniqueQuestions": 8,
+    "objectiveCorrect": 7,
+    "objectiveTotal": 9,
+    "objectiveAccuracy": 0.7777777777777778,
+    "strategyAligned": 8,
+    "strategyJudged": 9,
+    "uncertain": 0,
+    "reviewCount": 2,
+    "highConfidenceErrors": 2,
+    "ruleInterceptions": 0,
+    "averageConfidence": 4
+  },
+  "byTopic": {
+    "preflop": {
+      "attempts": 1,
+      "uniqueQuestions": 1,
+      "objectiveCorrect": 1,
+      "objectiveTotal": 1,
+      "objectiveAccuracy": 1,
+      "strategyAligned": 1,
+      "strategyJudged": 1,
+      "uncertain": 0,
+      "reviewCount": 0,
+      "highConfidenceErrors": 0,
+      "ruleInterceptions": 0,
+      "averageConfidence": 4
+    },
+    "position": {
+      "attempts": 1,
+      "uniqueQuestions": 1,
+      "objectiveCorrect": 1,
+      "objectiveTotal": 1,
+      "objectiveAccuracy": 1,
+      "strategyAligned": 0,
+      "strategyJudged": 1,
+      "uncertain": 0,
+      "reviewCount": 1,
+      "highConfidenceErrors": 0,
+      "ruleInterceptions": 0,
+      "averageConfidence": 4
+    },
+    "odds": {
+      "attempts": 1,
+      "uniqueQuestions": 1,
+      "objectiveCorrect": 1,
+      "objectiveTotal": 1,
+      "objectiveAccuracy": 1,
+      "strategyAligned": 1,
+      "strategyJudged": 1,
+      "uncertain": 0,
+      "reviewCount": 0,
+      "highConfidenceErrors": 0,
+      "ruleInterceptions": 0,
+      "averageConfidence": 4
+    },
+    "handRanking": {
+      "attempts": 6,
+      "uniqueQuestions": 5,
+      "objectiveCorrect": 4,
+      "objectiveTotal": 6,
+      "objectiveAccuracy": 0.6666666666666666,
+      "strategyAligned": 6,
+      "strategyJudged": 6,
+      "uncertain": 0,
+      "reviewCount": 1,
+      "highConfidenceErrors": 2,
+      "ruleInterceptions": 0,
+      "averageConfidence": 4
+    }
+  },
+  "stages": [
+    {
+      "topic": "handRanking",
+      "eligible": true,
+      "basis": "accuracy",
+      "uniqueQuestions": 5,
+      "objectiveCorrect": 4,
+      "objectiveAccuracy": 0.8,
+      "minimumQuestions": 5,
+      "accuracyThreshold": 0.6,
+      "coverageTarget": 8,
+      "nextTopic": "position"
+    },
+    {
+      "topic": "position",
+      "eligible": false,
+      "basis": null,
+      "uniqueQuestions": 1,
+      "objectiveCorrect": 1,
+      "objectiveAccuracy": 1,
+      "minimumQuestions": 5,
+      "accuracyThreshold": 0.6,
+      "coverageTarget": 6,
+      "nextTopic": "odds"
+    },
+    {
+      "topic": "odds",
+      "eligible": false,
+      "basis": null,
+      "uniqueQuestions": 1,
+      "objectiveCorrect": 1,
+      "objectiveAccuracy": 1,
+      "minimumQuestions": 5,
+      "accuracyThreshold": 0.6,
+      "coverageTarget": 6,
+      "nextTopic": "preflop"
+    },
+    {
+      "topic": "preflop",
+      "eligible": false,
+      "basis": null,
+      "uniqueQuestions": 1,
+      "objectiveCorrect": 1,
+      "objectiveAccuracy": 1,
+      "minimumQuestions": 5,
+      "accuracyThreshold": 0.6,
+      "coverageTarget": 6,
+      "nextTopic": null
+    }
+  ],
+  "sources": [
+    {
+      "title": "PokerStars Learn · 德州扑克规则",
+      "url": "https://www.pokerstars.com/poker/learn/lesson/texas-holdem-rules/"
+    },
+    {
+      "title": "PokerStars Learn · 位置",
+      "url": "https://www.pokerstars.com/poker/learn/lesson/position/"
+    },
+    {
+      "title": "PokerStars Learn · 底池赔率",
+      "url": "https://www.pokerstars.com/poker/learn/lesson/pot-odds/"
+    },
+    {
+      "title": "PokerStars · 牌型与同型比较",
+      "url": "https://www.pokerstars.com/poker/games/rules/hand-rankings/"
+    },
+    {
+      "title": "PokerStars · 德州扑克下注流程与行动",
+      "url": "https://www.pokerstars.com/poker/games/texas-holdem/"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "p2-fixture-71",
+      "schemaVersion": 1,
+      "appVersion": "0.1.0-alpha",
+      "bankVersion": "1.0.0",
+      "sessionId": "p2-offline",
+      "createdAt": "2020-01-01T00:01:11.000Z",
+      "questionId": "PF01-b",
+      "familyId": "PF01",
+      "topic": "preflop",
+      "variant": false,
+      "questionSnapshot": {
+        "stage": "preflop",
+        "board": [],
+        "pot": 1.5,
+        "currentBet": 1,
+        "heroCommitted": 0,
+        "stack": 100,
+        "minRaiseTo": 2,
+        "raiseAllowed": true,
+        "assumption": "六人无限注德州扑克；盲注 0.5 / 1 BB，无前注、无抽水。筹码为虚拟筹码。",
+        "history": [],
+        "seats": [
+          {
+            "position": "UTG",
+            "stack": 100,
+            "committed": 0,
+            "status": "hero",
+            "label": "轮到你行动"
+          },
+          {
+            "position": "HJ",
+            "stack": 100,
+            "committed": 0,
+            "status": "waiting",
+            "label": "等待行动"
+          },
+          {
+            "position": "CO",
+            "stack": 100,
+            "committed": 0,
+            "status": "waiting",
+            "label": "等待行动"
+          },
+          {
+            "position": "BTN",
+            "stack": 100,
+            "committed": 0,
+            "status": "waiting",
+            "label": "等待行动"
+          },
+          {
+            "position": "SB",
+            "stack": 99.5,
+            "committed": 0.5,
+            "status": "waiting",
+            "label": "小盲 0.5"
+          },
+          {
+            "position": "BB",
+            "stack": 99,
+            "committed": 1,
+            "status": "waiting",
+            "label": "大盲 1"
+          }
+        ],
+        "family": "PF01",
+        "topic": "preflop",
+        "hero": "UTG",
+        "focus": "起手牌选择",
+        "objective": {
+          "type": "number",
+          "label": "当前合法的最小加注总额是多少？",
+          "answer": 2,
+          "unit": "BB",
+          "tolerance": 0.001,
+          "explanation": "大盲为 1 BB，尚无人加注；完整加注至少增加 1 BB，因此最小加注到 2 BB。"
+        },
+        "variant": false,
+        "title": "第一枪，如何入池？",
+        "hole": [
+          "As",
+          "Qs"
+        ],
+        "prompt": "你在枪口位，第一个行动。100 BB 深度，持 A♠ Q♠。选择行动，并说明你为什么愿意或不愿意入池。",
+        "change": "基础：同花大牌，前位先行动。",
+        "strategy": {
+          "actions": [
+            "raise"
+          ],
+          "explanation": "AQs 具有较强牌力和同花潜力。本题参考主动加注入池，控制开池尺寸，并为身后再加注预留计划。",
+          "sizing": [
+            2,
+            3
+          ],
+          "uncertain": false
+        },
+        "toCall": 1,
+        "maxRaiseTo": 100,
+        "id": "PF01-b",
+        "pairId": "PF01-v"
+      },
+      "decision": {
+        "action": "raise",
+        "amount": 2,
+        "objectiveAnswer": 2,
+        "reason": "根据位置、跟注成本与题设范围做出判断。",
+        "confidence": 4
+      },
+      "feedback": {
+        "objectivelyCorrect": true,
+        "checks": [
+          {
+            "label": "当前合法的最小加注总额是多少？",
+            "pass": true,
+            "expected": "2 BB",
+            "received": 2,
+            "explanation": "大盲为 1 BB，尚无人加注；完整加注至少增加 1 BB，因此最小加注到 2 BB。"
+          }
+        ],
+        "strategyStatus": "aligned",
+        "strategyExplanation": "AQs 具有较强牌力和同花潜力。本题参考主动加注入池，控制开池尺寸，并为身后再加注预留计划。",
+        "referenceActions": [
+          "raise"
+        ],
+        "referenceSizing": [
+          2,
+          3
+        ],
+        "reviewReasons": [],
+        "needsReview": false,
+        "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
+      },
+      "validationEvents": [],
+      "durationMs": 1000,
+      "persistence": "indexeddb"
+    },
+    {
+      "id": "6879bbb0-d976-47ae-8429-4791fd7fe6df",
+      "schemaVersion": 1,
+      "appVersion": "0.1.0-alpha",
+      "bankVersion": "1.1.0",
+      "sessionId": "a627180f-4fc1-4290-8d6d-b1a6c5afefee",
+      "createdAt": "2026-12-05T22:04:45.753Z",
+      "questionId": "HR01-b",
+      "familyId": "HR01",
+      "topic": "handRanking",
+      "variant": false,
+      "questionSnapshot": {
+        "stage": "river",
+        "board": [
+          "As",
+          "Ks",
+          "Qs",
+          "Js",
+          "Ts"
+        ],
+        "pot": 4.5,
+        "currentBet": 0,
+        "heroCommitted": 0,
+        "stack": 98,
+        "minRaiseTo": 1,
+        "raiseAllowed": true,
+        "assumption": "六人无限注德州扑克；盲注 0.5 / 1 BB，无前注、无抽水，全部为虚拟筹码。本题只考规则，动作区任选合法动作。比较题里的甲、乙、丙是独立的五张牌示例，不是同桌对手的暗牌；花色不分大小。",
+        "history": [
+          "UTG、HJ、CO 弃牌",
+          "BTN 加注到 2 BB；SB 弃牌，BB 跟注",
+          "翻牌双方过牌",
+          "转牌双方过牌",
+          "河牌 BB 过牌"
+        ],
+        "seats": [
+          {
+            "position": "UTG",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "HJ",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "CO",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "BTN",
+            "stack": 98,
+            "committed": 0,
+            "status": "hero",
+            "label": "轮到你行动"
+          },
+          {
+            "position": "SB",
+            "stack": 99.5,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "BB",
+            "stack": 98,
+            "committed": 0,
+            "status": "active",
+            "label": "过牌"
+          }
+        ],
+        "topic": "handRanking",
+        "hero": "BTN",
+        "family": "HR01",
+        "variant": false,
+        "title": "最大的牌型在公共牌上",
+        "focus": "皇家同花顺与十种牌型顺序",
+        "hole": [
+          "7c",
+          "2d"
+        ],
+        "prompt": "公共牌为 A♠ K♠ Q♠ J♠ 10♠，你的手牌为 7♣ 2♦。从七张中选五张，最强牌型是什么？它在十种牌型中排第几？",
+        "change": "基础：最强五张全部来自公共牌，可不使用手牌。",
+        "objective": {
+          "type": "choice",
+          "label": "最强牌型及其排名是？",
+          "options": [
+            {
+              "value": "royal",
+              "label": "皇家同花顺；第一，最大牌型"
+            },
+            {
+              "value": "flush",
+              "label": "同花；第五"
+            },
+            {
+              "value": "straight",
+              "label": "顺子；第六"
+            }
+          ],
+          "answer": "royal",
+          "explanation": "A♠ K♠ Q♠ J♠ 10♠ 是皇家同花顺，也是 A 顶同花顺。由大到小：皇家同花顺 > 同花顺（非皇家）> 四条 > 葫芦 > 同花 > 顺子 > 三条 > 两对 > 一对 > 高牌；可以使用 0、1 或 2 张手牌组成最强五张。"
+        },
+        "toCall": 0,
+        "maxRaiseTo": 98,
+        "id": "HR01-b",
+        "pairId": "HR01-v",
+        "strategy": {
+          "actions": [
+            "check",
+            "bet",
+            "fold"
+          ],
+          "explanation": "A♠ K♠ Q♠ J♠ 10♠ 是皇家同花顺，也是 A 顶同花顺。由大到小：皇家同花顺 > 同花顺（非皇家）> 四条 > 葫芦 > 同花 > 顺子 > 三条 > 两对 > 一对 > 高牌；可以使用 0、1 或 2 张手牌组成最强五张。 本题不比较行动收益；任一合法动作都记为与参考一致，知识题按唯一答案判定。",
+          "sizing": null,
+          "uncertain": false
+        }
+      },
+      "decision": {
+        "action": "check",
+        "amount": null,
+        "objectiveAnswer": "flush",
+        "reason": "根据位置、跟注成本与题设范围做出判断。",
+        "reasonTags": [
+          "直觉"
+        ],
+        "confidence": 4
+      },
+      "feedback": {
+        "objectivelyCorrect": false,
+        "checks": [
+          {
+            "label": "最强牌型及其排名是？",
+            "pass": false,
+            "expected": "皇家同花顺；第一，最大牌型",
+            "received": "flush",
+            "explanation": "A♠ K♠ Q♠ J♠ 10♠ 是皇家同花顺，也是 A 顶同花顺。由大到小：皇家同花顺 > 同花顺（非皇家）> 四条 > 葫芦 > 同花 > 顺子 > 三条 > 两对 > 一对 > 高牌；可以使用 0、1 或 2 张手牌组成最强五张。"
+          }
+        ],
+        "strategyStatus": "aligned",
+        "strategyExplanation": "A♠ K♠ Q♠ J♠ 10♠ 是皇家同花顺，也是 A 顶同花顺。由大到小：皇家同花顺 > 同花顺（非皇家）> 四条 > 葫芦 > 同花 > 顺子 > 三条 > 两对 > 一对 > 高牌；可以使用 0、1 或 2 张手牌组成最强五张。 本题不比较行动收益；任一合法动作都记为与参考一致，知识题按唯一答案判定。",
+        "referenceActions": [
+          "check",
+          "bet",
+          "fold"
+        ],
+        "referenceSizing": null,
+        "reviewReasons": [
+          "客观错误"
+        ],
+        "needsReview": true,
+        "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
+      },
+      "validationEvents": [],
+      "durationMs": 2,
+      "persistence": "indexeddb",
+      "diagnosis": {
+        "runId": "5b109394-0389-4258-aca1-7a684fd38457",
+        "index": 1,
+        "total": 6,
+        "category": "牌型识别",
+        "status": "in-progress",
+        "mistakenTopic": "handRanking",
+        "result": {
+          "answeredCount": 1,
+          "total": 6,
+          "objectiveCorrect": 0,
+          "mistakes": [
+            {
+              "questionId": "HR01-b",
+              "topic": "handRanking",
+              "category": "牌型识别"
+            }
+          ],
+          "recommendedTopics": [
+            "handRanking"
+          ]
+        }
+      }
+    },
+    {
+      "id": "d90dd98d-5280-4b77-aae4-5ad5e2e748a7",
+      "schemaVersion": 1,
+      "appVersion": "0.1.0-alpha",
+      "bankVersion": "1.1.0",
+      "sessionId": "a627180f-4fc1-4290-8d6d-b1a6c5afefee",
+      "createdAt": "2026-12-05T22:04:45.757Z",
+      "questionId": "HR02-v",
+      "familyId": "HR02",
+      "topic": "handRanking",
+      "variant": true,
+      "questionSnapshot": {
+        "stage": "river",
+        "board": [
+          "2c",
+          "2s",
+          "2h",
+          "7d",
+          "9c"
+        ],
+        "pot": 4.5,
+        "currentBet": 0,
+        "heroCommitted": 0,
+        "stack": 98,
+        "minRaiseTo": 1,
+        "raiseAllowed": true,
+        "assumption": "六人无限注德州扑克；盲注 0.5 / 1 BB，无前注、无抽水，全部为虚拟筹码。本题只考规则，动作区任选合法动作。比较题里的甲、乙、丙是独立的五张牌示例，不是同桌对手的暗牌；花色不分大小。",
+        "history": [
+          "UTG、HJ、CO 弃牌",
+          "BTN 加注到 2 BB；SB 弃牌，BB 跟注",
+          "翻牌双方过牌",
+          "转牌双方过牌",
+          "河牌 BB 过牌"
+        ],
+        "seats": [
+          {
+            "position": "UTG",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "HJ",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "CO",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "BTN",
+            "stack": 98,
+            "committed": 0,
+            "status": "hero",
+            "label": "轮到你行动"
+          },
+          {
+            "position": "SB",
+            "stack": 99.5,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "BB",
+            "stack": 98,
+            "committed": 0,
+            "status": "active",
+            "label": "过牌"
+          }
+        ],
+        "topic": "handRanking",
+        "hero": "BTN",
+        "family": "HR02",
+        "variant": true,
+        "title": "大对子配小三条",
+        "focus": "葫芦识别与七选五",
+        "hole": [
+          "Kh",
+          "Kd"
+        ],
+        "prompt": "你持 K♥ K♦，公共牌 2♣ 2♠ 2♥ 7♦ 9♣。最强五张是 K♥ K♦ 2♣ 2♠ 2♥，这是什么牌型？",
+        "change": "变化：四张相同点数变为三条 2 加一对 K。",
+        "objective": {
+          "type": "choice",
+          "label": "最强五张的牌型是？",
+          "options": [
+            {
+              "value": "twoPair",
+              "label": "两对：K 和 2"
+            },
+            {
+              "value": "trips",
+              "label": "只有三条 2"
+            },
+            {
+              "value": "fullHouse",
+              "label": "葫芦：三条 2 + 一对 K"
+            }
+          ],
+          "answer": "fullHouse",
+          "explanation": "三张 2 与两张 K 组成葫芦，三条部分是 2，不是 K。7♦、9♣ 都不进入最强五张。"
+        },
+        "toCall": 0,
+        "maxRaiseTo": 98,
+        "id": "HR02-v",
+        "pairId": "HR02-b",
+        "strategy": {
+          "actions": [
+            "check",
+            "bet",
+            "fold"
+          ],
+          "explanation": "三张 2 与两张 K 组成葫芦，三条部分是 2，不是 K。7♦、9♣ 都不进入最强五张。 本题不比较行动收益；任一合法动作都记为与参考一致，知识题按唯一答案判定。",
+          "sizing": null,
+          "uncertain": false
+        }
+      },
+      "decision": {
+        "action": "check",
+        "amount": null,
+        "objectiveAnswer": "fullHouse",
+        "reason": "根据位置、跟注成本与题设范围做出判断。",
+        "reasonTags": [
+          "直觉"
+        ],
+        "confidence": 4
+      },
+      "feedback": {
+        "objectivelyCorrect": true,
+        "checks": [
+          {
+            "label": "最强五张的牌型是？",
+            "pass": true,
+            "expected": "葫芦：三条 2 + 一对 K",
+            "received": "fullHouse",
+            "explanation": "三张 2 与两张 K 组成葫芦，三条部分是 2，不是 K。7♦、9♣ 都不进入最强五张。"
+          }
+        ],
+        "strategyStatus": "aligned",
+        "strategyExplanation": "三张 2 与两张 K 组成葫芦，三条部分是 2，不是 K。7♦、9♣ 都不进入最强五张。 本题不比较行动收益；任一合法动作都记为与参考一致，知识题按唯一答案判定。",
+        "referenceActions": [
+          "check",
+          "bet",
+          "fold"
+        ],
+        "referenceSizing": null,
+        "reviewReasons": [],
+        "needsReview": false,
+        "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
+      },
+      "validationEvents": [],
+      "durationMs": 1,
+      "persistence": "indexeddb",
+      "diagnosis": {
+        "runId": "5b109394-0389-4258-aca1-7a684fd38457",
+        "index": 2,
+        "total": 6,
+        "category": "牌型识别",
+        "status": "in-progress",
+        "mistakenTopic": null,
+        "result": {
+          "answeredCount": 2,
+          "total": 6,
+          "objectiveCorrect": 1,
+          "mistakes": [
+            {
+              "questionId": "HR01-b",
+              "topic": "handRanking",
+              "category": "牌型识别"
+            }
+          ],
+          "recommendedTopics": [
+            "handRanking"
+          ]
+        }
+      }
+    },
+    {
+      "id": "8a40b47c-8d22-4a01-8710-740444a24e86",
+      "schemaVersion": 1,
+      "appVersion": "0.1.0-alpha",
+      "bankVersion": "1.1.0",
+      "sessionId": "a627180f-4fc1-4290-8d6d-b1a6c5afefee",
+      "createdAt": "2026-12-05T22:04:45.762Z",
+      "questionId": "PO01-v",
+      "familyId": "PO01",
+      "topic": "position",
+      "variant": true,
+      "questionSnapshot": {
+        "stage": "preflop",
+        "board": [],
+        "pot": 1.5,
+        "currentBet": 1,
+        "heroCommitted": 0.5,
+        "stack": 99.5,
+        "minRaiseTo": 2,
+        "raiseAllowed": true,
+        "assumption": "六人无限注德州扑克；盲注 0.5 / 1 BB，无前注、无抽水。筹码为虚拟筹码。",
+        "history": [
+          "UTG 弃牌",
+          "HJ 弃牌",
+          "CO 弃牌",
+          "BTN 弃牌"
+        ],
+        "seats": [
+          {
+            "position": "UTG",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "HJ",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "CO",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "BTN",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "SB",
+            "stack": 99.5,
+            "committed": 0.5,
+            "status": "hero",
+            "label": "轮到你行动"
+          },
+          {
+            "position": "BB",
+            "stack": 99,
+            "committed": 1,
+            "status": "waiting",
+            "label": "大盲 1"
+          }
+        ],
+        "family": "PO01",
+        "topic": "position",
+        "hole": [
+          "Ks",
+          "Ts"
+        ],
+        "focus": "绝对位置与相对位置",
+        "variant": true,
+        "hero": "SB",
+        "title": "同样的牌，小盲位的代价",
+        "prompt": "前面全部弃牌，你在 SB 持 K♠ T♠，只剩 BB。手牌不变，但翻后行动顺序改变了。",
+        "change": "变化：BTN → SB。",
+        "objective": {
+          "type": "choice",
+          "label": "若 BB 跟注，翻后你处于什么位置？",
+          "options": [
+            {
+              "value": "ip",
+              "label": "有利位置 · 后行动"
+            },
+            {
+              "value": "oop",
+              "label": "不利位置 · 先行动"
+            },
+            {
+              "value": "unknown",
+              "label": "无法判断"
+            }
+          ],
+          "answer": "oop",
+          "explanation": "小盲在翻后先于大盲行动；翻前接近最后行动不代表翻后有位置。"
+        },
+        "strategy": {
+          "actions": [
+            "raise"
+          ],
+          "explanation": "本题采用简化的加注或弃牌框架，参考加注到 3–4 BB。小盲跟入也存在于一些完整策略中，所以偏离参考不等于规则错误。",
+          "sizing": [
+            3,
+            4
+          ],
+          "uncertain": false
+        },
+        "toCall": 0.5,
+        "maxRaiseTo": 100,
+        "id": "PO01-v",
+        "pairId": "PO01-b"
+      },
+      "decision": {
+        "action": "fold",
+        "amount": null,
+        "objectiveAnswer": "oop",
+        "reason": "根据位置、跟注成本与题设范围做出判断。",
+        "reasonTags": [
+          "直觉"
+        ],
+        "confidence": 4
+      },
+      "feedback": {
+        "objectivelyCorrect": true,
+        "checks": [
+          {
+            "label": "若 BB 跟注，翻后你处于什么位置？",
+            "pass": true,
+            "expected": "不利位置 · 先行动",
+            "received": "oop",
+            "explanation": "小盲在翻后先于大盲行动；翻前接近最后行动不代表翻后有位置。"
+          }
+        ],
+        "strategyStatus": "different",
+        "strategyExplanation": "本题采用简化的加注或弃牌框架，参考加注到 3–4 BB。小盲跟入也存在于一些完整策略中，所以偏离参考不等于规则错误。",
+        "referenceActions": [
+          "raise"
+        ],
+        "referenceSizing": [
+          3,
+          4
+        ],
+        "reviewReasons": [
+          "策略待讨论"
+        ],
+        "needsReview": true,
+        "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
+      },
+      "validationEvents": [],
+      "durationMs": 2,
+      "persistence": "indexeddb",
+      "diagnosis": {
+        "runId": "5b109394-0389-4258-aca1-7a684fd38457",
+        "index": 3,
+        "total": 6,
+        "category": "位置",
+        "status": "in-progress",
+        "mistakenTopic": null,
+        "result": {
+          "answeredCount": 3,
+          "total": 6,
+          "objectiveCorrect": 2,
+          "mistakes": [
+            {
+              "questionId": "HR01-b",
+              "topic": "handRanking",
+              "category": "牌型识别"
+            }
+          ],
+          "recommendedTopics": [
+            "handRanking"
+          ]
+        }
+      }
+    },
+    {
+      "id": "d205bc39-750c-486f-8322-f07bb6760e3c",
+      "schemaVersion": 1,
+      "appVersion": "0.1.0-alpha",
+      "bankVersion": "1.1.0",
+      "sessionId": "a627180f-4fc1-4290-8d6d-b1a6c5afefee",
+      "createdAt": "2026-12-05T22:04:45.769Z",
+      "questionId": "OD01-b",
+      "familyId": "OD01",
+      "topic": "odds",
+      "variant": false,
+      "questionSnapshot": {
+        "stage": "river",
+        "board": [
+          "Ah",
+          "9c",
+          "7d",
+          "4s",
+          "2h"
+        ],
+        "pot": 30,
+        "currentBet": 10,
+        "heroCommitted": 0,
+        "stack": 90,
+        "minRaiseTo": 20,
+        "raiseAllowed": false,
+        "assumption": "单挑、对手已全下，跟注后直接发完牌并摊牌；无抽水、无平局，不考虑未来下注。给定权益是练习假设，不是软件算牌结果。",
+        "history": [
+          "本轮下注前底池 20 BB",
+          "BB 将剩余 10 BB 全下",
+          "轮到 BTN（你）决策"
+        ],
+        "seats": [
+          {
+            "position": "UTG",
+            "stack": 90,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "HJ",
+            "stack": 90,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "CO",
+            "stack": 90,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "BTN",
+            "stack": 90,
+            "committed": 0,
+            "status": "hero",
+            "label": "轮到你行动"
+          },
+          {
+            "position": "SB",
+            "stack": 90,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "BB",
+            "stack": 0,
+            "committed": 10,
+            "status": "allin",
+            "label": "全下 10"
+          }
+        ],
+        "topic": "odds",
+        "hero": "BTN",
+        "focus": "跟注价格与权益",
+        "objective": {
+          "type": "number",
+          "label": "跟注至少需要多少权益才能盈亏平衡？",
+          "answer": 25,
+          "unit": "%",
+          "tolerance": 0.15,
+          "explanation": "跟注成本 ÷ 跟注后的总底池 = 10 ÷ (30 + 10)。桌面底池已包含对手下注，不要重复加一次。"
+        },
+        "objectiveActions": [
+          "call"
+        ],
+        "family": "OD01",
+        "variant": false,
+        "title": "半池下注的价格",
+        "hole": [
+          "As",
+          "Qd"
+        ],
+        "beforePot": 20,
+        "bet": 10,
+        "equity": 0.3,
+        "prompt": "河牌，下注前底池 20 BB，对手全下 10 BB。题设固定你的权益为 30%。先算门槛，再做决定。",
+        "change": "基础：半池全下，给定权益 30%。",
+        "strategy": {
+          "actions": [
+            "call"
+          ],
+          "explanation": "在题设的固定权益和无后续下注模型下，跟注 EV = 30% × 40 − 10 = +2 BB。实际牌局仍需自己估计对手范围。",
+          "sizing": null,
+          "uncertain": false
+        },
+        "toCall": 10,
+        "maxRaiseTo": 90,
+        "id": "OD01-b",
+        "pairId": "OD01-v"
+      },
+      "decision": {
+        "action": "call",
+        "amount": null,
+        "objectiveAnswer": "25",
+        "reason": "根据位置、跟注成本与题设范围做出判断。",
+        "reasonTags": [
+          "直觉"
+        ],
+        "confidence": 4
+      },
+      "feedback": {
+        "objectivelyCorrect": true,
+        "checks": [
+          {
+            "label": "跟注至少需要多少权益才能盈亏平衡？",
+            "pass": true,
+            "expected": "25 %",
+            "received": "25",
+            "explanation": "跟注成本 ÷ 跟注后的总底池 = 10 ÷ (30 + 10)。桌面底池已包含对手下注，不要重复加一次。"
+          },
+          {
+            "label": "给定权益模型内的决策",
+            "pass": true,
+            "expected": "跟注",
+            "received": "跟注",
+            "explanation": "仅在题设权益固定、无抽水且无后续下注的模型内，比较跟注与弃牌的期望。"
+          }
+        ],
+        "strategyStatus": "aligned",
+        "strategyExplanation": "在题设的固定权益和无后续下注模型下，跟注 EV = 30% × 40 − 10 = +2 BB。实际牌局仍需自己估计对手范围。",
+        "referenceActions": [
+          "call"
+        ],
+        "referenceSizing": null,
+        "reviewReasons": [],
+        "needsReview": false,
+        "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
+      },
+      "validationEvents": [],
+      "durationMs": 3,
+      "persistence": "indexeddb",
+      "diagnosis": {
+        "runId": "5b109394-0389-4258-aca1-7a684fd38457",
+        "index": 4,
+        "total": 6,
+        "category": "赔率",
+        "status": "in-progress",
+        "mistakenTopic": null,
+        "result": {
+          "answeredCount": 4,
+          "total": 6,
+          "objectiveCorrect": 3,
+          "mistakes": [
+            {
+              "questionId": "HR01-b",
+              "topic": "handRanking",
+              "category": "牌型识别"
+            }
+          ],
+          "recommendedTopics": [
+            "handRanking"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9ecd549f-2a28-455e-8a1b-3ff79a12ef3c",
+      "schemaVersion": 1,
+      "appVersion": "0.1.0-alpha",
+      "bankVersion": "1.1.0",
+      "sessionId": "a627180f-4fc1-4290-8d6d-b1a6c5afefee",
+      "createdAt": "2026-12-05T22:04:45.776Z",
+      "questionId": "RF01-b",
+      "familyId": "RF01",
+      "topic": "handRanking",
+      "variant": false,
+      "questionSnapshot": {
+        "stage": "preflop",
+        "board": [],
+        "pot": 1.5,
+        "currentBet": 1,
+        "heroCommitted": 0,
+        "stack": 100,
+        "minRaiseTo": 2,
+        "raiseAllowed": true,
+        "assumption": "六人无限注德州扑克；盲注 0.5 / 1 BB，无前注、无抽水，全部为虚拟筹码。本题只考规则，动作区任选合法动作。比较题里的甲、乙、丙是独立的五张牌示例，不是同桌对手的暗牌；花色不分大小。",
+        "history": [
+          "SB 先贴小盲 0.5 BB",
+          "BB 先贴大盲 1 BB",
+          "发完手牌，轮到 UTG 首先行动"
+        ],
+        "seats": [
+          {
+            "position": "UTG",
+            "stack": 100,
+            "committed": 0,
+            "status": "hero",
+            "label": "轮到你行动"
+          },
+          {
+            "position": "HJ",
+            "stack": 100,
+            "committed": 0,
+            "status": "waiting",
+            "label": "等待行动"
+          },
+          {
+            "position": "CO",
+            "stack": 100,
+            "committed": 0,
+            "status": "waiting",
+            "label": "等待行动"
+          },
+          {
+            "position": "BTN",
+            "stack": 100,
+            "committed": 0,
+            "status": "waiting",
+            "label": "等待行动"
+          },
+          {
+            "position": "SB",
+            "stack": 99.5,
+            "committed": 0.5,
+            "status": "waiting",
+            "label": "小盲 0.5"
+          },
+          {
+            "position": "BB",
+            "stack": 99,
+            "committed": 1,
+            "status": "waiting",
+            "label": "大盲 1"
+          }
+        ],
+        "topic": "handRanking",
+        "hero": "UTG",
+        "family": "RF01",
+        "variant": false,
+        "title": "一手牌的四轮路线",
+        "hole": [
+          "As",
+          "Qd"
+        ],
+        "focus": "四轮顺序与公共牌数",
+        "prompt": "假定牌局没有提前结束，将依次进行四轮下注。选择正确的轮次顺序及各轮桌面公共牌总数。",
+        "change": "基础：从尚未发出公共牌的翻牌前开始。",
+        "objective": {
+          "type": "choice",
+          "label": "正确的四轮流程是？",
+          "options": [
+            {
+              "value": "streets",
+              "label": "翻牌前 0 → 翻牌 3 → 转牌 4 → 河牌 5"
+            },
+            {
+              "value": "oneEach",
+              "label": "翻牌前 0 → 翻牌 1 → 转牌 2 → 河牌 3"
+            },
+            {
+              "value": "swapped",
+              "label": "翻牌前 0 → 翻牌 3 → 河牌 4 → 转牌 5"
+            }
+          ],
+          "answer": "streets",
+          "explanation": "四轮下注顺序是翻牌前、翻牌、转牌、河牌。公共牌总数依次为 0、3、4、5；翻牌一次发三张，转牌和河牌各增加一张。"
+        },
+        "toCall": 1,
+        "maxRaiseTo": 100,
+        "id": "RF01-b",
+        "pairId": "RF01-v",
+        "strategy": {
+          "actions": [
+            "call",
+            "raise",
+            "fold"
+          ],
+          "explanation": "四轮下注顺序是翻牌前、翻牌、转牌、河牌。公共牌总数依次为 0、3、4、5；翻牌一次发三张，转牌和河牌各增加一张。 本题不比较行动收益；任一合法动作都记为与参考一致，知识题按唯一答案判定。",
+          "sizing": null,
+          "uncertain": false
+        }
+      },
+      "decision": {
+        "action": "call",
+        "amount": null,
+        "objectiveAnswer": "streets",
+        "reason": "根据位置、跟注成本与题设范围做出判断。",
+        "reasonTags": [
+          "直觉"
+        ],
+        "confidence": 4
+      },
+      "feedback": {
+        "objectivelyCorrect": true,
+        "checks": [
+          {
+            "label": "正确的四轮流程是？",
+            "pass": true,
+            "expected": "翻牌前 0 → 翻牌 3 → 转牌 4 → 河牌 5",
+            "received": "streets",
+            "explanation": "四轮下注顺序是翻牌前、翻牌、转牌、河牌。公共牌总数依次为 0、3、4、5；翻牌一次发三张，转牌和河牌各增加一张。"
+          }
+        ],
+        "strategyStatus": "aligned",
+        "strategyExplanation": "四轮下注顺序是翻牌前、翻牌、转牌、河牌。公共牌总数依次为 0、3、4、5；翻牌一次发三张，转牌和河牌各增加一张。 本题不比较行动收益；任一合法动作都记为与参考一致，知识题按唯一答案判定。",
+        "referenceActions": [
+          "call",
+          "raise",
+          "fold"
+        ],
+        "referenceSizing": null,
+        "reviewReasons": [],
+        "needsReview": false,
+        "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
+      },
+      "validationEvents": [],
+      "durationMs": 2,
+      "persistence": "indexeddb",
+      "diagnosis": {
+        "runId": "5b109394-0389-4258-aca1-7a684fd38457",
+        "index": 5,
+        "total": 6,
+        "category": "下注流程",
+        "status": "in-progress",
+        "mistakenTopic": null,
+        "result": {
+          "answeredCount": 5,
+          "total": 6,
+          "objectiveCorrect": 4,
+          "mistakes": [
+            {
+              "questionId": "HR01-b",
+              "topic": "handRanking",
+              "category": "牌型识别"
+            }
+          ],
+          "recommendedTopics": [
+            "handRanking"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dc9ad960-fffb-4ad2-93f1-f36f3b17b238",
+      "schemaVersion": 1,
+      "appVersion": "0.1.0-alpha",
+      "bankVersion": "1.1.0",
+      "sessionId": "a627180f-4fc1-4290-8d6d-b1a6c5afefee",
+      "createdAt": "2026-12-05T22:04:45.786Z",
+      "questionId": "RF03-v",
+      "familyId": "RF03",
+      "topic": "handRanking",
+      "variant": true,
+      "questionSnapshot": {
+        "stage": "flop",
+        "board": [
+          "Kh",
+          "8c",
+          "2s"
+        ],
+        "pot": 6.5,
+        "currentBet": 2,
+        "heroCommitted": 0,
+        "stack": 98,
+        "minRaiseTo": 4,
+        "raiseAllowed": true,
+        "assumption": "六人无限注德州扑克；盲注 0.5 / 1 BB，无前注、无抽水，全部为虚拟筹码。本题只考规则，动作区任选合法动作。比较题里的甲、乙、丙是独立的五张牌示例，不是同桌对手的暗牌；花色不分大小。",
+        "history": [
+          "UTG、HJ、CO 弃牌",
+          "BTN 加注到 2 BB；SB 弃牌，BB 跟注",
+          "翻牌 BB 下注 2 BB，轮到 BTN"
+        ],
+        "seats": [
+          {
+            "position": "UTG",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "HJ",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "CO",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "BTN",
+            "stack": 98,
+            "committed": 0,
+            "status": "hero",
+            "label": "轮到你行动"
+          },
+          {
+            "position": "SB",
+            "stack": 99.5,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "BB",
+            "stack": 96,
+            "committed": 2,
+            "status": "active",
+            "label": "下注 2"
+          }
+        ],
+        "topic": "handRanking",
+        "hero": "BTN",
+        "family": "RF03",
+        "variant": true,
+        "title": "对手下注后，选项变了",
+        "hole": [
+          "As",
+          "Qd"
+        ],
+        "focus": "弃牌、跟注与加注的条件",
+        "prompt": "相同翻牌，BB 改为下注 2 BB，你本轮尚未投入。双方筹码充足且你有加注权。选择当前全部合法动作。",
+        "change": "变化：BB 从过牌改为下注 2 BB。",
+        "objective": {
+          "type": "choice",
+          "label": "全部合法动作是？",
+          "options": [
+            {
+              "value": "checkBet",
+              "label": "过牌、下注"
+            },
+            {
+              "value": "foldCheckRaise",
+              "label": "弃牌、过牌、加注"
+            },
+            {
+              "value": "foldCallRaise",
+              "label": "弃牌、跟注、加注"
+            }
+          ],
+          "answer": "foldCallRaise",
+          "explanation": "面对未匹配的 2 BB，可弃牌放弃手牌，或跟注补 2 BB；有加注权且筹码充足时也可加注，完整加注至少到 4 BB。尚需补筹码，不能过牌；已有下注，继续增加投入应叫加注而非首次下注。"
+        },
+        "toCall": 2,
+        "maxRaiseTo": 98,
+        "id": "RF03-v",
+        "pairId": "RF03-b",
+        "strategy": {
+          "actions": [
+            "call",
+            "raise",
+            "fold"
+          ],
+          "explanation": "面对未匹配的 2 BB，可弃牌放弃手牌，或跟注补 2 BB；有加注权且筹码充足时也可加注，完整加注至少到 4 BB。尚需补筹码，不能过牌；已有下注，继续增加投入应叫加注而非首次下注。 本题不比较行动收益；任一合法动作都记为与参考一致，知识题按唯一答案判定。",
+          "sizing": null,
+          "uncertain": false
+        }
+      },
+      "decision": {
+        "action": "call",
+        "amount": null,
+        "objectiveAnswer": "foldCallRaise",
+        "reason": "根据位置、跟注成本与题设范围做出判断。",
+        "reasonTags": [
+          "直觉"
+        ],
+        "confidence": 4
+      },
+      "feedback": {
+        "objectivelyCorrect": true,
+        "checks": [
+          {
+            "label": "全部合法动作是？",
+            "pass": true,
+            "expected": "弃牌、跟注、加注",
+            "received": "foldCallRaise",
+            "explanation": "面对未匹配的 2 BB，可弃牌放弃手牌，或跟注补 2 BB；有加注权且筹码充足时也可加注，完整加注至少到 4 BB。尚需补筹码，不能过牌；已有下注，继续增加投入应叫加注而非首次下注。"
+          }
+        ],
+        "strategyStatus": "aligned",
+        "strategyExplanation": "面对未匹配的 2 BB，可弃牌放弃手牌，或跟注补 2 BB；有加注权且筹码充足时也可加注，完整加注至少到 4 BB。尚需补筹码，不能过牌；已有下注，继续增加投入应叫加注而非首次下注。 本题不比较行动收益；任一合法动作都记为与参考一致，知识题按唯一答案判定。",
+        "referenceActions": [
+          "call",
+          "raise",
+          "fold"
+        ],
+        "referenceSizing": null,
+        "reviewReasons": [],
+        "needsReview": false,
+        "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
+      },
+      "validationEvents": [],
+      "durationMs": 4,
+      "persistence": "indexeddb",
+      "diagnosis": {
+        "runId": "5b109394-0389-4258-aca1-7a684fd38457",
+        "index": 6,
+        "total": 6,
+        "category": "下注流程",
+        "status": "completed",
+        "mistakenTopic": null,
+        "finishedAt": "2026-12-05T22:04:45.786Z",
+        "result": {
+          "answeredCount": 6,
+          "total": 6,
+          "objectiveCorrect": 5,
+          "mistakes": [
+            {
+              "questionId": "HR01-b",
+              "topic": "handRanking",
+              "category": "牌型识别"
+            }
+          ],
+          "recommendedTopics": [
+            "handRanking"
+          ]
+        }
+      }
+    },
+    {
+      "id": "d5f80f9d-80ee-462f-a18e-7be46f3b8866",
+      "schemaVersion": 1,
+      "appVersion": "0.1.0-alpha",
+      "bankVersion": "1.1.0",
+      "sessionId": "57cb9c4c-d341-4df5-a796-1d73607f22fc",
+      "createdAt": "2026-12-05T22:04:45.837Z",
+      "questionId": "HR01-b",
+      "familyId": "HR01",
+      "topic": "handRanking",
+      "variant": false,
+      "questionSnapshot": {
+        "stage": "river",
+        "board": [
+          "As",
+          "Ks",
+          "Qs",
+          "Js",
+          "Ts"
+        ],
+        "pot": 4.5,
+        "currentBet": 0,
+        "heroCommitted": 0,
+        "stack": 98,
+        "minRaiseTo": 1,
+        "raiseAllowed": true,
+        "assumption": "六人无限注德州扑克；盲注 0.5 / 1 BB，无前注、无抽水，全部为虚拟筹码。本题只考规则，动作区任选合法动作。比较题里的甲、乙、丙是独立的五张牌示例，不是同桌对手的暗牌；花色不分大小。",
+        "history": [
+          "UTG、HJ、CO 弃牌",
+          "BTN 加注到 2 BB；SB 弃牌，BB 跟注",
+          "翻牌双方过牌",
+          "转牌双方过牌",
+          "河牌 BB 过牌"
+        ],
+        "seats": [
+          {
+            "position": "UTG",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "HJ",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "CO",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "BTN",
+            "stack": 98,
+            "committed": 0,
+            "status": "hero",
+            "label": "轮到你行动"
+          },
+          {
+            "position": "SB",
+            "stack": 99.5,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "BB",
+            "stack": 98,
+            "committed": 0,
+            "status": "active",
+            "label": "过牌"
+          }
+        ],
+        "topic": "handRanking",
+        "hero": "BTN",
+        "family": "HR01",
+        "variant": false,
+        "title": "最大的牌型在公共牌上",
+        "focus": "皇家同花顺与十种牌型顺序",
+        "hole": [
+          "7c",
+          "2d"
+        ],
+        "prompt": "公共牌为 A♠ K♠ Q♠ J♠ 10♠，你的手牌为 7♣ 2♦。从七张中选五张，最强牌型是什么？它在十种牌型中排第几？",
+        "change": "基础：最强五张全部来自公共牌，可不使用手牌。",
+        "objective": {
+          "type": "choice",
+          "label": "最强牌型及其排名是？",
+          "options": [
+            {
+              "value": "royal",
+              "label": "皇家同花顺；第一，最大牌型"
+            },
+            {
+              "value": "flush",
+              "label": "同花；第五"
+            },
+            {
+              "value": "straight",
+              "label": "顺子；第六"
+            }
+          ],
+          "answer": "royal",
+          "explanation": "A♠ K♠ Q♠ J♠ 10♠ 是皇家同花顺，也是 A 顶同花顺。由大到小：皇家同花顺 > 同花顺（非皇家）> 四条 > 葫芦 > 同花 > 顺子 > 三条 > 两对 > 一对 > 高牌；可以使用 0、1 或 2 张手牌组成最强五张。"
+        },
+        "toCall": 0,
+        "maxRaiseTo": 98,
+        "id": "HR01-b",
+        "pairId": "HR01-v",
+        "strategy": {
+          "actions": [
+            "check",
+            "bet",
+            "fold"
+          ],
+          "explanation": "A♠ K♠ Q♠ J♠ 10♠ 是皇家同花顺，也是 A 顶同花顺。由大到小：皇家同花顺 > 同花顺（非皇家）> 四条 > 葫芦 > 同花 > 顺子 > 三条 > 两对 > 一对 > 高牌；可以使用 0、1 或 2 张手牌组成最强五张。 本题不比较行动收益；任一合法动作都记为与参考一致，知识题按唯一答案判定。",
+          "sizing": null,
+          "uncertain": false
+        }
+      },
+      "decision": {
+        "action": "check",
+        "amount": null,
+        "objectiveAnswer": "flush",
+        "reason": "根据位置、跟注成本与题设范围做出判断。",
+        "reasonTags": [
+          "直觉"
+        ],
+        "confidence": 4
+      },
+      "feedback": {
+        "objectivelyCorrect": false,
+        "checks": [
+          {
+            "label": "最强牌型及其排名是？",
+            "pass": false,
+            "expected": "皇家同花顺；第一，最大牌型",
+            "received": "flush",
+            "explanation": "A♠ K♠ Q♠ J♠ 10♠ 是皇家同花顺，也是 A 顶同花顺。由大到小：皇家同花顺 > 同花顺（非皇家）> 四条 > 葫芦 > 同花 > 顺子 > 三条 > 两对 > 一对 > 高牌；可以使用 0、1 或 2 张手牌组成最强五张。"
+          }
+        ],
+        "strategyStatus": "aligned",
+        "strategyExplanation": "A♠ K♠ Q♠ J♠ 10♠ 是皇家同花顺，也是 A 顶同花顺。由大到小：皇家同花顺 > 同花顺（非皇家）> 四条 > 葫芦 > 同花 > 顺子 > 三条 > 两对 > 一对 > 高牌；可以使用 0、1 或 2 张手牌组成最强五张。 本题不比较行动收益；任一合法动作都记为与参考一致，知识题按唯一答案判定。",
+        "referenceActions": [
+          "check",
+          "bet",
+          "fold"
+        ],
+        "referenceSizing": null,
+        "reviewReasons": [
+          "客观错误"
+        ],
+        "needsReview": true,
+        "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
+      },
+      "validationEvents": [],
+      "durationMs": 1,
+      "persistence": "indexeddb",
+      "attribution": {
+        "selfNote": "我把同花误当成答案。\n## <script> [复盘](x)",
+        "tags": [
+          "规则",
+          "概率",
+          "结果偏差",
+          "情绪"
+        ]
+      }
+    },
+    {
+      "id": "c74348f1-f7db-420e-8461-b8f9a4fc7a66",
+      "schemaVersion": 1,
+      "appVersion": "0.1.0-alpha",
+      "bankVersion": "1.1.0",
+      "sessionId": "1e86aa01-92e2-48f7-a5e9-30de955150cf",
+      "createdAt": "2026-12-05T22:04:45.905Z",
+      "questionId": "HR03-b",
+      "familyId": "HR03",
+      "topic": "handRanking",
+      "variant": false,
+      "questionSnapshot": {
+        "stage": "river",
+        "board": [
+          "Kh",
+          "Jh",
+          "9h",
+          "2c",
+          "3d"
+        ],
+        "pot": 4.5,
+        "currentBet": 0,
+        "heroCommitted": 0,
+        "stack": 98,
+        "minRaiseTo": 1,
+        "raiseAllowed": true,
+        "assumption": "六人无限注德州扑克；盲注 0.5 / 1 BB，无前注、无抽水，全部为虚拟筹码。本题只考规则，动作区任选合法动作。比较题里的甲、乙、丙是独立的五张牌示例，不是同桌对手的暗牌；花色不分大小。",
+        "history": [
+          "UTG、HJ、CO 弃牌",
+          "BTN 加注到 2 BB；SB 弃牌，BB 跟注",
+          "翻牌双方过牌",
+          "转牌双方过牌",
+          "河牌 BB 过牌"
+        ],
+        "seats": [
+          {
+            "position": "UTG",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "HJ",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "CO",
+            "stack": 100,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "BTN",
+            "stack": 98,
+            "committed": 0,
+            "status": "hero",
+            "label": "轮到你行动"
+          },
+          {
+            "position": "SB",
+            "stack": 99.5,
+            "committed": 0,
+            "status": "folded",
+            "label": "已弃牌"
+          },
+          {
+            "position": "BB",
+            "stack": 98,
+            "committed": 0,
+            "status": "active",
+            "label": "过牌"
+          }
+        ],
+        "topic": "handRanking",
+        "hero": "BTN",
+        "family": "HR03",
+        "variant": false,
+        "title": "七张中的五张红桃",
+        "focus": "同花与七选五",
+        "hole": [
+          "Ah",
+          "Qh"
+        ],
+        "prompt": "你持 A♥ Q♥，公共牌 K♥ J♥ 9♥ 2♣ 3♦。选出最强五张与牌型。",
+        "change": "基础：五张红桃，但点数并不连续。",
+        "objective": {
+          "type": "choice",
+          "label": "最强组合是？",
+          "options": [
+            {
+              "value": "flush",
+              "label": "A♥ K♥ Q♥ J♥ 9♥ · 同花"
+            },
+            {
+              "value": "royal",
+              "label": "A♥ K♥ Q♥ J♥ 9♥ · 皇家同花顺"
+            },
+            {
+              "value": "highCard",
+              "label": "A♥ K♥ Q♥ J♥ 3♦ · 高牌"
+            }
+          ],
+          "answer": "flush",
+          "explanation": "五张红桃构成同花；缺少 10，不能组成顺子或皇家同花顺。最强五张为 A♥ K♥ Q♥ J♥ 9♥，使用两张手牌。"
+        },
+        "toCall": 0,
+        "maxRaiseTo": 98,
+        "id": "HR03-b",
+        "pairId": "HR03-v",
+        "strategy": {
+          "actions": [
+            "check",
+            "bet",
+            "fold"
+          ],
+          "explanation": "五张红桃构成同花；缺少 10，不能组成顺子或皇家同花顺。最强五张为 A♥ K♥ Q♥ J♥ 9♥，使用两张手牌。 本题不比较行动收益；任一合法动作都记为与参考一致，知识题按唯一答案判定。",
+          "sizing": null,
+          "uncertain": false
+        }
+      },
+      "decision": {
+        "action": "check",
+        "amount": null,
+        "objectiveAnswer": "flush",
+        "reason": "根据位置、跟注成本与题设范围做出判断。",
+        "reasonTags": [
+          "直觉"
+        ],
+        "confidence": 4
+      },
+      "feedback": {
+        "objectivelyCorrect": true,
+        "checks": [
+          {
+            "label": "最强组合是？",
+            "pass": true,
+            "expected": "A♥ K♥ Q♥ J♥ 9♥ · 同花",
+            "received": "flush",
+            "explanation": "五张红桃构成同花；缺少 10，不能组成顺子或皇家同花顺。最强五张为 A♥ K♥ Q♥ J♥ 9♥，使用两张手牌。"
+          }
+        ],
+        "strategyStatus": "aligned",
+        "strategyExplanation": "五张红桃构成同花；缺少 10，不能组成顺子或皇家同花顺。最强五张为 A♥ K♥ Q♥ J♥ 9♥，使用两张手牌。 本题不比较行动收益；任一合法动作都记为与参考一致，知识题按唯一答案判定。",
+        "referenceActions": [
+          "check",
+          "bet",
+          "fold"
+        ],
+        "referenceSizing": null,
+        "reviewReasons": [],
+        "needsReview": false,
+        "reasoningAssessment": "理由原文留存，未进行自动语义评分。"
+      },
+      "validationEvents": [],
+      "durationMs": 1,
+      "persistence": "indexeddb",
+      "stageHint": {
+        "topic": "handRanking",
+        "eligible": true,
+        "basis": "accuracy",
+        "uniqueQuestions": 5,
+        "objectiveCorrect": 4,
+        "objectiveAccuracy": 0.8,
+        "minimumQuestions": 5,
+        "accuracyThreshold": 0.6,
+        "coverageTarget": 8,
+        "nextTopic": "position",
+        "checkedAt": "2026-12-05T22:04:45.905Z"
+      }
+    }
+  ]
+}

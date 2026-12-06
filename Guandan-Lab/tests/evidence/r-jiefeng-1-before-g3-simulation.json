@@ -1,0 +1,5173 @@
+{
+  "seed": 1196769614,
+  "deals": 200,
+  "stepLimit": 600,
+  "completed": 150,
+  "unresolved": [
+    {
+      "game": 0,
+      "dealSeed": 1196769614,
+      "level": "2",
+      "step": 82,
+      "finishOrder": [
+        1,
+        3
+      ],
+      "remaining": [
+        9,
+        0,
+        3,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-D-10",
+              "rank": "10",
+              "suit": "D",
+              "naturalPower": 10
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 10,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-D-10",
+                "rank": "10",
+                "suit": "D",
+                "naturalPower": 10
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "1-S-Q",
+              "rank": "Q",
+              "suit": "S",
+              "naturalPower": 12
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 12,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-S-Q",
+                "rank": "Q",
+                "suit": "S",
+                "naturalPower": 12
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "0-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 17,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-BJ",
+                "rank": "BJ",
+                "suit": null,
+                "naturalPower": 17
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        }
+      ]
+    },
+    {
+      "game": 2,
+      "dealSeed": 44587252,
+      "level": "4",
+      "step": 95,
+      "finishOrder": [
+        1,
+        3
+      ],
+      "remaining": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-H-10",
+              "rank": "10",
+              "suit": "H",
+              "naturalPower": 10
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 10,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-H-10",
+                "rank": "10",
+                "suit": "H",
+                "naturalPower": 10
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        }
+      ]
+    },
+    {
+      "game": 4,
+      "dealSeed": 2409980778,
+      "level": "6",
+      "step": 89,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        4,
+        0,
+        2
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-S-7",
+              "rank": "7",
+              "suit": "S",
+              "naturalPower": 7
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 7,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-S-7",
+                "rank": "7",
+                "suit": "S",
+                "naturalPower": 7
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-D-10",
+              "rank": "10",
+              "suit": "D",
+              "naturalPower": 10
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 10,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-D-10",
+                "rank": "10",
+                "suit": "D",
+                "naturalPower": 10
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "0-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 16,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-SJ",
+                "rank": "SJ",
+                "suit": null,
+                "naturalPower": 16
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-D-2",
+              "rank": "2",
+              "suit": "D",
+              "naturalPower": 2
+            },
+            {
+              "id": "0-C-2",
+              "rank": "2",
+              "suit": "C",
+              "naturalPower": 2
+            },
+            {
+              "id": "1-D-2",
+              "rank": "2",
+              "suit": "D",
+              "naturalPower": 2
+            },
+            {
+              "id": "1-S-2",
+              "rank": "2",
+              "suit": "S",
+              "naturalPower": 2
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 2,
+            "size": 4,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-2",
+                "rank": "2",
+                "suit": "C",
+                "naturalPower": 2
+              },
+              {
+                "id": "0-D-2",
+                "rank": "2",
+                "suit": "D",
+                "naturalPower": 2
+              },
+              {
+                "id": "1-D-2",
+                "rank": "2",
+                "suit": "D",
+                "naturalPower": 2
+              },
+              {
+                "id": "1-S-2",
+                "rank": "2",
+                "suit": "S",
+                "naturalPower": 2
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 17,
+      "dealSeed": 3351206887,
+      "level": "6",
+      "step": 76,
+      "finishOrder": [
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 16,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-SJ",
+                "rank": "SJ",
+                "suit": null,
+                "naturalPower": 16
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        }
+      ]
+    },
+    {
+      "game": 18,
+      "dealSeed": 759935332,
+      "level": "7",
+      "step": 86,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "1-D-A",
+              "rank": "A",
+              "suit": "D",
+              "naturalPower": 14
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 14,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-D-A",
+                "rank": "A",
+                "suit": "D",
+                "naturalPower": 14
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 20,
+      "dealSeed": 2943187034,
+      "level": "9",
+      "step": 72,
+      "finishOrder": [
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        7,
+        0,
+        1
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 16,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-SJ",
+                "rank": "SJ",
+                "suit": null,
+                "naturalPower": 16
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        }
+      ]
+    },
+    {
+      "game": 22,
+      "dealSeed": 2519873440,
+      "level": "J",
+      "step": 86,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "1-C-2",
+              "rank": "2",
+              "suit": "C",
+              "naturalPower": 2
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 2,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-C-2",
+                "rank": "2",
+                "suit": "C",
+                "naturalPower": 2
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "1-S-9",
+              "rank": "9",
+              "suit": "S",
+              "naturalPower": 9
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 9,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-S-9",
+                "rank": "9",
+                "suit": "S",
+                "naturalPower": 9
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 28,
+      "dealSeed": 1218671186,
+      "level": "4",
+      "step": 77,
+      "finishOrder": [
+        1,
+        3
+      ],
+      "remaining": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-D-A",
+              "rank": "A",
+              "suit": "D",
+              "naturalPower": 14
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 14,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-D-A",
+                "rank": "A",
+                "suit": "D",
+                "naturalPower": 14
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        }
+      ]
+    },
+    {
+      "game": 32,
+      "dealSeed": 3740075310,
+      "level": "8",
+      "step": 98,
+      "finishOrder": [
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        8,
+        0,
+        7
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-D-10",
+              "rank": "10",
+              "suit": "D",
+              "naturalPower": 10
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 10,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-D-10",
+                "rank": "10",
+                "suit": "D",
+                "naturalPower": 10
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "1-S-K",
+              "rank": "K",
+              "suit": "S",
+              "naturalPower": 13
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 13,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-S-K",
+                "rank": "K",
+                "suit": "S",
+                "naturalPower": 13
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 17,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-BJ",
+                "rank": "BJ",
+                "suit": null,
+                "naturalPower": 17
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        }
+      ]
+    },
+    {
+      "game": 36,
+      "dealSeed": 1844437322,
+      "level": "Q",
+      "step": 75,
+      "finishOrder": [
+        3,
+        1
+      ],
+      "remaining": [
+        5,
+        0,
+        16,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "0-H-4",
+              "rank": "4",
+              "suit": "H",
+              "naturalPower": 4
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 4,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-H-4",
+                "rank": "4",
+                "suit": "H",
+                "naturalPower": 4
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-H-8",
+              "rank": "8",
+              "suit": "H",
+              "naturalPower": 8
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 8,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-H-8",
+                "rank": "8",
+                "suit": "H",
+                "naturalPower": 8
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "0-C-10",
+              "rank": "10",
+              "suit": "C",
+              "naturalPower": 10
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 10,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-10",
+                "rank": "10",
+                "suit": "C",
+                "naturalPower": 10
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-H-A",
+              "rank": "A",
+              "suit": "H",
+              "naturalPower": 14
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 14,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-H-A",
+                "rank": "A",
+                "suit": "H",
+                "naturalPower": 14
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "0-D-Q",
+              "rank": "Q",
+              "suit": "D",
+              "naturalPower": 12
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 15,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-D-Q",
+                "rank": "Q",
+                "suit": "D",
+                "naturalPower": 12
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        },
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "0-S-2",
+              "rank": "2",
+              "suit": "S",
+              "naturalPower": 2
+            },
+            {
+              "id": "1-S-2",
+              "rank": "2",
+              "suit": "S",
+              "naturalPower": 2
+            },
+            {
+              "id": "0-D-2",
+              "rank": "2",
+              "suit": "D",
+              "naturalPower": 2
+            },
+            {
+              "id": "0-H-2",
+              "rank": "2",
+              "suit": "H",
+              "naturalPower": 2
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 2,
+            "size": 4,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-D-2",
+                "rank": "2",
+                "suit": "D",
+                "naturalPower": 2
+              },
+              {
+                "id": "0-H-2",
+                "rank": "2",
+                "suit": "H",
+                "naturalPower": 2
+              },
+              {
+                "id": "0-S-2",
+                "rank": "2",
+                "suit": "S",
+                "naturalPower": 2
+              },
+              {
+                "id": "1-S-2",
+                "rank": "2",
+                "suit": "S",
+                "naturalPower": 2
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "0-H-7",
+              "rank": "7",
+              "suit": "H",
+              "naturalPower": 7
+            },
+            {
+              "id": "0-S-7",
+              "rank": "7",
+              "suit": "S",
+              "naturalPower": 7
+            },
+            {
+              "id": "0-C-7",
+              "rank": "7",
+              "suit": "C",
+              "naturalPower": 7
+            },
+            {
+              "id": "1-D-7",
+              "rank": "7",
+              "suit": "D",
+              "naturalPower": 7
+            },
+            {
+              "id": "1-C-7",
+              "rank": "7",
+              "suit": "C",
+              "naturalPower": 7
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 7,
+            "size": 5,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-7",
+                "rank": "7",
+                "suit": "C",
+                "naturalPower": 7
+              },
+              {
+                "id": "0-H-7",
+                "rank": "7",
+                "suit": "H",
+                "naturalPower": 7
+              },
+              {
+                "id": "0-S-7",
+                "rank": "7",
+                "suit": "S",
+                "naturalPower": 7
+              },
+              {
+                "id": "1-C-7",
+                "rank": "7",
+                "suit": "C",
+                "naturalPower": 7
+              },
+              {
+                "id": "1-D-7",
+                "rank": "7",
+                "suit": "D",
+                "naturalPower": 7
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        }
+      ]
+    },
+    {
+      "game": 43,
+      "dealSeed": 4042905869,
+      "level": "6",
+      "step": 65,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        8,
+        0,
+        2
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "1-D-J",
+              "rank": "J",
+              "suit": "D",
+              "naturalPower": 11
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 11,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-D-J",
+                "rank": "J",
+                "suit": "D",
+                "naturalPower": 11
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "1-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 16,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-SJ",
+                "rank": "SJ",
+                "suit": null,
+                "naturalPower": 16
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "1-S-5",
+              "rank": "5",
+              "suit": "S",
+              "naturalPower": 5
+            },
+            {
+              "id": "1-C-5",
+              "rank": "5",
+              "suit": "C",
+              "naturalPower": 5
+            },
+            {
+              "id": "0-H-5",
+              "rank": "5",
+              "suit": "H",
+              "naturalPower": 5
+            },
+            {
+              "id": "1-H-5",
+              "rank": "5",
+              "suit": "H",
+              "naturalPower": 5
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 5,
+            "size": 4,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-H-5",
+                "rank": "5",
+                "suit": "H",
+                "naturalPower": 5
+              },
+              {
+                "id": "1-C-5",
+                "rank": "5",
+                "suit": "C",
+                "naturalPower": 5
+              },
+              {
+                "id": "1-H-5",
+                "rank": "5",
+                "suit": "H",
+                "naturalPower": 5
+              },
+              {
+                "id": "1-S-5",
+                "rank": "5",
+                "suit": "S",
+                "naturalPower": 5
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 44,
+      "dealSeed": 2658903362,
+      "level": "7",
+      "step": 79,
+      "finishOrder": [
+        1,
+        3
+      ],
+      "remaining": [
+        10,
+        0,
+        1,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "0-H-J",
+              "rank": "J",
+              "suit": "H",
+              "naturalPower": 11
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 11,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-H-J",
+                "rank": "J",
+                "suit": "H",
+                "naturalPower": 11
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "0-D-7",
+              "rank": "7",
+              "suit": "D",
+              "naturalPower": 7
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 15,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-D-7",
+                "rank": "7",
+                "suit": "D",
+                "naturalPower": 7
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        },
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 17,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-BJ",
+                "rank": "BJ",
+                "suit": null,
+                "naturalPower": 17
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        }
+      ]
+    },
+    {
+      "game": 52,
+      "dealSeed": 3567492666,
+      "level": "2",
+      "step": 101,
+      "finishOrder": [
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        5
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-D-8",
+              "rank": "8",
+              "suit": "D",
+              "naturalPower": 8
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 8,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-D-8",
+                "rank": "8",
+                "suit": "D",
+                "naturalPower": 8
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-S-10",
+              "rank": "10",
+              "suit": "S",
+              "naturalPower": 10
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 10,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-S-10",
+                "rank": "10",
+                "suit": "S",
+                "naturalPower": 10
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-C-6",
+              "rank": "6",
+              "suit": "C",
+              "naturalPower": 6
+            },
+            {
+              "id": "0-S-6",
+              "rank": "6",
+              "suit": "S",
+              "naturalPower": 6
+            },
+            {
+              "id": "1-S-6",
+              "rank": "6",
+              "suit": "S",
+              "naturalPower": 6
+            },
+            {
+              "id": "1-H-6",
+              "rank": "6",
+              "suit": "H",
+              "naturalPower": 6
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 6,
+            "size": 4,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-S-6",
+                "rank": "6",
+                "suit": "S",
+                "naturalPower": 6
+              },
+              {
+                "id": "1-C-6",
+                "rank": "6",
+                "suit": "C",
+                "naturalPower": 6
+              },
+              {
+                "id": "1-H-6",
+                "rank": "6",
+                "suit": "H",
+                "naturalPower": 6
+              },
+              {
+                "id": "1-S-6",
+                "rank": "6",
+                "suit": "S",
+                "naturalPower": 6
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        }
+      ]
+    },
+    {
+      "game": 55,
+      "dealSeed": 1562921873,
+      "level": "5",
+      "step": 71,
+      "finishOrder": [
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        12,
+        0,
+        1
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "0-C-4",
+              "rank": "4",
+              "suit": "C",
+              "naturalPower": 4
+            },
+            {
+              "id": "0-H-4",
+              "rank": "4",
+              "suit": "H",
+              "naturalPower": 4
+            },
+            {
+              "id": "1-S-4",
+              "rank": "4",
+              "suit": "S",
+              "naturalPower": 4
+            },
+            {
+              "id": "1-D-4",
+              "rank": "4",
+              "suit": "D",
+              "naturalPower": 4
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 4,
+            "size": 4,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-4",
+                "rank": "4",
+                "suit": "C",
+                "naturalPower": 4
+              },
+              {
+                "id": "0-H-4",
+                "rank": "4",
+                "suit": "H",
+                "naturalPower": 4
+              },
+              {
+                "id": "1-D-4",
+                "rank": "4",
+                "suit": "D",
+                "naturalPower": 4
+              },
+              {
+                "id": "1-S-4",
+                "rank": "4",
+                "suit": "S",
+                "naturalPower": 4
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        }
+      ]
+    },
+    {
+      "game": 60,
+      "dealSeed": 226012210,
+      "level": "10",
+      "step": 74,
+      "finishOrder": [
+        1,
+        3
+      ],
+      "remaining": [
+        2,
+        0,
+        12,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-S-5",
+              "rank": "5",
+              "suit": "S",
+              "naturalPower": 5
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 5,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-S-5",
+                "rank": "5",
+                "suit": "S",
+                "naturalPower": 5
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-H-6",
+              "rank": "6",
+              "suit": "H",
+              "naturalPower": 6
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 6,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-H-6",
+                "rank": "6",
+                "suit": "H",
+                "naturalPower": 6
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "1-C-9",
+              "rank": "9",
+              "suit": "C",
+              "naturalPower": 9
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 9,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-C-9",
+                "rank": "9",
+                "suit": "C",
+                "naturalPower": 9
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-C-Q",
+              "rank": "Q",
+              "suit": "C",
+              "naturalPower": 12
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 12,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-Q",
+                "rank": "Q",
+                "suit": "C",
+                "naturalPower": 12
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-H-A",
+              "rank": "A",
+              "suit": "H",
+              "naturalPower": 14
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 14,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-H-A",
+                "rank": "A",
+                "suit": "H",
+                "naturalPower": 14
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        }
+      ]
+    },
+    {
+      "game": 61,
+      "dealSeed": 361796203,
+      "level": "J",
+      "step": 87,
+      "finishOrder": [
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        2,
+        0,
+        3
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "0-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 16,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-SJ",
+                "rank": "SJ",
+                "suit": null,
+                "naturalPower": 16
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        }
+      ]
+    },
+    {
+      "game": 62,
+      "dealSeed": 1902677176,
+      "level": "Q",
+      "step": 107,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 16,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-SJ",
+                "rank": "SJ",
+                "suit": null,
+                "naturalPower": 16
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 70,
+      "dealSeed": 2063415280,
+      "level": "7",
+      "step": 84,
+      "finishOrder": [
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        11
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-C-4",
+              "rank": "4",
+              "suit": "C",
+              "naturalPower": 4
+            },
+            {
+              "id": "0-S-4",
+              "rank": "4",
+              "suit": "S",
+              "naturalPower": 4
+            },
+            {
+              "id": "1-S-4",
+              "rank": "4",
+              "suit": "S",
+              "naturalPower": 4
+            },
+            {
+              "id": "0-H-4",
+              "rank": "4",
+              "suit": "H",
+              "naturalPower": 4
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 4,
+            "size": 4,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-H-4",
+                "rank": "4",
+                "suit": "H",
+                "naturalPower": 4
+              },
+              {
+                "id": "0-S-4",
+                "rank": "4",
+                "suit": "S",
+                "naturalPower": 4
+              },
+              {
+                "id": "1-C-4",
+                "rank": "4",
+                "suit": "C",
+                "naturalPower": 4
+              },
+              {
+                "id": "1-S-4",
+                "rank": "4",
+                "suit": "S",
+                "naturalPower": 4
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        }
+      ]
+    },
+    {
+      "game": 73,
+      "dealSeed": 1551922127,
+      "level": "10",
+      "step": 78,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        5,
+        0,
+        1
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "1-S-7",
+              "rank": "7",
+              "suit": "S",
+              "naturalPower": 7
+            },
+            {
+              "id": "0-C-7",
+              "rank": "7",
+              "suit": "C",
+              "naturalPower": 7
+            },
+            {
+              "id": "0-H-7",
+              "rank": "7",
+              "suit": "H",
+              "naturalPower": 7
+            },
+            {
+              "id": "0-S-7",
+              "rank": "7",
+              "suit": "S",
+              "naturalPower": 7
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 7,
+            "size": 4,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-7",
+                "rank": "7",
+                "suit": "C",
+                "naturalPower": 7
+              },
+              {
+                "id": "0-H-7",
+                "rank": "7",
+                "suit": "H",
+                "naturalPower": 7
+              },
+              {
+                "id": "0-S-7",
+                "rank": "7",
+                "suit": "S",
+                "naturalPower": 7
+              },
+              {
+                "id": "1-S-7",
+                "rank": "7",
+                "suit": "S",
+                "naturalPower": 7
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 82,
+      "dealSeed": 3918699300,
+      "level": "6",
+      "step": 70,
+      "finishOrder": [
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        8
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-S-5",
+              "rank": "5",
+              "suit": "S",
+              "naturalPower": 5
+            },
+            {
+              "id": "0-H-5",
+              "rank": "5",
+              "suit": "H",
+              "naturalPower": 5
+            },
+            {
+              "id": "0-S-5",
+              "rank": "5",
+              "suit": "S",
+              "naturalPower": 5
+            },
+            {
+              "id": "1-H-5",
+              "rank": "5",
+              "suit": "H",
+              "naturalPower": 5
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 5,
+            "size": 4,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-H-5",
+                "rank": "5",
+                "suit": "H",
+                "naturalPower": 5
+              },
+              {
+                "id": "0-S-5",
+                "rank": "5",
+                "suit": "S",
+                "naturalPower": 5
+              },
+              {
+                "id": "1-H-5",
+                "rank": "5",
+                "suit": "H",
+                "naturalPower": 5
+              },
+              {
+                "id": "1-S-5",
+                "rank": "5",
+                "suit": "S",
+                "naturalPower": 5
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        }
+      ]
+    },
+    {
+      "game": 83,
+      "dealSeed": 3588025221,
+      "level": "7",
+      "step": 89,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        8,
+        0,
+        2
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-H-3",
+              "rank": "3",
+              "suit": "H",
+              "naturalPower": 3
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 3,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-H-3",
+                "rank": "3",
+                "suit": "H",
+                "naturalPower": 3
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-S-4",
+              "rank": "4",
+              "suit": "S",
+              "naturalPower": 4
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 4,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-S-4",
+                "rank": "4",
+                "suit": "S",
+                "naturalPower": 4
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "1-C-6",
+              "rank": "6",
+              "suit": "C",
+              "naturalPower": 6
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 6,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-C-6",
+                "rank": "6",
+                "suit": "C",
+                "naturalPower": 6
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-H-10",
+              "rank": "10",
+              "suit": "H",
+              "naturalPower": 10
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 10,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-H-10",
+                "rank": "10",
+                "suit": "H",
+                "naturalPower": 10
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-C-5",
+              "rank": "5",
+              "suit": "C",
+              "naturalPower": 5
+            },
+            {
+              "id": "0-H-5",
+              "rank": "5",
+              "suit": "H",
+              "naturalPower": 5
+            },
+            {
+              "id": "1-S-5",
+              "rank": "5",
+              "suit": "S",
+              "naturalPower": 5
+            },
+            {
+              "id": "1-C-5",
+              "rank": "5",
+              "suit": "C",
+              "naturalPower": 5
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 5,
+            "size": 4,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-5",
+                "rank": "5",
+                "suit": "C",
+                "naturalPower": 5
+              },
+              {
+                "id": "0-H-5",
+                "rank": "5",
+                "suit": "H",
+                "naturalPower": 5
+              },
+              {
+                "id": "1-C-5",
+                "rank": "5",
+                "suit": "C",
+                "naturalPower": 5
+              },
+              {
+                "id": "1-S-5",
+                "rank": "5",
+                "suit": "S",
+                "naturalPower": 5
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 86,
+      "dealSeed": 3932222816,
+      "level": "10",
+      "step": 76,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        1
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "1-S-5",
+              "rank": "5",
+              "suit": "S",
+              "naturalPower": 5
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 5,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-S-5",
+                "rank": "5",
+                "suit": "S",
+                "naturalPower": 5
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "0-H-Q",
+              "rank": "Q",
+              "suit": "H",
+              "naturalPower": 12
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 12,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-H-Q",
+                "rank": "Q",
+                "suit": "H",
+                "naturalPower": 12
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "1-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 17,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-BJ",
+                "rank": "BJ",
+                "suit": null,
+                "naturalPower": 17
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 87,
+      "dealSeed": 4138756081,
+      "level": "J",
+      "step": 90,
+      "finishOrder": [
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        6
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "0-C-4",
+              "rank": "4",
+              "suit": "C",
+              "naturalPower": 4
+            },
+            {
+              "id": "1-S-4",
+              "rank": "4",
+              "suit": "S",
+              "naturalPower": 4
+            },
+            {
+              "id": "0-H-4",
+              "rank": "4",
+              "suit": "H",
+              "naturalPower": 4
+            }
+          ],
+          "play": {
+            "type": "triple",
+            "power": 4,
+            "size": 3,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-4",
+                "rank": "4",
+                "suit": "C",
+                "naturalPower": 4
+              },
+              {
+                "id": "0-H-4",
+                "rank": "4",
+                "suit": "H",
+                "naturalPower": 4
+              },
+              {
+                "id": "1-S-4",
+                "rank": "4",
+                "suit": "S",
+                "naturalPower": 4
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        }
+      ]
+    },
+    {
+      "game": 91,
+      "dealSeed": 833747101,
+      "level": "2",
+      "step": 77,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        3
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 17,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-BJ",
+                "rank": "BJ",
+                "suit": null,
+                "naturalPower": 17
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 94,
+      "dealSeed": 1792001944,
+      "level": "5",
+      "step": 82,
+      "finishOrder": [
+        3,
+        1
+      ],
+      "remaining": [
+        2,
+        0,
+        4,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "0-H-2",
+              "rank": "2",
+              "suit": "H",
+              "naturalPower": 2
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 2,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-H-2",
+                "rank": "2",
+                "suit": "H",
+                "naturalPower": 2
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "1-S-7",
+              "rank": "7",
+              "suit": "S",
+              "naturalPower": 7
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 7,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-S-7",
+                "rank": "7",
+                "suit": "S",
+                "naturalPower": 7
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-H-10",
+              "rank": "10",
+              "suit": "H",
+              "naturalPower": 10
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 10,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-H-10",
+                "rank": "10",
+                "suit": "H",
+                "naturalPower": 10
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "1-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 17,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-BJ",
+                "rank": "BJ",
+                "suit": null,
+                "naturalPower": 17
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        }
+      ]
+    },
+    {
+      "game": 95,
+      "dealSeed": 1422485897,
+      "level": "6",
+      "step": 81,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        4,
+        0,
+        5
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-C-6",
+              "rank": "6",
+              "suit": "C",
+              "naturalPower": 6
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 15,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-6",
+                "rank": "6",
+                "suit": "C",
+                "naturalPower": 6
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "1-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 17,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-BJ",
+                "rank": "BJ",
+                "suit": null,
+                "naturalPower": 17
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-D-3",
+              "rank": "3",
+              "suit": "D",
+              "naturalPower": 3
+            },
+            {
+              "id": "1-C-3",
+              "rank": "3",
+              "suit": "C",
+              "naturalPower": 3
+            },
+            {
+              "id": "0-H-3",
+              "rank": "3",
+              "suit": "H",
+              "naturalPower": 3
+            },
+            {
+              "id": "0-C-3",
+              "rank": "3",
+              "suit": "C",
+              "naturalPower": 3
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 3,
+            "size": 4,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-3",
+                "rank": "3",
+                "suit": "C",
+                "naturalPower": 3
+              },
+              {
+                "id": "0-D-3",
+                "rank": "3",
+                "suit": "D",
+                "naturalPower": 3
+              },
+              {
+                "id": "0-H-3",
+                "rank": "3",
+                "suit": "H",
+                "naturalPower": 3
+              },
+              {
+                "id": "1-C-3",
+                "rank": "3",
+                "suit": "C",
+                "naturalPower": 3
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 96,
+      "dealSeed": 3403119854,
+      "level": "7",
+      "step": 94,
+      "finishOrder": [
+        3,
+        1
+      ],
+      "remaining": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "1-C-10",
+              "rank": "10",
+              "suit": "C",
+              "naturalPower": 10
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 10,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-C-10",
+                "rank": "10",
+                "suit": "C",
+                "naturalPower": 10
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        }
+      ]
+    },
+    {
+      "game": 97,
+      "dealSeed": 2653542231,
+      "level": "8",
+      "step": 79,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        5,
+        0,
+        2
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-S-5",
+              "rank": "5",
+              "suit": "S",
+              "naturalPower": 5
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 5,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-S-5",
+                "rank": "5",
+                "suit": "S",
+                "naturalPower": 5
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-S-8",
+              "rank": "8",
+              "suit": "S",
+              "naturalPower": 8
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 15,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-S-8",
+                "rank": "8",
+                "suit": "S",
+                "naturalPower": 8
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 100,
+      "dealSeed": 4182560010,
+      "level": "J",
+      "step": 80,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        4,
+        0,
+        4
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-S-9",
+              "rank": "9",
+              "suit": "S",
+              "naturalPower": 9
+            },
+            {
+              "id": "1-D-9",
+              "rank": "9",
+              "suit": "D",
+              "naturalPower": 9
+            }
+          ],
+          "play": {
+            "type": "pair",
+            "power": 9,
+            "size": 2,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-S-9",
+                "rank": "9",
+                "suit": "S",
+                "naturalPower": 9
+              },
+              {
+                "id": "1-D-9",
+                "rank": "9",
+                "suit": "D",
+                "naturalPower": 9
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 112,
+      "dealSeed": 2709818590,
+      "level": "10",
+      "step": 79,
+      "finishOrder": [
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "0-C-5",
+              "rank": "5",
+              "suit": "C",
+              "naturalPower": 5
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 5,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-5",
+                "rank": "5",
+                "suit": "C",
+                "naturalPower": 5
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "1-D-6",
+              "rank": "6",
+              "suit": "D",
+              "naturalPower": 6
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 6,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-D-6",
+                "rank": "6",
+                "suit": "D",
+                "naturalPower": 6
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "1-D-7",
+              "rank": "7",
+              "suit": "D",
+              "naturalPower": 7
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 7,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-D-7",
+                "rank": "7",
+                "suit": "D",
+                "naturalPower": 7
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-H-8",
+              "rank": "8",
+              "suit": "H",
+              "naturalPower": 8
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 8,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-H-8",
+                "rank": "8",
+                "suit": "H",
+                "naturalPower": 8
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "1-H-9",
+              "rank": "9",
+              "suit": "H",
+              "naturalPower": 9
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 9,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-H-9",
+                "rank": "9",
+                "suit": "H",
+                "naturalPower": 9
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-S-K",
+              "rank": "K",
+              "suit": "S",
+              "naturalPower": 13
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 13,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-S-K",
+                "rank": "K",
+                "suit": "S",
+                "naturalPower": 13
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 17,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-BJ",
+                "rank": "BJ",
+                "suit": null,
+                "naturalPower": 17
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        }
+      ]
+    },
+    {
+      "game": 118,
+      "dealSeed": 3639774272,
+      "level": "3",
+      "step": 84,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        4
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-S-K",
+              "rank": "K",
+              "suit": "S",
+              "naturalPower": 13
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 13,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-S-K",
+                "rank": "K",
+                "suit": "S",
+                "naturalPower": 13
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 121,
+      "dealSeed": 547941343,
+      "level": "6",
+      "step": 92,
+      "finishOrder": [
+        1,
+        3
+      ],
+      "remaining": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 16,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-SJ",
+                "rank": "SJ",
+                "suit": null,
+                "naturalPower": 16
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        }
+      ]
+    },
+    {
+      "game": 122,
+      "dealSeed": 2425347004,
+      "level": "7",
+      "step": 73,
+      "finishOrder": [
+        1,
+        3
+      ],
+      "remaining": [
+        6,
+        0,
+        1,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-H-4",
+              "rank": "4",
+              "suit": "H",
+              "naturalPower": 4
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 4,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-H-4",
+                "rank": "4",
+                "suit": "H",
+                "naturalPower": 4
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-D-6",
+              "rank": "6",
+              "suit": "D",
+              "naturalPower": 6
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 6,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-D-6",
+                "rank": "6",
+                "suit": "D",
+                "naturalPower": 6
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-S-8",
+              "rank": "8",
+              "suit": "S",
+              "naturalPower": 8
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 8,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-S-8",
+                "rank": "8",
+                "suit": "S",
+                "naturalPower": 8
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-C-9",
+              "rank": "9",
+              "suit": "C",
+              "naturalPower": 9
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 9,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-9",
+                "rank": "9",
+                "suit": "C",
+                "naturalPower": 9
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "0-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 16,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-SJ",
+                "rank": "SJ",
+                "suit": null,
+                "naturalPower": 16
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        }
+      ]
+    },
+    {
+      "game": 126,
+      "dealSeed": 3865301624,
+      "level": "J",
+      "step": 93,
+      "finishOrder": [
+        3,
+        1
+      ],
+      "remaining": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "0-H-5",
+              "rank": "5",
+              "suit": "H",
+              "naturalPower": 5
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 5,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-H-5",
+                "rank": "5",
+                "suit": "H",
+                "naturalPower": 5
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        }
+      ]
+    },
+    {
+      "game": 128,
+      "dealSeed": 597307598,
+      "level": "K",
+      "step": 108,
+      "finishOrder": [
+        3,
+        1
+      ],
+      "remaining": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "0-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 17,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-BJ",
+                "rank": "BJ",
+                "suit": null,
+                "naturalPower": 17
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        }
+      ]
+    },
+    {
+      "game": 130,
+      "dealSeed": 589417588,
+      "level": "2",
+      "step": 87,
+      "finishOrder": [
+        3,
+        1
+      ],
+      "remaining": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "0-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 16,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-SJ",
+                "rank": "SJ",
+                "suit": null,
+                "naturalPower": 16
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        }
+      ]
+    },
+    {
+      "game": 137,
+      "dealSeed": 663488143,
+      "level": "9",
+      "step": 84,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-S-3",
+              "rank": "3",
+              "suit": "S",
+              "naturalPower": 3
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 3,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-S-3",
+                "rank": "3",
+                "suit": "S",
+                "naturalPower": 3
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "1-D-4",
+              "rank": "4",
+              "suit": "D",
+              "naturalPower": 4
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 4,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-D-4",
+                "rank": "4",
+                "suit": "D",
+                "naturalPower": 4
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "1-D-8",
+              "rank": "8",
+              "suit": "D",
+              "naturalPower": 8
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 8,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-D-8",
+                "rank": "8",
+                "suit": "D",
+                "naturalPower": 8
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 141,
+      "dealSeed": 2172990683,
+      "level": "K",
+      "step": 61,
+      "finishOrder": [
+        3,
+        1
+      ],
+      "remaining": [
+        15,
+        0,
+        15,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "0-D-A",
+              "rank": "A",
+              "suit": "D",
+              "naturalPower": 14
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 14,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-D-A",
+                "rank": "A",
+                "suit": "D",
+                "naturalPower": 14
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 16,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-SJ",
+                "rank": "SJ",
+                "suit": null,
+                "naturalPower": 16
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "1-D-Q",
+              "rank": "Q",
+              "suit": "D",
+              "naturalPower": 12
+            },
+            {
+              "id": "0-S-Q",
+              "rank": "Q",
+              "suit": "S",
+              "naturalPower": 12
+            },
+            {
+              "id": "1-H-Q",
+              "rank": "Q",
+              "suit": "H",
+              "naturalPower": 12
+            },
+            {
+              "id": "1-C-Q",
+              "rank": "Q",
+              "suit": "C",
+              "naturalPower": 12
+            },
+            {
+              "id": "0-D-Q",
+              "rank": "Q",
+              "suit": "D",
+              "naturalPower": 12
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 12,
+            "size": 5,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-D-Q",
+                "rank": "Q",
+                "suit": "D",
+                "naturalPower": 12
+              },
+              {
+                "id": "0-S-Q",
+                "rank": "Q",
+                "suit": "S",
+                "naturalPower": 12
+              },
+              {
+                "id": "1-C-Q",
+                "rank": "Q",
+                "suit": "C",
+                "naturalPower": 12
+              },
+              {
+                "id": "1-D-Q",
+                "rank": "Q",
+                "suit": "D",
+                "naturalPower": 12
+              },
+              {
+                "id": "1-H-Q",
+                "rank": "Q",
+                "suit": "H",
+                "naturalPower": 12
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        }
+      ]
+    },
+    {
+      "game": 160,
+      "dealSeed": 3621467310,
+      "level": "6",
+      "step": 84,
+      "finishOrder": [
+        1,
+        3
+      ],
+      "remaining": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-H-10",
+              "rank": "10",
+              "suit": "H",
+              "naturalPower": 10
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 10,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-H-10",
+                "rank": "10",
+                "suit": "H",
+                "naturalPower": 10
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        }
+      ]
+    },
+    {
+      "game": 171,
+      "dealSeed": 999543437,
+      "level": "4",
+      "step": 70,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        2,
+        0,
+        6
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-C-2",
+              "rank": "2",
+              "suit": "C",
+              "naturalPower": 2
+            },
+            {
+              "id": "0-D-2",
+              "rank": "2",
+              "suit": "D",
+              "naturalPower": 2
+            },
+            {
+              "id": "0-H-2",
+              "rank": "2",
+              "suit": "H",
+              "naturalPower": 2
+            },
+            {
+              "id": "1-C-2",
+              "rank": "2",
+              "suit": "C",
+              "naturalPower": 2
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 2,
+            "size": 4,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-2",
+                "rank": "2",
+                "suit": "C",
+                "naturalPower": 2
+              },
+              {
+                "id": "0-D-2",
+                "rank": "2",
+                "suit": "D",
+                "naturalPower": 2
+              },
+              {
+                "id": "0-H-2",
+                "rank": "2",
+                "suit": "H",
+                "naturalPower": 2
+              },
+              {
+                "id": "1-C-2",
+                "rank": "2",
+                "suit": "C",
+                "naturalPower": 2
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 175,
+      "dealSeed": 2242060409,
+      "level": "8",
+      "step": 101,
+      "finishOrder": [
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        1
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 17,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-BJ",
+                "rank": "BJ",
+                "suit": null,
+                "naturalPower": 17
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        }
+      ]
+    },
+    {
+      "game": 179,
+      "dealSeed": 4197436069,
+      "level": "Q",
+      "step": 90,
+      "finishOrder": [
+        3,
+        1
+      ],
+      "remaining": [
+        2,
+        0,
+        5,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "1-S-4",
+              "rank": "4",
+              "suit": "S",
+              "naturalPower": 4
+            },
+            {
+              "id": "1-H-4",
+              "rank": "4",
+              "suit": "H",
+              "naturalPower": 4
+            },
+            {
+              "id": "1-D-4",
+              "rank": "4",
+              "suit": "D",
+              "naturalPower": 4
+            },
+            {
+              "id": "0-D-4",
+              "rank": "4",
+              "suit": "D",
+              "naturalPower": 4
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 4,
+            "size": 4,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-D-4",
+                "rank": "4",
+                "suit": "D",
+                "naturalPower": 4
+              },
+              {
+                "id": "1-D-4",
+                "rank": "4",
+                "suit": "D",
+                "naturalPower": 4
+              },
+              {
+                "id": "1-H-4",
+                "rank": "4",
+                "suit": "H",
+                "naturalPower": 4
+              },
+              {
+                "id": "1-S-4",
+                "rank": "4",
+                "suit": "S",
+                "naturalPower": 4
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        }
+      ]
+    },
+    {
+      "game": 182,
+      "dealSeed": 3319933440,
+      "level": "2",
+      "step": 93,
+      "finishOrder": [
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        3
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-D-7",
+              "rank": "7",
+              "suit": "D",
+              "naturalPower": 7
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 7,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-D-7",
+                "rank": "7",
+                "suit": "D",
+                "naturalPower": 7
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        }
+      ]
+    },
+    {
+      "game": 183,
+      "dealSeed": 3934199057,
+      "level": "3",
+      "step": 60,
+      "finishOrder": [
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        5,
+        0,
+        7
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-D-3",
+              "rank": "3",
+              "suit": "D",
+              "naturalPower": 3
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 15,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-D-3",
+                "rank": "3",
+                "suit": "D",
+                "naturalPower": 3
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        },
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "0-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 16,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-SJ",
+                "rank": "SJ",
+                "suit": null,
+                "naturalPower": 16
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        }
+      ]
+    },
+    {
+      "game": 185,
+      "dealSeed": 3850383007,
+      "level": "5",
+      "step": 95,
+      "finishOrder": [
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "0-S-2",
+              "rank": "2",
+              "suit": "S",
+              "naturalPower": 2
+            },
+            {
+              "id": "0-H-2",
+              "rank": "2",
+              "suit": "H",
+              "naturalPower": 2
+            },
+            {
+              "id": "1-C-2",
+              "rank": "2",
+              "suit": "C",
+              "naturalPower": 2
+            },
+            {
+              "id": "0-C-2",
+              "rank": "2",
+              "suit": "C",
+              "naturalPower": 2
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 2,
+            "size": 4,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-2",
+                "rank": "2",
+                "suit": "C",
+                "naturalPower": 2
+              },
+              {
+                "id": "0-H-2",
+                "rank": "2",
+                "suit": "H",
+                "naturalPower": 2
+              },
+              {
+                "id": "0-S-2",
+                "rank": "2",
+                "suit": "S",
+                "naturalPower": 2
+              },
+              {
+                "id": "1-C-2",
+                "rank": "2",
+                "suit": "C",
+                "naturalPower": 2
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        }
+      ]
+    },
+    {
+      "game": 186,
+      "dealSeed": 4787580,
+      "level": "6",
+      "step": 101,
+      "finishOrder": [
+        1,
+        3
+      ],
+      "remaining": [
+        4,
+        0,
+        3,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-C-6",
+              "rank": "6",
+              "suit": "C",
+              "naturalPower": 6
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 15,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-C-6",
+                "rank": "6",
+                "suit": "C",
+                "naturalPower": 6
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        }
+      ]
+    },
+    {
+      "game": 187,
+      "dealSeed": 4187268029,
+      "level": "7",
+      "step": 90,
+      "finishOrder": [
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        8,
+        0,
+        2
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-H-6",
+              "rank": "6",
+              "suit": "H",
+              "naturalPower": 6
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 6,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-H-6",
+                "rank": "6",
+                "suit": "H",
+                "naturalPower": 6
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "1-D-A",
+              "rank": "A",
+              "suit": "D",
+              "naturalPower": 14
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 14,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-D-A",
+                "rank": "A",
+                "suit": "D",
+                "naturalPower": 14
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 1
+        },
+        {
+          "action": "pass",
+          "seat": 3
+        }
+      ]
+    },
+    {
+      "game": 191,
+      "dealSeed": 1407068841,
+      "level": "J",
+      "step": 91,
+      "finishOrder": [
+        3,
+        1
+      ],
+      "remaining": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "1-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 17,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-BJ",
+                "rank": "BJ",
+                "suit": null,
+                "naturalPower": 17
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        }
+      ]
+    },
+    {
+      "game": 192,
+      "dealSeed": 2345830542,
+      "level": "Q",
+      "step": 84,
+      "finishOrder": [
+        3,
+        1
+      ],
+      "remaining": [
+        11,
+        0,
+        3,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "0-C-6",
+              "rank": "6",
+              "suit": "C",
+              "naturalPower": 6
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 6,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-6",
+                "rank": "6",
+                "suit": "C",
+                "naturalPower": 6
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "0-S-9",
+              "rank": "9",
+              "suit": "S",
+              "naturalPower": 9
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 9,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-S-9",
+                "rank": "9",
+                "suit": "S",
+                "naturalPower": 9
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "play",
+          "seat": 1,
+          "cards": [
+            {
+              "id": "1-H-K",
+              "rank": "K",
+              "suit": "H",
+              "naturalPower": 13
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 13,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-H-K",
+                "rank": "K",
+                "suit": "H",
+                "naturalPower": 13
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        }
+      ]
+    },
+    {
+      "game": 198,
+      "dealSeed": 2076889968,
+      "level": "5",
+      "step": 68,
+      "finishOrder": [
+        1,
+        3
+      ],
+      "remaining": [
+        6,
+        0,
+        4,
+        0
+      ],
+      "message": "规则待确认：最后出牌者与其搭档均已出完，任务书未规定接风后的领出者。",
+      "lastTrick": [
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "0-C-2",
+              "rank": "2",
+              "suit": "C",
+              "naturalPower": 2
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 2,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-2",
+                "rank": "2",
+                "suit": "C",
+                "naturalPower": 2
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "0-D-3",
+              "rank": "3",
+              "suit": "D",
+              "naturalPower": 3
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 3,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-D-3",
+                "rank": "3",
+                "suit": "D",
+                "naturalPower": 3
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        },
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "0-C-6",
+              "rank": "6",
+              "suit": "C",
+              "naturalPower": 6
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 6,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-6",
+                "rank": "6",
+                "suit": "C",
+                "naturalPower": 6
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 0,
+          "cards": [
+            {
+              "id": "0-D-7",
+              "rank": "7",
+              "suit": "D",
+              "naturalPower": 7
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 7,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-D-7",
+                "rank": "7",
+                "suit": "D",
+                "naturalPower": 7
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        },
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "0-C-Q",
+              "rank": "Q",
+              "suit": "C",
+              "naturalPower": 12
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 12,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "0-C-Q",
+                "rank": "Q",
+                "suit": "C",
+                "naturalPower": 12
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "play",
+          "seat": 2,
+          "cards": [
+            {
+              "id": "1-D-K",
+              "rank": "K",
+              "suit": "D",
+              "naturalPower": 13
+            }
+          ],
+          "play": {
+            "type": "single",
+            "power": 13,
+            "size": 1,
+            "wildUse": [],
+            "canonical": [
+              {
+                "id": "1-D-K",
+                "rank": "K",
+                "suit": "D",
+                "naturalPower": 13
+              }
+            ]
+          }
+        },
+        {
+          "action": "play",
+          "seat": 3,
+          "cards": [
+            {
+              "id": "1-S-4",
+              "rank": "4",
+              "suit": "S",
+              "naturalPower": 4
+            },
+            {
+              "id": "1-H-4",
+              "rank": "4",
+              "suit": "H",
+              "naturalPower": 4
+            },
+            {
+              "id": "0-C-4",
+              "rank": "4",
+              "suit": "C",
+              "naturalPower": 4
+            },
+            {
+              "id": "1-H-5",
+              "rank": "5",
+              "suit": "H",
+              "naturalPower": 5
+            }
+          ],
+          "play": {
+            "type": "bomb",
+            "power": 4,
+            "size": 4,
+            "wildUse": [
+              {
+                "wildId": "1-H-5",
+                "asRank": "4",
+                "asSuit": "H"
+              }
+            ],
+            "canonical": [
+              {
+                "id": "0-C-4",
+                "rank": "4",
+                "suit": "C",
+                "naturalPower": 4
+              },
+              {
+                "id": "1-H-4",
+                "rank": "4",
+                "suit": "H",
+                "naturalPower": 4
+              },
+              {
+                "id": "1-H-5",
+                "rank": "4",
+                "suit": "H",
+                "naturalPower": 4
+              },
+              {
+                "id": "1-S-4",
+                "rank": "4",
+                "suit": "S",
+                "naturalPower": 4
+              }
+            ]
+          }
+        },
+        {
+          "action": "pass",
+          "seat": 0
+        },
+        {
+          "action": "pass",
+          "seat": 2
+        }
+      ]
+    }
+  ],
+  "illegal": [],
+  "overStepLimit": [],
+  "steps": [
+    82,
+    92,
+    95,
+    84,
+    89,
+    106,
+    105,
+    105,
+    90,
+    87,
+    89,
+    89,
+    95,
+    75,
+    94,
+    74,
+    97,
+    76,
+    86,
+    75,
+    72,
+    92,
+    86,
+    81,
+    81,
+    87,
+    80,
+    93,
+    77,
+    91,
+    81,
+    65,
+    98,
+    95,
+    72,
+    88,
+    75,
+    64,
+    74,
+    75,
+    91,
+    89,
+    75,
+    65,
+    79,
+    85,
+    93,
+    72,
+    79,
+    91,
+    91,
+    76,
+    101,
+    82,
+    84,
+    71,
+    82,
+    88,
+    73,
+    86,
+    74,
+    87,
+    107,
+    97,
+    88,
+    90,
+    108,
+    105,
+    78,
+    93,
+    84,
+    76,
+    96,
+    78,
+    94,
+    101,
+    107,
+    91,
+    55,
+    94,
+    90,
+    84,
+    70,
+    89,
+    87,
+    106,
+    76,
+    90,
+    87,
+    85,
+    79,
+    77,
+    85,
+    86,
+    82,
+    81,
+    94,
+    79,
+    83,
+    90,
+    80,
+    80,
+    77,
+    80,
+    110,
+    81,
+    79,
+    88,
+    92,
+    97,
+    102,
+    91,
+    79,
+    87,
+    78,
+    95,
+    75,
+    89,
+    84,
+    100,
+    96,
+    92,
+    73,
+    99,
+    82,
+    90,
+    93,
+    99,
+    108,
+    82,
+    87,
+    91,
+    80,
+    90,
+    95,
+    94,
+    107,
+    84,
+    87,
+    95,
+    98,
+    61,
+    115,
+    97,
+    86,
+    104,
+    91,
+    88,
+    92,
+    104,
+    81,
+    87,
+    82,
+    75,
+    86,
+    94,
+    101,
+    88,
+    97,
+    89,
+    84,
+    89,
+    80,
+    89,
+    79,
+    89,
+    80,
+    72,
+    78,
+    96,
+    105,
+    70,
+    95,
+    69,
+    94,
+    101,
+    100,
+    102,
+    105,
+    90,
+    92,
+    73,
+    93,
+    60,
+    88,
+    95,
+    101,
+    90,
+    81,
+    113,
+    88,
+    91,
+    84,
+    93,
+    70,
+    114,
+    78,
+    86,
+    68,
+    78
+  ],
+  "decisions": 17455,
+  "plays": 8159,
+  "passes": 9296,
+  "reasons": 17455,
+  "timeouts": 0,
+  "metrics": {
+    "samples": 17455,
+    "meanMs": 0.4475909370380976,
+    "p50Ms": 0.2827919999999722,
+    "p95Ms": 1.3149579999999332,
+    "p99Ms": 1.7275419999996302,
+    "maxMs": 39.447541999999885,
+    "over200Ms": 0,
+    "timeoutFallbacks": 0,
+    "maxSteps": 115
+  },
+  "engineUnmodified": true
+}

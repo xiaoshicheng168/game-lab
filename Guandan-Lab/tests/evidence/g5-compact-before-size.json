@@ -1,0 +1,13 @@
+{
+  "seed": 1194675265,
+  "deals": 11,
+  "decisions": 257,
+  "actions": 999,
+  "rawRecordChars": 1112976,
+  "rawRecordUTF8Bytes": 1172536,
+  "storageVersion": 1,
+  "singleChars": 481559,
+  "fiveChars": 2388264,
+  "fiveUTF16Bytes": 4776528,
+  "fiveUTF16BytesIncludingKey": 4776566
+}

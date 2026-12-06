@@ -1,0 +1,56 @@
+[
+  {
+    "baseline": "p1-baseline.json",
+    "key": "PF02-b",
+    "before": "389a31ea157d89e5062a76973a0e8ebb4e883b2eba344efc8b57754744363a3f",
+    "after": "389a31ea157d89e5062a76973a0e8ebb4e883b2eba344efc8b57754744363a3f"
+  },
+  {
+    "baseline": "p1-baseline.json",
+    "key": "PF02-v",
+    "before": "84260982c0e9537f2d3e6f109aa869af56efe07b85ceb8827e57d83a75a6b2ee",
+    "after": "924ce3e398c696f47305000f005781fed2ccbcfdff50eac3270359397e6d87c3"
+  },
+  {
+    "baseline": "p1-baseline.json",
+    "key": "js/storage.js",
+    "before": "fc9a5fb68cd9d4e0d66af3753fdbce4fa9537fbb9a3bfdaa5b52e06924370f36",
+    "after": "54ac6ef23ebad34495eaa3be826de5a494c59dd8e26598acd32f9ed0b45babf9"
+  },
+  {
+    "baseline": "p2-baseline.json",
+    "key": "js/questions.js",
+    "before": "1612c2b916f85cb9d12c3eba16590d95dfc3b0a624dc4c10d0da396c16b4c22a",
+    "after": "6965dfbcf5e0167569056776af534e80dd99d4bb66d7d6089e735e398c259ac5"
+  },
+  {
+    "baseline": "p2-baseline.json",
+    "key": "js/storage.js",
+    "before": "fc9a5fb68cd9d4e0d66af3753fdbce4fa9537fbb9a3bfdaa5b52e06924370f36",
+    "after": "54ac6ef23ebad34495eaa3be826de5a494c59dd8e26598acd32f9ed0b45babf9"
+  },
+  {
+    "baseline": "r1-baseline.json",
+    "key": "js/questions.js",
+    "before": "1612c2b916f85cb9d12c3eba16590d95dfc3b0a624dc4c10d0da396c16b4c22a",
+    "after": "6965dfbcf5e0167569056776af534e80dd99d4bb66d7d6089e735e398c259ac5"
+  },
+  {
+    "baseline": "r1-baseline.json",
+    "key": "js/storage.js",
+    "before": "fc9a5fb68cd9d4e0d66af3753fdbce4fa9537fbb9a3bfdaa5b52e06924370f36",
+    "after": "54ac6ef23ebad34495eaa3be826de5a494c59dd8e26598acd32f9ed0b45babf9"
+  },
+  {
+    "baseline": "r1-baseline.json",
+    "key": "tests/evidence/p1-baseline.json",
+    "before": "9dfc7a27baf0cad6ffb6bebd232a11b683453a1b3a11b7b1db38ef25ad91b03a",
+    "after": "50e8933072f41be63a4b2d57338855754af4c72f2c59f9fa92119165155d1125"
+  },
+  {
+    "baseline": "r1-baseline.json",
+    "key": "tests/evidence/p2-baseline.json",
+    "before": "cf0370330ff637c8d28f90f00db5729bd3fb7e194f3e063c3228f6d9c9c1df12",
+    "after": "dd972b0ebd31a975f7ef0e70e55e4369fbcba6b3d415b6542277cba370117c0c"
+  }
+]

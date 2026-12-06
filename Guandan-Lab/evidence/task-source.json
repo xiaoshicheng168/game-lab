@@ -1,0 +1,15 @@
+{
+  "task": "/Users/xiaoshicheng168/OpenBot/Agents/agent-cb8bea18-527f-4e3a-8cf9-cab0ccbbc3cb/Guandan-Lab-handoff/G0-规则入门/TASK.md",
+  "sha256": "1db37bc2df7e3a45cc3c94035197e92faa3b604fa3975291f45958e5a97cecde",
+  "lessonCount": 6,
+  "questionCounts": [
+    3,
+    3,
+    3,
+    4,
+    3,
+    4
+  ],
+  "questionCount": 20,
+  "note": "任务书第四节为 20 题；按任务书优先，完整保留全部小测。"
+}

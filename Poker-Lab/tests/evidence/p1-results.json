@@ -1,0 +1,209 @@
+{
+  "scope": "Offline fixed-content acceptance, V0.1 compatibility, independent hand-rule checks and actual renderer string output; no HTTP, browser layout or IndexedDB integration.",
+  "executedAt": "2026-12-05T22:04:45.541Z",
+  "nodeVersion": "v24.22.3",
+  "totals": {
+    "tests": 49,
+    "passed": 49,
+    "failed": 0
+  },
+  "stoppedOnFirstFailure": false,
+  "results": [
+    {
+      "label": "旧 18 题完整对象、ID、family、pairId 逐一保持不变",
+      "passed": true
+    },
+    {
+      "label": "引擎、IndexedDB、服务端口与安全头等 7 个保护文件字节不变",
+      "passed": true
+    },
+    {
+      "label": "42 题无重复 ID；新方向 24 题、12 组双向配对，原方向仍各 6 题",
+      "passed": true
+    },
+    {
+      "label": "HR01-b：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR01-v：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR02-b：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR02-v：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR03-b：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR03-v：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR04-b：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR04-v：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR05-b：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR05-v：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR06-b：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR06-v：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR07-b：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR07-v：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR08-b：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "HR08-v：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "RF01-b：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "RF01-v：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "RF02-b：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "RF02-v：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "RF03-b：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "RF03-v：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "RF04-b：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "RF04-v：唯一正确选项；每个干扰项判错；全部合法动作均 aligned",
+      "passed": true
+    },
+    {
+      "label": "十种牌型的独立规则校验及降序教学文本",
+      "passed": true
+    },
+    {
+      "label": "HR01-b：穷举 21 个五张子集验证最强组合与牌型",
+      "passed": true
+    },
+    {
+      "label": "HR01-v：穷举 21 个五张子集验证最强组合与牌型",
+      "passed": true
+    },
+    {
+      "label": "HR02-b：穷举 21 个五张子集验证最强组合与牌型",
+      "passed": true
+    },
+    {
+      "label": "HR02-v：穷举 21 个五张子集验证最强组合与牌型",
+      "passed": true
+    },
+    {
+      "label": "HR03-b：穷举 21 个五张子集验证最强组合与牌型",
+      "passed": true
+    },
+    {
+      "label": "HR03-v：穷举 21 个五张子集验证最强组合与牌型",
+      "passed": true
+    },
+    {
+      "label": "HR04-b：从题面提取牌组，按牌型和逐级点数独立判胜",
+      "passed": true
+    },
+    {
+      "label": "HR04-v：从题面提取牌组，按牌型和逐级点数独立判胜",
+      "passed": true
+    },
+    {
+      "label": "HR05-b：从题面提取牌组，按牌型和逐级点数独立判胜",
+      "passed": true
+    },
+    {
+      "label": "HR05-v：从题面提取牌组，按牌型和逐级点数独立判胜",
+      "passed": true
+    },
+    {
+      "label": "HR06-b：从题面提取牌组，按牌型和逐级点数独立判胜",
+      "passed": true
+    },
+    {
+      "label": "HR06-v：从题面提取牌组，按牌型和逐级点数独立判胜",
+      "passed": true
+    },
+    {
+      "label": "HR07-b：从题面提取牌组，按牌型和逐级点数独立判胜",
+      "passed": true
+    },
+    {
+      "label": "HR07-v：从题面提取牌组，按牌型和逐级点数独立判胜",
+      "passed": true
+    },
+    {
+      "label": "HR08-b：从题面提取牌组，按牌型和逐级点数独立判胜",
+      "passed": true
+    },
+    {
+      "label": "HR08-v：从题面提取牌组，按牌型和逐级点数独立判胜",
+      "passed": true
+    },
+    {
+      "label": "验收样例：皇家最大、222KK 葫芦、AA 的 9 踢脚胜 7",
+      "passed": true
+    },
+    {
+      "label": "下注流程与验收样例：0/3/4/5、UTG 起行动、翻后 SB 起行动",
+      "passed": true
+    },
+    {
+      "label": "行动条件：过牌、跟注、弃牌、下注/加注及已贴盲的区别",
+      "passed": true
+    },
+    {
+      "label": "新旧记录混合统计、复训回顾、JSON/Markdown 导出且历史不变",
+      "passed": true
+    },
+    {
+      "label": "离线执行真实视图函数：新方向筛选、题型计数、配对导航与统计/历史",
+      "passed": true
+    }
+  ]
+}

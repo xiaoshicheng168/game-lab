@@ -1,0 +1,123 @@
+{
+  "task": "GUANDAN-G3",
+  "checkedAt": "2026-11-28T07:09:12.667538+00:00",
+  "protectedUnchanged": true,
+  "protected": {
+    "js/app.js": {
+      "before": "8626ba46d3e6cd661f625c115c17c768153b02ee0cf88440ce7d2cb86439d5ec",
+      "after": "8626ba46d3e6cd661f625c115c17c768153b02ee0cf88440ce7d2cb86439d5ec",
+      "unchanged": true
+    },
+    "js/content-renderer.js": {
+      "before": "d278858fb4bb940bd43d0149f967c48f573521bcbd6d87863d112101081e80ee",
+      "after": "d278858fb4bb940bd43d0149f967c48f573521bcbd6d87863d112101081e80ee",
+      "unchanged": true
+    },
+    "js/demos.js": {
+      "before": "78c8946642595b108cd9d34169a3a4dff3e133ba72aca76247bbdd08321167f5",
+      "after": "78c8946642595b108cd9d34169a3a4dff3e133ba72aca76247bbdd08321167f5",
+      "unchanged": true
+    },
+    "js/engine/cards.js": {
+      "before": "98082e5a418b8d11049c18d3b012f16db62cb98e07742b81f29ea1d1783d346d",
+      "after": "98082e5a418b8d11049c18d3b012f16db62cb98e07742b81f29ea1d1783d346d",
+      "unchanged": true
+    },
+    "js/engine/compare.js": {
+      "before": "426e0db177f6ddf80dc5709e3433d9aff42938b27409f6ecbdfd0f654d64a559",
+      "after": "426e0db177f6ddf80dc5709e3433d9aff42938b27409f6ecbdfd0f654d64a559",
+      "unchanged": true
+    },
+    "js/engine/identify.js": {
+      "before": "466620233e07fbf96d2f47084927de4ee7a334873ef58ad9c48384857642ed8d",
+      "after": "466620233e07fbf96d2f47084927de4ee7a334873ef58ad9c48384857642ed8d",
+      "unchanged": true
+    },
+    "js/engine/index.js": {
+      "before": "82dc41d66bf1807f6b270b9e3cb13e9d79a5c9155ce9315868ab0dd8e77be89e",
+      "after": "82dc41d66bf1807f6b270b9e3cb13e9d79a5c9155ce9315868ab0dd8e77be89e",
+      "unchanged": true
+    },
+    "js/engine/moves.js": {
+      "before": "cca9b8de9a1a19c99611288b1b6ba75e6556c4afbad181a746ed65fd5b5b72e6",
+      "after": "cca9b8de9a1a19c99611288b1b6ba75e6556c4afbad181a746ed65fd5b5b72e6",
+      "unchanged": true
+    },
+    "js/engine/patterns.js": {
+      "before": "c385e062d1eff5e22b3d4232b407a9ee2a7f299693a5f9590202486a3f7f118c",
+      "after": "c385e062d1eff5e22b3d4232b407a9ee2a7f299693a5f9590202486a3f7f118c",
+      "unchanged": true
+    },
+    "js/engine/table.js": {
+      "before": "9211f100d1e734ab2edea4aa6746655b7971b42d4d4a3bb44db1c0e06920060e",
+      "after": "9211f100d1e734ab2edea4aa6746655b7971b42d4d4a3bb44db1c0e06920060e",
+      "unchanged": true
+    },
+    "js/progress.js": {
+      "before": "83b031adb24ee01bc00dba4c996c369a3507932d16e10705d830ff687bc8e794",
+      "after": "83b031adb24ee01bc00dba4c996c369a3507932d16e10705d830ff687bc8e794",
+      "unchanged": true
+    },
+    "js/rules-content.js": {
+      "before": "b53997aa84dd4a1f38b947d8ab476c939342011eec3cad7957c93d0322d661b2",
+      "after": "b53997aa84dd4a1f38b947d8ab476c939342011eec3cad7957c93d0322d661b2",
+      "unchanged": true
+    },
+    "js/rules-view.js": {
+      "before": "4a073d8f7b3977be7540742e2a3a1c350d58e4efee964e2b3c772b52ddf58053",
+      "after": "4a073d8f7b3977be7540742e2a3a1c350d58e4efee964e2b3c772b52ddf58053",
+      "unchanged": true
+    },
+    "server.py": {
+      "before": "8ba1b1637c72e6cc138ad0311a0c226bd8dcf5c44d49444a038860ab64bbbb60",
+      "after": "8ba1b1637c72e6cc138ad0311a0c226bd8dcf5c44d49444a038860ab64bbbb60",
+      "unchanged": true
+    },
+    "tests/check-server.py": {
+      "before": "7d917e40cd87a6c344704db0a740cfa040edd0a9f046b7362d747f499f49256e",
+      "after": "7d917e40cd87a6c344704db0a740cfa040edd0a9f046b7362d747f499f49256e",
+      "unchanged": true
+    },
+    "tests/dom-fixture.mjs": {
+      "before": "30bad7c929807e53f21c6c9a8abbf4c54c8941b94340a199bfada312b5c81d03",
+      "after": "30bad7c929807e53f21c6c9a8abbf4c54c8941b94340a199bfada312b5c81d03",
+      "unchanged": true
+    },
+    "tests/run-g0.mjs": {
+      "before": "66a650fb3768440b4c1056741a3e553dbbc601ba7dd12ee6263085882269f7b6",
+      "after": "66a650fb3768440b4c1056741a3e553dbbc601ba7dd12ee6263085882269f7b6",
+      "unchanged": true
+    },
+    "tests/run-g1.mjs": {
+      "before": "810268fb38ecc8517b362494439f268ae83b4a061376fd0281b7a6643931fafa",
+      "after": "810268fb38ecc8517b362494439f268ae83b4a061376fd0281b7a6643931fafa",
+      "unchanged": true
+    }
+  },
+  "changed": [
+    "README.md",
+    "RECEIPT.md",
+    "evidence/g0-results.json",
+    "evidence/g1-results.json",
+    "evidence/g2-results.json",
+    "evidence/poker-lab-comparison.json",
+    "evidence/poker-lab.after.json",
+    "index.html",
+    "js/game-view.js",
+    "package.json",
+    "styles.css",
+    "tests/evidence/poker-lab-comparison.json",
+    "tests/run-g2.mjs"
+  ],
+  "added": [
+    "evidence/g3-results.json",
+    "evidence/g3-simulation.json",
+    "js/ai.js",
+    "tests/evidence/g3-poker-after.json",
+    "tests/evidence/g3-poker-comparison.json",
+    "tests/evidence/g3-source-before.json",
+    "tests/run-g3.mjs"
+  ],
+  "removed": [],
+  "note": "Scope is Guandan-Lab; comparison report itself excluded from its own inventory. Poker-Lab has a separate complete-tree comparison."
+}

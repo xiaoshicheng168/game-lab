@@ -1,0 +1,50 @@
+{
+  "allowed": [
+    "js/game-view.js",
+    "tests/run-g3.mjs",
+    "tests/card-layout.mjs",
+    "RECEIPT.md"
+  ],
+  "unchanged": [
+    "README.md",
+    "favicon.svg",
+    "index.html",
+    "js/ai.js",
+    "js/app.js",
+    "js/content-renderer.js",
+    "js/demos.js",
+    "js/engine/cards.js",
+    "js/engine/compare.js",
+    "js/engine/identify.js",
+    "js/engine/index.js",
+    "js/engine/moves.js",
+    "js/engine/patterns.js",
+    "js/engine/table.js",
+    "js/progress.js",
+    "js/rules-content.js",
+    "js/rules-view.js",
+    "package.json",
+    "server.py",
+    "styles.css",
+    "tests/check-g1g2-boundary.py",
+    "tests/check-server.py",
+    "tests/css-geometry.mjs",
+    "tests/dom-fixture.mjs",
+    "tests/engine-fixtures.mjs",
+    "tests/run-g0.mjs",
+    "tests/run-g1.mjs",
+    "tests/run-g2.mjs",
+    "tests/snapshot-poker.py",
+    "tests/test-runner.mjs",
+    "tests/wildcard-oracle.mjs"
+  ],
+  "changed": [
+    "RECEIPT.md",
+    "js/game-view.js",
+    "tests/card-layout.mjs",
+    "tests/run-g3.mjs"
+  ],
+  "engineUnmodified": true,
+  "aiUnmodified": true,
+  "cssUnmodified": true
+}

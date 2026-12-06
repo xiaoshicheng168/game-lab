@@ -1,0 +1,14 @@
+{
+  "task": "GUANDAN-G1G2",
+  "checkedAt": "2026-11-28T14:11:36.123490+00:00",
+  "unchanged": true,
+  "filesBefore": 35,
+  "filesAfter": 35,
+  "entriesBefore": 38,
+  "entriesAfter": 38,
+  "beforeSha256": "6f191d9bf2283e26bb5400b05836b6e07c1c8730d575659977e9f48a7ce3f5a4",
+  "afterSha256": "6f191d9bf2283e26bb5400b05836b6e07c1c8730d575659977e9f48a7ce3f5a4",
+  "added": [],
+  "removed": [],
+  "changed": []
+}

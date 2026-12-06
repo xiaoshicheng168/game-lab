@@ -1,0 +1,302 @@
+{
+  "task": "G5 存储体积收窄",
+  "checkedAt": "2026-11-28T14:02:47.473031+00:00",
+  "command": "/Applications/ChatGPT.app/Contents/Resources/node tests/run-g5.mjs",
+  "exitCode": 0,
+  "results": [
+    {
+      "stage": "g0",
+      "passed": true,
+      "passedCount": 55,
+      "total": 55,
+      "completedAt": "2026-11-28T14:00:06.892Z"
+    },
+    {
+      "stage": "g1",
+      "passed": true,
+      "passedCount": 99,
+      "total": 99,
+      "completedAt": "2026-11-28T14:00:06.989Z"
+    },
+    {
+      "stage": "g2",
+      "passed": true,
+      "passedCount": 23,
+      "total": 23,
+      "completedAt": "2026-11-28T14:00:08.929Z"
+    },
+    {
+      "stage": "g3",
+      "passed": true,
+      "passedCount": 55,
+      "total": 55,
+      "completedAt": "2026-11-28T14:00:08.971Z"
+    },
+    {
+      "stage": "g4",
+      "passed": true,
+      "passedCount": 62,
+      "total": 62,
+      "completedAt": "2026-11-28T14:00:09.017Z"
+    },
+    {
+      "stage": "g5",
+      "passed": true,
+      "passedCount": 33,
+      "total": 33,
+      "completedAt": "2026-11-28T14:00:09.122Z"
+    }
+  ],
+  "regressionExecutions": [
+    {
+      "stage": "g0",
+      "exitCode": 0,
+      "total": 55,
+      "passedCount": 55,
+      "completedAt": "2026-11-28T13:58:46.794Z"
+    },
+    {
+      "stage": "g1",
+      "exitCode": 0,
+      "total": 99,
+      "passedCount": 99,
+      "completedAt": "2026-11-28T13:58:46.927Z"
+    },
+    {
+      "stage": "g2",
+      "exitCode": 0,
+      "total": 23,
+      "passedCount": 23,
+      "completedAt": "2026-11-28T13:58:50.209Z"
+    },
+    {
+      "stage": "g3",
+      "exitCode": 0,
+      "total": 55,
+      "passedCount": 55,
+      "completedAt": "2026-11-28T13:59:04.287Z"
+    },
+    {
+      "stage": "g4",
+      "exitCode": 0,
+      "total": 62,
+      "passedCount": 62,
+      "completedAt": "2026-11-28T14:00:09.017Z"
+    }
+  ],
+  "original27": [
+    {
+      "original": "§5.1 · 完整 108 张多副模拟至过 A，每个用户决策及全部 AI 动作/结算字段齐全",
+      "current": "§5.1 · 完整 108 张多副模拟至过 A，每个用户决策及全部 AI 动作/结算字段齐全",
+      "passed": true
+    },
+    {
+      "original": "§5.2 · 分散抽查 20 决策，实际选择在 legalMoves 内或为 pass；所存出法逐一可识别/可压",
+      "current": "§5.2 · 分散抽查 20 决策，实际选择在 legalMoves 内或为 pass；所存出法逐一可识别/可压",
+      "passed": true
+    },
+    {
+      "original": "§5.3 · 同型更小可选未用：suboptimal 及中文解释",
+      "current": "§5.3 · 同型更小可选未用：suboptimal 及中文解释",
+      "passed": true
+    },
+    {
+      "original": "§5.3 · 有普通牌却用炸弹：suboptimal 及中文解释",
+      "current": "§5.3 · 有普通牌却用炸弹：suboptimal 及中文解释",
+      "passed": true
+    },
+    {
+      "original": "§5.3 · 领出张数更少：costlier 及中文解释",
+      "current": "§5.3 · 领出张数更少：costlier 及中文解释",
+      "passed": true
+    },
+    {
+      "original": "§5.3 · 一致/未触发：none 及中文解释",
+      "current": "§5.3 · 一致/未触发：none 及中文解释",
+      "passed": true
+    },
+    {
+      "original": "§5.3 · pass：none 及中文解释",
+      "current": "§5.3 · pass：none 及中文解释",
+      "passed": true
+    },
+    {
+      "original": "§5.3 · 无参考：reference_unavailable 及中文解释",
+      "current": "§5.3 · 无参考：reference_unavailable 及中文解释",
+      "passed": true
+    },
+    {
+      "original": "机械口径 · none 不要求与参考相同，四大天王/同花顺均算炸弹；无参考优先",
+      "current": "机械口径 · none 不要求与参考相同，四大天王/同花顺均算炸弹；无参考优先",
+      "passed": true
+    },
+    {
+      "original": "§5.2 · 超 30 条：完整总数、实际实体/解释、偏离依据均保留，判定不受截断影响",
+      "current": "§5.2 · 超 30 条：完整总数、实际实体/解释、偏离依据均保留，判定不受截断影响",
+      "passed": true
+    },
+    {
+      "original": "§5.2 · 手选等价的另一组实体，也必须出现于保存的合法出法",
+      "current": "§5.2 · 手选等价的另一组实体，也必须出现于保存的合法出法",
+      "passed": true
+    },
+    {
+      "original": "§5.4 · 原 decide 的参考不改 Table、手牌、观察输入、随机源与注入洗牌种子",
+      "current": "§5.4 · 原 decide 的参考不改 Table、手牌、观察输入、随机源与注入洗牌种子",
+      "passed": true
+    },
+    {
+      "original": "参考容错 · undefined/非法返回/领出过牌/异物牌均记录 unavailable，仍可继续下一步",
+      "current": "参考容错 · undefined/非法返回/领出过牌/异物牌均记录 unavailable，仍可继续下一步",
+      "passed": true
+    },
+    {
+      "original": "记录隔离 · 选牌/失败不重复记，下一次轮到才重算；用时含 AI 等待",
+      "current": "记录隔离 · 选牌/失败不重复记，下一次轮到才重算；用时含 AI 等待",
+      "passed": true
+    },
+    {
+      "original": "§5.5 · JSON 格式/版本/教练说明齐全；Markdown 摘要/每副/逐点可读且不修改记录",
+      "current": "§5.5 · JSON 格式/版本/教练说明齐全；Markdown 摘要/每副/逐点可读且不修改记录",
+      "passed": true
+    },
+    {
+      "original": "导出按钮的实际下载适配器生成正确 MIME/扩展名，释放 URL，不改内存",
+      "current": "导出按钮的实际下载适配器生成正确 MIME/扩展名，释放 URL，不改内存",
+      "passed": true
+    },
+    {
+      "original": "§5.6 · 连存 7 场只留最近 5 场；乱序存入仍按开场时间淘汰，同场更新不重复",
+      "current": "§5.6 · 连存 7 场只留最近 5 场；乱序存入仍按开场时间淘汰，同场更新不重复",
+      "passed": true
+    },
+    {
+      "original": "存储容量与无损恢复 · 完整样本存 5 场，出法字典分场去重，低于 5 MiB UTF-16 预算",
+      "current": "存储容量与恢复 · 完整样本连存 5 场，字符数 ≤ 1,000,000，逐项还原且独立",
+      "passed": true
+    },
+    {
+      "original": "存储容错 · 不可用、坏 JSON、错误形状、配额不足均不丢内存也不中断对局",
+      "current": "存储容错 · 不可用、坏 JSON、错误形状、配额不足均不丢内存也不中断对局",
+      "passed": true
+    },
+    {
+      "original": "§5.7 · DOM 摘要数字、按副分组、展开信息、偏离/炸弹筛选与导出按钮",
+      "current": "§5.7 · DOM 摘要数字、按副分组、展开信息、偏离/炸弹筛选与导出按钮",
+      "passed": true
+    },
+    {
+      "original": "§5.7 · 实际 DOM + index/CSS 离线排版：320/375px 全部展开无横向溢出，桌面并排",
+      "current": "§5.7 · 实际 DOM + index/CSS 离线排版：320/375px 全部展开无横向溢出，桌面并排",
+      "passed": true
+    },
+    {
+      "original": "对局提示 · 思路开启才显示 suboptimal 中性提示，不弹窗、不打断，AI 理由保留",
+      "current": "对局提示 · 思路开启才显示 suboptimal 中性提示，不弹窗、不打断，AI 理由保留",
+      "passed": true
+    },
+    {
+      "original": "重开与暂停 · 旧场保留为未完成、当前新场隔离、取消过时 AI，返回可继续",
+      "current": "重开与暂停 · 旧场保留为未完成、当前新场隔离、取消过时 AI，返回可继续",
+      "passed": true
+    },
+    {
+      "original": "实际 app 路由 · 无记录复盘禁用/直达回退，有记录开放；切换保留游戏与 G0 进度",
+      "current": "实际 app 路由 · 无记录复盘禁用/直达回退，有记录开放；切换保留游戏与 G0 进度",
+      "passed": true
+    },
+    {
+      "original": "§5.8 · 硬边界：全部 engine/ai/match/G0 不变、无依赖，旧范围只放行 G5 接入",
+      "current": "§5.8 · 硬边界：全部 engine/ai/match/G0 不变、无依赖，旧范围只放行 G5 接入",
+      "passed": true
+    },
+    {
+      "original": "§5.8 · 实际运行 G0 55 / G1 99 / G2 23 / G3 55 / G4 62，全部回归通过",
+      "current": "§5.8 · 实际运行 G0 55 / G1 99 / G2 23 / G3 55 / G4 62，全部回归通过",
+      "passed": true
+    },
+    {
+      "original": "§5.8 · Poker-Lab 全目录 SHA-256 与本轮开工一致，含隐藏项/目录/符号链接",
+      "current": "§5.8 · Poker-Lab 全目录 SHA-256 与本轮开工一致，含隐藏项/目录/符号链接",
+      "passed": true
+    }
+  ],
+  "addedTests": 6,
+  "storage": {
+    "matches": 5,
+    "dealsPerMatch": 11,
+    "decisionsPerMatch": 257,
+    "storageVersion": 2,
+    "fiveChars": 639747,
+    "fiveCharacterBudget": 1000000,
+    "fiveUTF16Bytes": 1279494,
+    "estimatedUTF16BytesIncludingKey": 1279532,
+    "retainedMovesPerDecision": 8,
+    "losslessExceptLegalMovesTail": true,
+    "singleChars": 127975,
+    "singleCharacterBudget": 200000,
+    "singleUTF16Bytes": 255950,
+    "before": {
+      "seed": 1194675265,
+      "deals": 11,
+      "decisions": 257,
+      "actions": 999,
+      "rawRecordChars": 1112976,
+      "rawRecordUTF8Bytes": 1172536,
+      "storageVersion": 1,
+      "singleChars": 481559,
+      "fiveChars": 2388264,
+      "fiveUTF16Bytes": 4776528,
+      "fiveUTF16BytesIncludingKey": 4776566
+    },
+    "fiveCharacterReductionPercent": 73.21
+  },
+  "poker": {
+    "unchanged": true,
+    "beforeCapturedAt": "2026-11-28T13:49:40.744421+00:00",
+    "afterCapturedAt": "2026-11-28T14:02:47.459817+00:00",
+    "fileCountBefore": 35,
+    "fileCountAfter": 35,
+    "directoryCount": 3,
+    "symlinkCount": 0,
+    "beforeEntriesSha256": "6ec6336d7a972fffd45f1f591c221bb0ee479ecc3d5977304d12b9a08a0c53d6",
+    "afterEntriesSha256": "6ec6336d7a972fffd45f1f591c221bb0ee479ecc3d5977304d12b9a08a0c53d6",
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "sourceChanges": [
+    "README.md",
+    "RECEIPT.md",
+    "js/match-store.js",
+    "tests/run-g5.mjs"
+  ],
+  "sourceAdded": [
+    "js/match-codec.js"
+  ],
+  "forbiddenFilesUnchanged": true,
+  "memoryRecorderAndExportUnchanged": true,
+  "dependenciesAdded": false,
+  "indexedDBAdded": false,
+  "httpServerStarted": false,
+  "layout": [
+    {
+      "viewport": 320,
+      "innerWidth": 320,
+      "pageClientWidth": 305,
+      "pageScrollWidth": 305
+    },
+    {
+      "viewport": 375,
+      "innerWidth": 375,
+      "pageClientWidth": 360,
+      "pageScrollWidth": 360
+    },
+    {
+      "viewport": 1100,
+      "innerWidth": 1100,
+      "pageClientWidth": 1085,
+      "pageScrollWidth": 1085
+    }
+  ]
+}

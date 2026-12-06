@@ -1,0 +1,181 @@
+{
+  "ranAt": "2026-12-05T22:05:01.445Z",
+  "passed": 29,
+  "total": 29,
+  "results": [
+    {
+      "label": "求值器：快速版与朴素版在 100000 手随机 7 张牌上完全一致",
+      "passed": true,
+      "ms": 5947,
+      "detail": "0 处差异"
+    },
+    {
+      "label": "求值器：牌型类别识别（含 A-2-3-4-5 轮子顺）",
+      "passed": true,
+      "ms": 2,
+      "detail": "9 类牌型 + 轮子顺排序正确"
+    },
+    {
+      "label": "胜率向量：A♠A♥ vs K♠K♥ 翻牌前 = 82.637%",
+      "passed": true,
+      "ms": 1813,
+      "detail": "82.637%（1712304 种牌面穷举）"
+    },
+    {
+      "label": "胜率向量：A♠A♥ vs K♠K♥ 公共牌 K♦7♣2♥ = 8.586%",
+      "passed": true,
+      "ms": 2,
+      "detail": "8.586%（990 种牌面穷举）"
+    },
+    {
+      "label": "胜率向量：A♠A♥ vs K♠K♥ 公共牌 K♦7♣2♥4♥ = 4.545%",
+      "passed": true,
+      "ms": 0,
+      "detail": "4.545%（44 种牌面穷举）"
+    },
+    {
+      "label": "胜率向量：A♠A♥ vs 7♠6♠ 翻牌前 = 78.083%",
+      "passed": true,
+      "ms": 1773,
+      "detail": "78.083%（1712304 种牌面穷举）"
+    },
+    {
+      "label": "胜率向量：A♠A♥ vs 7♠6♠ 公共牌 7♥8♠9♠ = 38.535%",
+      "passed": true,
+      "ms": 1,
+      "detail": "38.535%（990 种牌面穷举）"
+    },
+    {
+      "label": "胜率向量：A♠A♥ vs 7♠6♠ 公共牌 7♥8♠9♠2♦ = 56.818%",
+      "passed": true,
+      "ms": 0,
+      "detail": "56.818%（44 种牌面穷举）"
+    },
+    {
+      "label": "胜率向量：A♠K♠ vs Q♠Q♥ 翻牌前 = 45.883%",
+      "passed": true,
+      "ms": 1802,
+      "detail": "45.883%（1712304 种牌面穷举）"
+    },
+    {
+      "label": "蒙特卡洛与精确枚举一致（翻牌，3000 次，容差 ±1.2%）",
+      "passed": true,
+      "ms": 18,
+      "detail": "精确 8.59% / 抽样 8.27%"
+    },
+    {
+      "label": "河牌使用精确枚举而非抽样",
+      "passed": true,
+      "ms": 1,
+      "detail": "79 个对手组合精确枚举"
+    },
+    {
+      "label": "范围展开：按钮位 / 大盲位 / 3bet 子范围",
+      "passed": true,
+      "ms": 0,
+      "detail": "开池 494 组合 / 防守 614 组合"
+    },
+    {
+      "label": "AI 翻前：范围内加注 2.5，范围外弃牌",
+      "passed": true,
+      "ms": 0,
+      "detail": "AKs 加注 2.5 / 72o 弃牌"
+    },
+    {
+      "label": "AI 翻后阈值：无人下注分支（e=0.80 / 0.60 / 0.50 / 0.30）",
+      "passed": true,
+      "ms": 0,
+      "detail": "4 个分支 + 慢打 + 诈唬"
+    },
+    {
+      "label": "AI 翻后阈值：面对下注（e=0.90 / 0.50 / 0.26 / 0.20）",
+      "passed": true,
+      "ms": 0,
+      "detail": "加注 / 跟注 / 薄跟 / 弃牌"
+    },
+    {
+      "label": "AI 理由中的百分比为整数且取自本次胜率",
+      "passed": true,
+      "ms": 3,
+      "detail": "胜率约 62%，高于跟注所需的 33%，跟注"
+    },
+    {
+      "label": "1000 手模拟：零非法行动、零死循环、每步 ≤300ms、筹码守恒 200 BB",
+      "passed": true,
+      "ms": 2598,
+      "detail": "摊牌 71 / 弃牌结束 929；单步最长 13ms；一手最多 11 个行动；AI 决策 1503 次"
+    },
+    {
+      "label": "对局流程：盲注、翻前按钮先行动、翻后大盲先行动",
+      "passed": true,
+      "ms": 0,
+      "detail": "盲注 0.5/1，翻前 SB 先，翻后 BB 先"
+    },
+    {
+      "label": "最小加注规则与 0.5 BB 单位校验",
+      "passed": true,
+      "ms": 0,
+      "detail": "非法尺寸被拦、最小加注 3 → 5"
+    },
+    {
+      "label": "全下后不再允许加注，只能跟注或弃牌",
+      "passed": true,
+      "ms": 0,
+      "detail": "全下 → 跟注 → 摊牌"
+    },
+    {
+      "label": "会话：盲注位置互换、净胜负累计、记录可导出",
+      "passed": true,
+      "ms": 63,
+      "detail": "第 1 手按钮 hero → 第 2 手 ai，记录含 8 个行动"
+    },
+    {
+      "label": "AI 决策耗时（含 3000 次抽样）在本机预算内",
+      "passed": true,
+      "ms": 5,
+      "detail": "翻牌 3000 次抽样 5ms"
+    },
+    {
+      "label": "FIX-1 review36 正式会话整手：9 修正至 13.5，理由同步",
+      "passed": true,
+      "ms": 13,
+      "detail": null
+    },
+    {
+      "label": "FIX-6 公开接口 50/150 BB：短筹码全下后禁止 bet/raise",
+      "passed": true,
+      "ms": 0,
+      "detail": null
+    },
+    {
+      "label": "FIX-5 同种子重放；缓存命中/未命中不改变正式会话行动",
+      "passed": true,
+      "ms": 270,
+      "detail": null
+    },
+    {
+      "label": "FIX-7 阈值两侧与等号、河牌无慢打及 10% 诈唬边界",
+      "passed": true,
+      "ms": 0,
+      "detail": null
+    },
+    {
+      "label": "FIX-2 PF02-b 精确文字；PF02-v 恢复题池默认值",
+      "passed": true,
+      "ms": 0,
+      "detail": null
+    },
+    {
+      "label": "FIX-4/8/9 正式 mountPlay 与 app 挂载：会话保留、完整导出、亮牌、具体原因",
+      "passed": true,
+      "ms": 227,
+      "detail": "真实控制器/渲染器/事件处理器；DOM 与下载适配器（真实 IndexedDB 另见浏览器测试页）"
+    },
+    {
+      "label": "静态：新模块无语法错误",
+      "passed": true,
+      "ms": 454,
+      "detail": "js/cards.js、js/evaluator.js、js/equity.js、js/ai.js、js/play-engine.js、js/play-session.js"
+    }
+  ]
+}

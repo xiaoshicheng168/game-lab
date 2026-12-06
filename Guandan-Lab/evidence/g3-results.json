@@ -1,0 +1,298 @@
+{
+  "task": "GUANDAN-G3",
+  "startedAt": "2026-11-28T14:11:22.415Z",
+  "completedAt": "2026-11-28T14:11:36.166Z",
+  "durationMs": 13745,
+  "passed": true,
+  "passedCount": 55,
+  "total": 55,
+  "httpServerStarted": false,
+  "browserLayoutVerified": false,
+  "coverage": "TASK 第四节 1–10；十种牌型显示排序、A 低端/级牌/配牌、三连对分组、原数组和 Table 不变、四席与换行；实际 Table 200 副、R-接风-1 与原 50 副重放、回归与全目录哈希",
+  "metrics": {
+    "samples": 17638,
+    "meanMs": 0.46245966793287163,
+    "p50Ms": 0.2859579999999369,
+    "p95Ms": 1.38412500000004,
+    "p99Ms": 1.8080829999998969,
+    "maxMs": 8.714332999999897,
+    "over200Ms": 0,
+    "timeoutFallbacks": 0,
+    "maxSteps": 115
+  },
+  "regression": [
+    {
+      "stage": "g0",
+      "exitCode": 0,
+      "passed": true,
+      "total": 55,
+      "passedCount": 55,
+      "completedAt": "2026-11-28T14:11:33.365Z"
+    },
+    {
+      "stage": "g1",
+      "exitCode": 0,
+      "passed": true,
+      "total": 99,
+      "passedCount": 99,
+      "completedAt": "2026-11-28T14:11:33.481Z"
+    },
+    {
+      "stage": "g2",
+      "exitCode": 0,
+      "passed": true,
+      "total": 23,
+      "passedCount": 23,
+      "completedAt": "2026-11-28T14:11:36.126Z"
+    }
+  ],
+  "displayLayout": [
+    {
+      "viewport": 320,
+      "rows": 8,
+      "cards": 48,
+      "pageOverflow": 0,
+      "flexWrap": "wrap",
+      "method": "Offline Chrome; full game-view DOM and unchanged CSS; no HTTP server"
+    },
+    {
+      "viewport": 375,
+      "rows": 8,
+      "cards": 48,
+      "pageOverflow": 0,
+      "flexWrap": "wrap",
+      "method": "Offline Chrome; full game-view DOM and unchanged CSS; no HTTP server"
+    },
+    {
+      "viewport": 1098,
+      "rows": 8,
+      "cards": 48,
+      "pageOverflow": 0,
+      "flexWrap": "wrap",
+      "method": "Offline Chrome; full game-view DOM and unchanged CSS; no HTTP server"
+    }
+  ],
+  "aiModelCalls": 0,
+  "results": [
+    {
+      "name": "§4.3 · 四席均认识对家；队友剩 >5 且自己超过两手时过牌",
+      "passed": true
+    },
+    {
+      "name": "§2.1 · 队友在出牌，但自己能直接出完或已只剩两组时可跟",
+      "passed": true
+    },
+    {
+      "name": "§4.4 · 对手剩 2 张，普通牌能压时必须压；只有炸弹也要拦截",
+      "passed": true
+    },
+    {
+      "name": "§2.1 · 对手即将走完但没有任何能压的牌，只能合法过牌",
+      "passed": true
+    },
+    {
+      "name": "§4.5 · 对手剩 6 张普通牌：四张炸/同花顺/四王均不滥用",
+      "passed": true
+    },
+    {
+      "name": "§2.3 · 对手剩 5 张且只有炸弹能压时允许拦截；6 张不触发",
+      "passed": true
+    },
+    {
+      "name": "§2.3 · 炸后余牌能一手走才触发冲刺例外；普通牌可压则优先普通牌",
+      "passed": true
+    },
+    {
+      "name": "§4.6 · 领出优先低点三连对/三同连张/顺子而非单张",
+      "passed": true
+    },
+    {
+      "name": "§2.1/2.2 · 拆结构代价优先于点数，保留三同张、级牌与王",
+      "passed": true
+    },
+    {
+      "name": "§2.2 · 只有完整炸弹分组时领出整组，不主动拆炸弹成单张",
+      "passed": true
+    },
+    {
+      "name": "§4.7 · 领出和跟牌时，所有能整手出完的类型直接出完（含逢人配和炸弹）",
+      "passed": true
+    },
+    {
+      "name": "§2.4 · 分解覆盖每一实体且互不重叠；逢人配分组稳定、不改变输入",
+      "passed": true
+    },
+    {
+      "name": "§2.1 · 代价关系：完整多张 < 完整单张，小点 < 大点，拆组惩罚最大，炸弹极高",
+      "passed": true
+    },
+    {
+      "name": "§2.6 · 时间预算触发后跟牌过牌、领出最小合法单张，均附原因",
+      "passed": true
+    },
+    {
+      "name": "信息边界 · 仅有自己手牌和公开信息；重复输入确定性、不读其他手牌内容",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 单张 K：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 对子 10 10：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 三同张 8 8 8：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 三带对 K K K 3 3：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 顺子 10 J Q K A：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 同花顺 10 J Q K A：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 三连对 10 10 J J Q Q：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 三同连张 Q Q Q K K K：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 炸弹 10 10 10 10：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 四大天王 小王 小王 大王 大王：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 顺子 A 2 3 4 5：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 同花顺 A 2 3 4 5：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 三连对 A A 2 2 3 3：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 三同连张 A A A 2 2 2：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 三连对 4 4 5 5 6 6：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 三连对 Q Q K K A A：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 三带对 3 3 3 Q Q：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 同花顺 A 2 3 4 5（逢人配）：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 三连对 10 10 J J Q Q（逢人配）：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 三带对 K K K 3 3（逢人配）：选牌/最大牌/最近动作同序、状态无副作用",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 冻结源数组/实体/声明仍可排序；返回值修改不影响源对象",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 切换配牌声明立即刷新替代点数，实体手牌仍为原牌面",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 手牌提示按牌型排序，点击后选中原实体与原声明",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 三个 AI 座位的实时最近动作均分组排序，过牌后移除旧牌面",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 四席历史最近出牌跨圈保留排序，清圈/重开正确清理",
+      "passed": true
+    },
+    {
+      "name": "出牌显示 · 320/375/1098px 六张牌仍按原 flex-wrap 换行，最大牌与四席均无横向溢出",
+      "passed": true
+    },
+    {
+      "name": "§2.5/§3 · 思路默认开，每步 400ms、真实出牌和剩牌数/最近动作；开关不改变对局",
+      "passed": true
+    },
+    {
+      "name": "§3 · 人类出完后正常接风，AI 继续领出；最近动作跨圈仍保留",
+      "passed": true
+    },
+    {
+      "name": "§3/G4 · 三人出完显示双方游数及升级结算，不再安排 AI；重开清空结果",
+      "passed": true
+    },
+    {
+      "name": "§3 · 重新发牌/销毁取消旧回调，迟到回调也不得串局，思路偏好保持",
+      "passed": true
+    },
+    {
+      "name": "原未决边界 · 已按 R-接风-1 裁决：同队均出完后下家接风，AI 调度继续至完整终局",
+      "passed": true
+    },
+    {
+      "name": "§4.1 · 200 副完整随机发牌，逐步经 identify/compare/Table 校验：零非法牌",
+      "passed": true
+    },
+    {
+      "name": "§4.2 · R-接风-1 后 200 副均在 600 步内三人出完，四席结果完整且无未决",
+      "passed": true
+    },
+    {
+      "name": "R-接风-1 · 原 50 副未决局以相同发牌种子重跑，均经下家接风正常结束",
+      "passed": true
+    },
+    {
+      "name": "§4.8 · 所有随机局决策（出牌/过牌）理由均为非空中文",
+      "passed": true
+    },
+    {
+      "name": "§4.9 · 每一步实测耗时 ≤200ms（含枚举/分解，不含400ms刻意延迟）",
+      "passed": true
+    },
+    {
+      "name": "硬边界 · 保留 R-接风-1 裁决；其余引擎、AI 与 TASK 未改，本轮仅放行显示层",
+      "passed": true
+    },
+    {
+      "name": "出牌显示边界 / G4 · 全部引擎和 AI 哈希不变，仅放行多副界面、样式、文档及旧占位测试",
+      "passed": true
+    },
+    {
+      "name": "§4.10 · 指定 Node 重跑 G0 55 / G1 99 / G2 23 项，全部通过",
+      "passed": true
+    },
+    {
+      "name": "§4.10 · Poker-Lab 全目录与出牌显示修复开工前逐文件哈希一致",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "scope": "POKER-ITER-002 P1: captured before editing; original 18 question objects and protected files. Only tests/browser.js was rebased on 2026-11-28 for authorized P3 and browser-test adaptation; all original question hashes and other protected file hashes remain unchanged.",
+  "bankVersion": "1.0.0",
+  "questions": [
+    {
+      "id": "PF01-b",
+      "family": "PF01",
+      "pairId": "PF01-v",
+      "topic": "preflop",
+      "sha256": "4ab56640d2dae252aa92f5bf4c42b77593549d9b8980d0b860214aff3925c01e"
+    },
+    {
+      "id": "PF01-v",
+      "family": "PF01",
+      "pairId": "PF01-b",
+      "topic": "preflop",
+      "sha256": "1d1d21ad47a09e96942b14a1f410ffdf6426b7343e9a14e732d7d1c0d7b685e8"
+    },
+    {
+      "id": "PF02-b",
+      "family": "PF02",
+      "pairId": "PF02-v",
+      "topic": "preflop",
+      "sha256": "389a31ea157d89e5062a76973a0e8ebb4e883b2eba344efc8b57754744363a3f"
+    },
+    {
+      "id": "PF02-v",
+      "family": "PF02",
+      "pairId": "PF02-b",
+      "topic": "preflop",
+      "sha256": "924ce3e398c696f47305000f005781fed2ccbcfdff50eac3270359397e6d87c3"
+    },
+    {
+      "id": "PF03-b",
+      "family": "PF03",
+      "pairId": "PF03-v",
+      "topic": "preflop",
+      "sha256": "5be3de7546fc1be8c97bc018b87ccb60e0812807fe15974ad89082a1655d9454"
+    },
+    {
+      "id": "PF03-v",
+      "family": "PF03",
+      "pairId": "PF03-b",
+      "topic": "preflop",
+      "sha256": "a5e53153ed604d52ccebd6e7a6dd6ebbb25bf99e8c212646d60c008f2b827568"
+    },
+    {
+      "id": "PO01-b",
+      "family": "PO01",
+      "pairId": "PO01-v",
+      "topic": "position",
+      "sha256": "bd4cd97bc178496a1df611a0b2bbbb3ee40e5abf835d3c658b5617483e5cdcef"
+    },
+    {
+      "id": "PO01-v",
+      "family": "PO01",
+      "pairId": "PO01-b",
+      "topic": "position",
+      "sha256": "b4f346fead70b7881f8390359d0e1b04f58e61983bf9fc54393012e3104f7bad"
+    },
+    {
+      "id": "PO02-b",
+      "family": "PO02",
+      "pairId": "PO02-v",
+      "topic": "position",
+      "sha256": "cba2cb2d06abf66883df380062af16e64e48667e79702b9db2cf795640cb8112"
+    },
+    {
+      "id": "PO02-v",
+      "family": "PO02",
+      "pairId": "PO02-b",
+      "topic": "position",
+      "sha256": "fd7fc21ce62590b6d16ab38ddd64a6bcabc29c2a617a12dcb99ad6ad3e62530a"
+    },
+    {
+      "id": "PO03-b",
+      "family": "PO03",
+      "pairId": "PO03-v",
+      "topic": "position",
+      "sha256": "bcab299226fa4da5486b07b87d94ab449f23b8665882eab4108085b276463c52"
+    },
+    {
+      "id": "PO03-v",
+      "family": "PO03",
+      "pairId": "PO03-b",
+      "topic": "position",
+      "sha256": "f3682e869f293f3f515f0a2148fdca217e0c04fd93ecfcc49184c855a25c519d"
+    },
+    {
+      "id": "OD01-b",
+      "family": "OD01",
+      "pairId": "OD01-v",
+      "topic": "odds",
+      "sha256": "974f779ef605e555aeb93252cf6cb414cf2cb04028a8354f9f12e65b06f6605e"
+    },
+    {
+      "id": "OD01-v",
+      "family": "OD01",
+      "pairId": "OD01-b",
+      "topic": "odds",
+      "sha256": "f73e5350ff8e91b4c6c4bc5e9cc85a923fc2f39ab01dd235cc20c650623b19c1"
+    },
+    {
+      "id": "OD02-b",
+      "family": "OD02",
+      "pairId": "OD02-v",
+      "topic": "odds",
+      "sha256": "e59d5e9617d701584be93450af711e79a3aca637a12cd51f570d005e6a437532"
+    },
+    {
+      "id": "OD02-v",
+      "family": "OD02",
+      "pairId": "OD02-b",
+      "topic": "odds",
+      "sha256": "6e9497de4bfca32bdbf156fe5ce256cebfbeef7c03dd1d24eaacfa815ba3659b"
+    },
+    {
+      "id": "OD03-b",
+      "family": "OD03",
+      "pairId": "OD03-v",
+      "topic": "odds",
+      "sha256": "9fe4a721b5282928556762c96b65b1adf80d1a4a8c111bfaf91f6c3a4bc2912d"
+    },
+    {
+      "id": "OD03-v",
+      "family": "OD03",
+      "pairId": "OD03-b",
+      "topic": "odds",
+      "sha256": "5028e4ed66b0d808dfe150e9c0b6acdb100bf0f0e0d282ec7608590116fd6a23"
+    }
+  ],
+  "protectedFiles": {
+    "js/engine.js": "289c5d52579fa971906f0d71b68a3e3bde727a5e7bf4db6f9f8831dcc65e47dd",
+    "js/storage.js": "54ac6ef23ebad34495eaa3be826de5a494c59dd8e26598acd32f9ed0b45babf9",
+    "server.py": "47125f8198018d70a8b5dc2f7cfd1acf5c5000af18deb5e5cb6d7b3eca838356",
+    "tests/browser.js": "8a7c5680bbb4141c38c0c9d0988335d2e2b9b804b4ddb6d3ca566aabd17a1e4b",
+    "tests/run-engine.mjs": "12615baac89a2278ef129750933ad951a6dbbe27f3658398c432a281615d5380",
+    "tests/check-files.py": "ba380e593e58c6d944981d335d702c076edd95867d585c360c70fbc4cd14ca77",
+    "DELIVERY.md": "a8b16193acb80d59155fd9e215b435fe3f5281cdb01267f28bcbe1256ad10af3"
+  },
+  "tests": {
+    "tests": 25,
+    "passed": 25,
+    "failed": 0,
+    "syntaxFiles": 8,
+    "syntaxPassed": 8
+  },
+  "staticChecks": {
+    "checks": 4,
+    "passed": 4
+  }
+}

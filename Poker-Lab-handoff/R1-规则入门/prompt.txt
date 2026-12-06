@@ -1,0 +1,37 @@
+你是 Poker-Lab 的施工方，执行任务 POKER-ITER-003 · R1「规则入门」模块（仅此，不做 P4）。
+
+任务书全文在：/Users/xiaoshicheng168/OpenBot/Agents/agent-cb8bea18-527f-4e3a-8cf9-cab0ccbbc3cb/Poker-Lab-handoff/R1-规则入门/TASK.md
+请先完整读这个任务书，它是唯一需求来源，逐条落实。
+
+先阅读现状代码理解架构：
+- js/questions.js（42 题题库、TOPICS 含 handRanking）
+- js/engine.js（availableActions / validateAction / ACTION_NAMES —— 第3节必须复用，不得重写）
+- js/learning.js（P2 新增的诊断/归因/阶段逻辑）
+- js/app.js（视图切换 state/showView/renderPractice 等、牌桌渲染 renderTable、卡牌渲染）
+- js/storage.js（IndexedDB，注意：小测不得写入 attempts）
+- index.html（侧边栏导航结构）
+- styles.css（复用现有样式变量与卡牌/牌桌样式）
+
+核心要求摘要（以任务书为准）：
+1. 侧边栏新增「规则入门」入口，独立视图 #rules，5 节。
+2. 第1节牌桌与位置（六座位、盲注、翻前UTG先/翻后按钮左侧先，可逐步高亮，可切换翻前/翻后）。
+3. 第2节四轮下注（公共牌 0/3/4/5 逐街发出）。
+4. 第3节五个行动（点任一行动显示合法/不合法+原因，必须直接调用 engine.js 的 availableActions/validateAction）。
+5. 第4节十种牌型（降序、示例、7选5高亮最强五张）。
+6. 第5节概率与胜率：边界说明（胜率含义 / vs随机不现实 / 三个变量：人数、对手范围、公共牌）+ 169起手牌强弱阶梯 + 三组动态演示 + 人数影响。
+7. 小测结果只存 localStorage（如 poker-lab-v1:rules-progress），**绝不写入 attempts**，不得改变训练统计与导出报告。
+
+【极其重要】第5节全部胜率数字必须与任务书**逐字一致**，一个字都不能改、不得自行估算或四舍五入改写：
+- 演示A AA vs KK：82.6% → 8.3% → 4.4% → 0.0%
+- 演示B AA vs 7♠6♠：78.1% → 38.5% → 56.8% → 100%
+- 演示C AKs vs QQ：45.9%
+- 人数影响：AA vs 1家 85.0% / 2家 73.5% / 3家 63.7% / 5家 49.3%
+这些是业务方精确枚举算定的值，工程方只做展示。若你认为某个值可疑，不要改，写进 RECEIPT 未决项并说明。
+
+新增 tests/run-r1.mjs 离线测试，覆盖：十档牌型顺序正确、7选5最强组合正确、第3节行动合法性与 engine.js 完全一致、第5节胜率数字与任务书逐字比对、小测不写入 attempts。
+
+完工后：
+1. 跑 /Applications/ChatGPT.app/Contents/Resources/node tests/run-engine.mjs、tests/run-p1.mjs、tests/run-p2.mjs、tests/run-r1.mjs 和 python3 -B tests/check-files.py，确认回归全部不失败。
+2. 更新 Poker-Lab 根目录 RECEIPT.md，新增「R1 规则入门」章节：新增/改动文件与关键行、5节落地情况、胜率逐字一致性核对、小测未污染 attempts 的证据、回归结果、未决项。
+
+边界：不改 42 题题库内容、不改 engine.js 判定逻辑、不改 storage.js 的 schema、不改 server.py；不启动 HTTP 服务器（浏览器验收由发起方执行）；不进入 P4；不修改 Poker-Lab 之外的文件。遇权限不足、并发冲突、回归失败或必须改动题库/schema 才能实现时，停止并如实汇报，不扩大范围。

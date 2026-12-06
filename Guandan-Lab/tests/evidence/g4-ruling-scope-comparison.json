@@ -1,0 +1,239 @@
+{
+  "beforeCapturedAt": "2026-11-28T09:47:35.580990+00:00",
+  "afterCapturedAt": "2026-11-28T09:56:29.384503+00:00",
+  "allowed": [
+    "README.md",
+    "RECEIPT.md",
+    "js/match.js",
+    "tests/run-g4.mjs"
+  ],
+  "changed": [
+    "README.md",
+    "RECEIPT.md",
+    "js/match.js",
+    "tests/run-g4.mjs"
+  ],
+  "added": [],
+  "removed": [],
+  "unchanged": [
+    "favicon.svg",
+    "index.html",
+    "js/ai.js",
+    "js/app.js",
+    "js/content-renderer.js",
+    "js/demos.js",
+    "js/engine/cards.js",
+    "js/engine/compare.js",
+    "js/engine/identify.js",
+    "js/engine/index.js",
+    "js/engine/moves.js",
+    "js/engine/patterns.js",
+    "js/engine/table.js",
+    "js/game-view.js",
+    "js/progress.js",
+    "js/rules-content.js",
+    "js/rules-view.js",
+    "package.json",
+    "server.py",
+    "styles.css",
+    "tests/card-layout.mjs",
+    "tests/check-g1g2-boundary.py",
+    "tests/check-server.py",
+    "tests/css-geometry.mjs",
+    "tests/dom-fixture.mjs",
+    "tests/engine-fixtures.mjs",
+    "tests/run-g0.mjs",
+    "tests/run-g1.mjs",
+    "tests/run-g2.mjs",
+    "tests/run-g3.mjs",
+    "tests/snapshot-poker.py",
+    "tests/test-runner.mjs",
+    "tests/wildcard-oracle.mjs"
+  ],
+  "protectedFiles": {
+    "js/engine/identify.js": {
+      "before": "466620233e07fbf96d2f47084927de4ee7a334873ef58ad9c48384857642ed8d",
+      "after": "466620233e07fbf96d2f47084927de4ee7a334873ef58ad9c48384857642ed8d",
+      "unchanged": true
+    },
+    "js/engine/compare.js": {
+      "before": "426e0db177f6ddf80dc5709e3433d9aff42938b27409f6ecbdfd0f654d64a559",
+      "after": "426e0db177f6ddf80dc5709e3433d9aff42938b27409f6ecbdfd0f654d64a559",
+      "unchanged": true
+    },
+    "js/engine/patterns.js": {
+      "before": "c385e062d1eff5e22b3d4232b407a9ee2a7f299693a5f9590202486a3f7f118c",
+      "after": "c385e062d1eff5e22b3d4232b407a9ee2a7f299693a5f9590202486a3f7f118c",
+      "unchanged": true
+    },
+    "js/engine/moves.js": {
+      "before": "cca9b8de9a1a19c99611288b1b6ba75e6556c4afbad181a746ed65fd5b5b72e6",
+      "after": "cca9b8de9a1a19c99611288b1b6ba75e6556c4afbad181a746ed65fd5b5b72e6",
+      "unchanged": true
+    },
+    "js/ai.js": {
+      "before": "17256e60a3764213e300a8716678cb157819e88058ea2bdc961a66064bf4c799",
+      "after": "17256e60a3764213e300a8716678cb157819e88058ea2bdc961a66064bf4c799",
+      "unchanged": true
+    }
+  },
+  "allEngineUnmodified": true,
+  "g0ToG3TestsUnmodified": true,
+  "files": {
+    "README.md": {
+      "before": "fd075f70167fc2f24c04399b5f5fc91ee4bd93457a7dd0268f6c6824dd293635",
+      "after": "0510015c58f88f0246a68be17164b64a5ffda2152f5fe222798c7702367019ce"
+    },
+    "RECEIPT.md": {
+      "before": "ef7baa705a18e2b0122713d87dcf4495f4aef28543b2906c9a3ed5ba328b266e",
+      "after": "da165788e22f73f3591c45273c87edff7adaf60c2ca6c9a98d3b3ac4d26d2ce2"
+    },
+    "favicon.svg": {
+      "before": "c0a3ba6e3a239535866d158c5aa793d598950103a2b2f27a323ddcae4da8494b",
+      "after": "c0a3ba6e3a239535866d158c5aa793d598950103a2b2f27a323ddcae4da8494b"
+    },
+    "index.html": {
+      "before": "0e39fddbba4d731c994231f5df628c40ffa150063e4bc9a16afb2e287af2391a",
+      "after": "0e39fddbba4d731c994231f5df628c40ffa150063e4bc9a16afb2e287af2391a"
+    },
+    "js/ai.js": {
+      "before": "17256e60a3764213e300a8716678cb157819e88058ea2bdc961a66064bf4c799",
+      "after": "17256e60a3764213e300a8716678cb157819e88058ea2bdc961a66064bf4c799"
+    },
+    "js/app.js": {
+      "before": "8626ba46d3e6cd661f625c115c17c768153b02ee0cf88440ce7d2cb86439d5ec",
+      "after": "8626ba46d3e6cd661f625c115c17c768153b02ee0cf88440ce7d2cb86439d5ec"
+    },
+    "js/content-renderer.js": {
+      "before": "d278858fb4bb940bd43d0149f967c48f573521bcbd6d87863d112101081e80ee",
+      "after": "d278858fb4bb940bd43d0149f967c48f573521bcbd6d87863d112101081e80ee"
+    },
+    "js/demos.js": {
+      "before": "78c8946642595b108cd9d34169a3a4dff3e133ba72aca76247bbdd08321167f5",
+      "after": "78c8946642595b108cd9d34169a3a4dff3e133ba72aca76247bbdd08321167f5"
+    },
+    "js/engine/cards.js": {
+      "before": "98082e5a418b8d11049c18d3b012f16db62cb98e07742b81f29ea1d1783d346d",
+      "after": "98082e5a418b8d11049c18d3b012f16db62cb98e07742b81f29ea1d1783d346d"
+    },
+    "js/engine/compare.js": {
+      "before": "426e0db177f6ddf80dc5709e3433d9aff42938b27409f6ecbdfd0f654d64a559",
+      "after": "426e0db177f6ddf80dc5709e3433d9aff42938b27409f6ecbdfd0f654d64a559"
+    },
+    "js/engine/identify.js": {
+      "before": "466620233e07fbf96d2f47084927de4ee7a334873ef58ad9c48384857642ed8d",
+      "after": "466620233e07fbf96d2f47084927de4ee7a334873ef58ad9c48384857642ed8d"
+    },
+    "js/engine/index.js": {
+      "before": "82dc41d66bf1807f6b270b9e3cb13e9d79a5c9155ce9315868ab0dd8e77be89e",
+      "after": "82dc41d66bf1807f6b270b9e3cb13e9d79a5c9155ce9315868ab0dd8e77be89e"
+    },
+    "js/engine/moves.js": {
+      "before": "cca9b8de9a1a19c99611288b1b6ba75e6556c4afbad181a746ed65fd5b5b72e6",
+      "after": "cca9b8de9a1a19c99611288b1b6ba75e6556c4afbad181a746ed65fd5b5b72e6"
+    },
+    "js/engine/patterns.js": {
+      "before": "c385e062d1eff5e22b3d4232b407a9ee2a7f299693a5f9590202486a3f7f118c",
+      "after": "c385e062d1eff5e22b3d4232b407a9ee2a7f299693a5f9590202486a3f7f118c"
+    },
+    "js/engine/table.js": {
+      "before": "b61ba92a7b00bf05ea83022f34682780de94cd5321ef930bb3fd4b90d92ab25e",
+      "after": "b61ba92a7b00bf05ea83022f34682780de94cd5321ef930bb3fd4b90d92ab25e"
+    },
+    "js/game-view.js": {
+      "before": "6c3d80b096b7088588eeca061c79cfe82a67655772a4a03c6f2a11cdbd7d6c19",
+      "after": "6c3d80b096b7088588eeca061c79cfe82a67655772a4a03c6f2a11cdbd7d6c19"
+    },
+    "js/match.js": {
+      "before": "e139a2cbbfaf127ff79b6f9bfebd5257a43560ead61970f22da15a11ddb38337",
+      "after": "2516fb901718493c2ac3828cf7240c842f56bb9eeb05f08ecf9093c1de2805bf"
+    },
+    "js/progress.js": {
+      "before": "83b031adb24ee01bc00dba4c996c369a3507932d16e10705d830ff687bc8e794",
+      "after": "83b031adb24ee01bc00dba4c996c369a3507932d16e10705d830ff687bc8e794"
+    },
+    "js/rules-content.js": {
+      "before": "b53997aa84dd4a1f38b947d8ab476c939342011eec3cad7957c93d0322d661b2",
+      "after": "b53997aa84dd4a1f38b947d8ab476c939342011eec3cad7957c93d0322d661b2"
+    },
+    "js/rules-view.js": {
+      "before": "4a073d8f7b3977be7540742e2a3a1c350d58e4efee964e2b3c772b52ddf58053",
+      "after": "4a073d8f7b3977be7540742e2a3a1c350d58e4efee964e2b3c772b52ddf58053"
+    },
+    "package.json": {
+      "before": "61f8d4eea3d97d0461c6014185950f7a420f61cf9ec9392c7d374dea7891eb85",
+      "after": "61f8d4eea3d97d0461c6014185950f7a420f61cf9ec9392c7d374dea7891eb85"
+    },
+    "server.py": {
+      "before": "8ba1b1637c72e6cc138ad0311a0c226bd8dcf5c44d49444a038860ab64bbbb60",
+      "after": "8ba1b1637c72e6cc138ad0311a0c226bd8dcf5c44d49444a038860ab64bbbb60"
+    },
+    "styles.css": {
+      "before": "0aecf009e608312c864b32b8e925ed27d4156fe99d983df1079fce13a69d4899",
+      "after": "0aecf009e608312c864b32b8e925ed27d4156fe99d983df1079fce13a69d4899"
+    },
+    "tests/card-layout.mjs": {
+      "before": "640f362aa5bf25afd0afbf649d5156572fca512de2a41aed296babadf8a08dab",
+      "after": "640f362aa5bf25afd0afbf649d5156572fca512de2a41aed296babadf8a08dab"
+    },
+    "tests/check-g1g2-boundary.py": {
+      "before": "a4152da887cb189010e896ac8bf0f90a129ba4cc9262e9d30ace92c40190f469",
+      "after": "a4152da887cb189010e896ac8bf0f90a129ba4cc9262e9d30ace92c40190f469"
+    },
+    "tests/check-server.py": {
+      "before": "7d917e40cd87a6c344704db0a740cfa040edd0a9f046b7362d747f499f49256e",
+      "after": "7d917e40cd87a6c344704db0a740cfa040edd0a9f046b7362d747f499f49256e"
+    },
+    "tests/css-geometry.mjs": {
+      "before": "07d938c6486b829698669683d618b5c687f12d217e6796edf1fcefbb8d28b9a0",
+      "after": "07d938c6486b829698669683d618b5c687f12d217e6796edf1fcefbb8d28b9a0"
+    },
+    "tests/dom-fixture.mjs": {
+      "before": "30bad7c929807e53f21c6c9a8abbf4c54c8941b94340a199bfada312b5c81d03",
+      "after": "30bad7c929807e53f21c6c9a8abbf4c54c8941b94340a199bfada312b5c81d03"
+    },
+    "tests/engine-fixtures.mjs": {
+      "before": "fc9efb6860438cb26da6d1767096e633f9510d1dcb955648c8855cc558cade6e",
+      "after": "fc9efb6860438cb26da6d1767096e633f9510d1dcb955648c8855cc558cade6e"
+    },
+    "tests/run-g0.mjs": {
+      "before": "66a650fb3768440b4c1056741a3e553dbbc601ba7dd12ee6263085882269f7b6",
+      "after": "66a650fb3768440b4c1056741a3e553dbbc601ba7dd12ee6263085882269f7b6"
+    },
+    "tests/run-g1.mjs": {
+      "before": "ee86375d462bc6b473ee85a6ab0b639d7a29df8d0c269c7812764df2acba412d",
+      "after": "ee86375d462bc6b473ee85a6ab0b639d7a29df8d0c269c7812764df2acba412d"
+    },
+    "tests/run-g2.mjs": {
+      "before": "b44c78d0e21427542c384d1a0b519fda57eda9f6338cd09c979fc7d640dfcb62",
+      "after": "b44c78d0e21427542c384d1a0b519fda57eda9f6338cd09c979fc7d640dfcb62"
+    },
+    "tests/run-g3.mjs": {
+      "before": "d4310dbfd893eb2e2215a8ea2c7925c097dfe242e9bea4f5807c51012f0d9e5c",
+      "after": "d4310dbfd893eb2e2215a8ea2c7925c097dfe242e9bea4f5807c51012f0d9e5c"
+    },
+    "tests/run-g4.mjs": {
+      "before": "24055e287816d44cb48ffb6e8b5e85cfe4186b8407126dc97b30ae46cec6637e",
+      "after": "f442a9d5f236ff0544f824f9c0f0c3efcc8082078972f41fffce51e2a37fc1d1"
+    },
+    "tests/snapshot-poker.py": {
+      "before": "5e22a86ffacbfabeaa8f57dd62dd4cc2209e8795c15645efd68999f8d1577b32",
+      "after": "5e22a86ffacbfabeaa8f57dd62dd4cc2209e8795c15645efd68999f8d1577b32"
+    },
+    "tests/test-runner.mjs": {
+      "before": "0bdbb3a8abefaa96108e1c71c47b7f615c3a3bab91f454c3578cb04a30db571f",
+      "after": "0bdbb3a8abefaa96108e1c71c47b7f615c3a3bab91f454c3578cb04a30db571f"
+    },
+    "tests/wildcard-oracle.mjs": {
+      "before": "bc0f5fd55b1357cd48c4d2e8b2e5bf8ca79ff580e8f72919b5cdd491cebea9eb",
+      "after": "bc0f5fd55b1357cd48c4d2e8b2e5bf8ca79ff580e8f72919b5cdd491cebea9eb"
+    }
+  },
+  "explicitlyRequestedTaskCorrection": {
+    "path": "Guandan-Lab-handoff/G4-完整局/TASK.md",
+    "before": "509cc1735010c0a4de3aebd9a7f14b5a5128dde52378f4c445f7df8d5ff66045",
+    "after": "0c08c4353b66de6b351d5efc28499258860ade1195420595dd62207d115b0268",
+    "scope": "G4 §2.3 definitions/tribute/lead/resistance, §2.4 A eligibility, §4.6 single lead wording"
+  },
+  "patch": "tests/evidence/g4-ruling-changes.patch"
+}

@@ -1,0 +1,230 @@
+{
+  "schema": 1,
+  "root": "/Users/xiaoshicheng168/OpenBot/Agents/agent-cb8bea18-527f-4e3a-8cf9-cab0ccbbc3cb/Poker-Lab",
+  "capturedAt": "2026-11-28T07:15:40.007561+00:00",
+  "entriesSha256": "6ec6336d7a972fffd45f1f591c221bb0ee479ecc3d5977304d12b9a08a0c53d6",
+  "entries": [
+    {
+      "path": "DELIVERY.md",
+      "kind": "file",
+      "size": 17430,
+      "sha256": "a8b16193acb80d59155fd9e215b435fe3f5281cdb01267f28bcbe1256ad10af3"
+    },
+    {
+      "path": "README.md",
+      "kind": "file",
+      "size": 7204,
+      "sha256": "2f6e9318e7102a10a8503b3fdc60c94416164fd3c3dd293993f1ea837f6e8969"
+    },
+    {
+      "path": "RECEIPT.md",
+      "kind": "file",
+      "size": 52770,
+      "sha256": "b1ae6908717777e9d12b1da7c902413fc251423f8cbebfc89a7d41fc6b9d4f5a"
+    },
+    {
+      "path": "favicon.svg",
+      "kind": "file",
+      "size": 240,
+      "sha256": "39bf8f33583d8fb5fc3bcf97f6a2d86da7e128e4286df6c8c15b6dbc4c585cb9"
+    },
+    {
+      "path": "index.html",
+      "kind": "file",
+      "size": 4394,
+      "sha256": "4a3b70903d81d77168245b182ce596cc08f18c8afe96d52d5470a7ea41d34025"
+    },
+    {
+      "path": "js",
+      "kind": "directory"
+    },
+    {
+      "path": "js/app.js",
+      "kind": "file",
+      "size": 46542,
+      "sha256": "0522eb75f1b52e0fd0646436de7022ad9e19313bc435137065c2396745925f5b"
+    },
+    {
+      "path": "js/engine.js",
+      "kind": "file",
+      "size": 6779,
+      "sha256": "3ab99201dffe1715b987ede488339b2a6b54aed1f53929650d8a5afbccf96608"
+    },
+    {
+      "path": "js/learning.js",
+      "kind": "file",
+      "size": 3188,
+      "sha256": "2f9a44b24a95166f8efa03e755bdd01a9d8c37452af436ce89a0aec112a0176d"
+    },
+    {
+      "path": "js/questions.js",
+      "kind": "file",
+      "size": 40483,
+      "sha256": "60bb9007a52b19f4d64b17a5547391feae312016c67ed830c2bdb3543db2524c"
+    },
+    {
+      "path": "js/reports.js",
+      "kind": "file",
+      "size": 8422,
+      "sha256": "2fde654787e93a85063883be880e8c939995938f4eab71977fddd26e93410234"
+    },
+    {
+      "path": "js/rules-view.js",
+      "kind": "file",
+      "size": 20145,
+      "sha256": "a2ba74797bb9c59741c0494ad75139dcbbe620d89b97fdfecea33f5d0f41d6e0"
+    },
+    {
+      "path": "js/rules.js",
+      "kind": "file",
+      "size": 11323,
+      "sha256": "a85e7cc2a6121930f10f6e2dc934573fce96b9632fcb67c6cb41fc3c622dadb8"
+    },
+    {
+      "path": "js/storage.js",
+      "kind": "file",
+      "size": 2086,
+      "sha256": "21eb44c80b82c1cf1164433af174c006037a44cc75d3bbe901d135c273d21a64"
+    },
+    {
+      "path": "server.py",
+      "kind": "file",
+      "size": 2564,
+      "sha256": "47125f8198018d70a8b5dc2f7cfd1acf5c5000af18deb5e5cb6d7b3eca838356"
+    },
+    {
+      "path": "styles.css",
+      "kind": "file",
+      "size": 34496,
+      "sha256": "83efbc49bcfbcaeeed2883f870f2faeb4b1afb25757bc037301cd0bcbd2eb766"
+    },
+    {
+      "path": "tests",
+      "kind": "directory"
+    },
+    {
+      "path": "tests/browser.html",
+      "kind": "file",
+      "size": 860,
+      "sha256": "e3babcbf18ca3c003309710b188c25d55c964e8de8ef5be1aed88c25652fc041"
+    },
+    {
+      "path": "tests/browser.js",
+      "kind": "file",
+      "size": 20074,
+      "sha256": "bade1dfacc787cd63065bf8c9bc56e8789710041f9363b0828bf2db9932d9055"
+    },
+    {
+      "path": "tests/check-files.py",
+      "kind": "file",
+      "size": 4998,
+      "sha256": "ba380e593e58c6d944981d335d702c076edd95867d585c360c70fbc4cd14ca77"
+    },
+    {
+      "path": "tests/engine-tests.js",
+      "kind": "file",
+      "size": 7834,
+      "sha256": "568a5d17152ad629e177529dd05193d7732e1785ca14ac427f1fc77f76860f06"
+    },
+    {
+      "path": "tests/evidence",
+      "kind": "directory"
+    },
+    {
+      "path": "tests/evidence/engine-results.json",
+      "kind": "file",
+      "size": 7415,
+      "sha256": "6994b3b527c5722acf34893aff4047af7b061db40bb98e4125f01bc9eb68e6e6"
+    },
+    {
+      "path": "tests/evidence/file-results.json",
+      "kind": "file",
+      "size": 5438,
+      "sha256": "34a98a9ff48fd92e210504194426ecaf532e071e0685695a5bc45aa17c743d74"
+    },
+    {
+      "path": "tests/evidence/p1-baseline.json",
+      "kind": "file",
+      "size": 4643,
+      "sha256": "b61c1eede6fa50397226b6d4d34aeeda9ed6b2f2bec8b8500fbe6b2fbd691c2d"
+    },
+    {
+      "path": "tests/evidence/p1-results.json",
+      "kind": "file",
+      "size": 6691,
+      "sha256": "fd1a0fb6f4a4773dfc5910cd176e509670ce088080bc83516ae4f08bf1e23480"
+    },
+    {
+      "path": "tests/evidence/p2-baseline.json",
+      "kind": "file",
+      "size": 2249,
+      "sha256": "b4a1c15eef5244486cedb83edb824d957e96b3526340c1affb54ca7206cea2a5"
+    },
+    {
+      "path": "tests/evidence/p2-files.json",
+      "kind": "file",
+      "size": 4096,
+      "sha256": "1ae5fb4a2b561003ec527da64e0da92439678364283d31f2ebdfce7e55b46d25"
+    },
+    {
+      "path": "tests/evidence/p2-results.json",
+      "kind": "file",
+      "size": 2780,
+      "sha256": "f4204a69e0216eaa4b2661c8e4e6405386cf5d09d0876cecc8ed8b00d73f2e6c"
+    },
+    {
+      "path": "tests/evidence/p2-sample-report.json",
+      "kind": "file",
+      "size": 56841,
+      "sha256": "f13ee24a703fb15320b1d9894e509cf7efae638387619b29ccbd4515e0a3055d"
+    },
+    {
+      "path": "tests/evidence/p2-sample-report.md",
+      "kind": "file",
+      "size": 20038,
+      "sha256": "2f6d9d754ff287c68e1cda1cf6596313416d3eb82b2fada8ad719c49a67ed29c"
+    },
+    {
+      "path": "tests/evidence/r1-baseline.json",
+      "kind": "file",
+      "size": 3038,
+      "sha256": "8a1cb3c7c6f86980c3bbf4915997f12fe5664e1367bc535be202276f086600c8"
+    },
+    {
+      "path": "tests/evidence/r1-files.json",
+      "kind": "file",
+      "size": 6835,
+      "sha256": "81bb8eb7cae7004a8b938eb2a3c32c4779b6c9155b5931b5b05a9bdb80990706"
+    },
+    {
+      "path": "tests/evidence/r1-results.json",
+      "kind": "file",
+      "size": 2806,
+      "sha256": "1237ae7e29bf9fe0993ed914e449bca28dda283f88c334685e699a11f265bb65"
+    },
+    {
+      "path": "tests/run-engine.mjs",
+      "kind": "file",
+      "size": 2003,
+      "sha256": "12615baac89a2278ef129750933ad951a6dbbe27f3658398c432a281615d5380"
+    },
+    {
+      "path": "tests/run-p1.mjs",
+      "kind": "file",
+      "size": 16653,
+      "sha256": "a7cae400ec36a65d466bd3a4806a7d4b0a736f15c8d7f96b4e55012260f5e401"
+    },
+    {
+      "path": "tests/run-p2.mjs",
+      "kind": "file",
+      "size": 25675,
+      "sha256": "73e3eb1162bb6570ed912a1b3a0f2b1e260824e88d4c01dae01de2cd7d24cb62"
+    },
+    {
+      "path": "tests/run-r1.mjs",
+      "kind": "file",
+      "size": 27470,
+      "sha256": "5dee82202b785ee3b63a53dc22ad9501cba609a965168c896db0950535312085"
+    }
+  ]
+}

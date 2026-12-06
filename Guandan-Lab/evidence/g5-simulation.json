@@ -1,0 +1,961 @@
+{
+  "seed": 1194675265,
+  "deals": [
+    {
+      "deal": 1,
+      "level": "2",
+      "leadSeat": 0,
+      "levelsBefore": [
+        "2",
+        "2"
+      ],
+      "tribute": null,
+      "nextTribute": {
+        "level": "5",
+        "kind": "double",
+        "donors": [
+          0,
+          2
+        ],
+        "resisted": false,
+        "leadSeat": 0,
+        "exchanges": [
+          {
+            "from": 0,
+            "tribute": {
+              "id": "0-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            },
+            "to": 1,
+            "returned": {
+              "id": "1-H-2",
+              "rank": "2",
+              "suit": "H",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          },
+          {
+            "from": 2,
+            "tribute": {
+              "id": "0-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            },
+            "to": 3,
+            "returned": {
+              "id": "1-S-2",
+              "rank": "2",
+              "suit": "S",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          }
+        ]
+      },
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "upgrade": {
+        "winner": 1,
+        "steps": 3,
+        "beforeLevels": [
+          "2",
+          "2"
+        ],
+        "levels": [
+          "2",
+          "5"
+        ],
+        "passedA": false,
+        "aMessage": ""
+      },
+      "actions": 77
+    },
+    {
+      "deal": 2,
+      "level": "5",
+      "leadSeat": 0,
+      "levelsBefore": [
+        "2",
+        "5"
+      ],
+      "tribute": {
+        "level": "5",
+        "kind": "double",
+        "donors": [
+          0,
+          2
+        ],
+        "resisted": false,
+        "leadSeat": 0,
+        "exchanges": [
+          {
+            "from": 0,
+            "tribute": {
+              "id": "0-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            },
+            "to": 1,
+            "returned": {
+              "id": "1-H-2",
+              "rank": "2",
+              "suit": "H",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          },
+          {
+            "from": 2,
+            "tribute": {
+              "id": "0-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            },
+            "to": 3,
+            "returned": {
+              "id": "1-S-2",
+              "rank": "2",
+              "suit": "S",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          }
+        ]
+      },
+      "nextTribute": {
+        "level": "8",
+        "kind": "double",
+        "donors": [
+          2,
+          0
+        ],
+        "resisted": true,
+        "leadSeat": 1,
+        "exchanges": []
+      },
+      "result": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "upgrade": {
+        "winner": 1,
+        "steps": 3,
+        "beforeLevels": [
+          "2",
+          "5"
+        ],
+        "levels": [
+          "2",
+          "8"
+        ],
+        "passedA": false,
+        "aMessage": ""
+      },
+      "actions": 106
+    },
+    {
+      "deal": 3,
+      "level": "8",
+      "leadSeat": 1,
+      "levelsBefore": [
+        "2",
+        "8"
+      ],
+      "tribute": {
+        "level": "8",
+        "kind": "double",
+        "donors": [
+          2,
+          0
+        ],
+        "resisted": true,
+        "leadSeat": 1,
+        "exchanges": []
+      },
+      "nextTribute": {
+        "level": "5",
+        "kind": "double",
+        "donors": [
+          3,
+          1
+        ],
+        "resisted": true,
+        "leadSeat": 0,
+        "exchanges": []
+      },
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "upgrade": {
+        "winner": 0,
+        "steps": 3,
+        "beforeLevels": [
+          "2",
+          "8"
+        ],
+        "levels": [
+          "5",
+          "8"
+        ],
+        "passedA": false,
+        "aMessage": ""
+      },
+      "actions": 75
+    },
+    {
+      "deal": 4,
+      "level": "5",
+      "leadSeat": 0,
+      "levelsBefore": [
+        "5",
+        "8"
+      ],
+      "tribute": {
+        "level": "5",
+        "kind": "double",
+        "donors": [
+          3,
+          1
+        ],
+        "resisted": true,
+        "leadSeat": 0,
+        "exchanges": []
+      },
+      "nextTribute": {
+        "level": "J",
+        "kind": "double",
+        "donors": [
+          2,
+          0
+        ],
+        "resisted": true,
+        "leadSeat": 3,
+        "exchanges": []
+      },
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "upgrade": {
+        "winner": 1,
+        "steps": 3,
+        "beforeLevels": [
+          "5",
+          "8"
+        ],
+        "levels": [
+          "5",
+          "J"
+        ],
+        "passedA": false,
+        "aMessage": ""
+      },
+      "actions": 87
+    },
+    {
+      "deal": 5,
+      "level": "J",
+      "leadSeat": 3,
+      "levelsBefore": [
+        "5",
+        "J"
+      ],
+      "tribute": {
+        "level": "J",
+        "kind": "double",
+        "donors": [
+          2,
+          0
+        ],
+        "resisted": true,
+        "leadSeat": 3,
+        "exchanges": []
+      },
+      "nextTribute": {
+        "level": "A",
+        "kind": "double",
+        "donors": [
+          2,
+          0
+        ],
+        "resisted": false,
+        "leadSeat": 2,
+        "exchanges": [
+          {
+            "from": 2,
+            "tribute": {
+              "id": "1-D-A",
+              "rank": "A",
+              "suit": "D",
+              "naturalPower": 14
+            },
+            "to": 3,
+            "returned": {
+              "id": "1-H-4",
+              "rank": "4",
+              "suit": "H",
+              "naturalPower": 4
+            },
+            "returnMode": "ai"
+          },
+          {
+            "from": 0,
+            "tribute": {
+              "id": "1-C-A",
+              "rank": "A",
+              "suit": "C",
+              "naturalPower": 14
+            },
+            "to": 1,
+            "returned": {
+              "id": "1-H-2",
+              "rank": "2",
+              "suit": "H",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          }
+        ]
+      },
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "upgrade": {
+        "winner": 1,
+        "steps": 3,
+        "beforeLevels": [
+          "5",
+          "J"
+        ],
+        "levels": [
+          "5",
+          "A"
+        ],
+        "passedA": false,
+        "aMessage": ""
+      },
+      "actions": 115
+    },
+    {
+      "deal": 6,
+      "level": "A",
+      "leadSeat": 2,
+      "levelsBefore": [
+        "5",
+        "A"
+      ],
+      "tribute": {
+        "level": "A",
+        "kind": "double",
+        "donors": [
+          2,
+          0
+        ],
+        "resisted": false,
+        "leadSeat": 2,
+        "exchanges": [
+          {
+            "from": 2,
+            "tribute": {
+              "id": "1-D-A",
+              "rank": "A",
+              "suit": "D",
+              "naturalPower": 14
+            },
+            "to": 3,
+            "returned": {
+              "id": "1-H-4",
+              "rank": "4",
+              "suit": "H",
+              "naturalPower": 4
+            },
+            "returnMode": "ai"
+          },
+          {
+            "from": 0,
+            "tribute": {
+              "id": "1-C-A",
+              "rank": "A",
+              "suit": "C",
+              "naturalPower": 14
+            },
+            "to": 1,
+            "returned": {
+              "id": "1-H-2",
+              "rank": "2",
+              "suit": "H",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          }
+        ]
+      },
+      "nextTribute": {
+        "level": "8",
+        "kind": "double",
+        "donors": [
+          1,
+          3
+        ],
+        "resisted": false,
+        "leadSeat": 1,
+        "exchanges": [
+          {
+            "from": 1,
+            "tribute": {
+              "id": "1-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            },
+            "to": 2,
+            "returned": {
+              "id": "0-H-2",
+              "rank": "2",
+              "suit": "H",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          },
+          {
+            "from": 3,
+            "tribute": {
+              "id": "1-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            },
+            "to": 0,
+            "returned": {
+              "id": "1-H-9",
+              "rank": "9",
+              "suit": "H",
+              "naturalPower": 9
+            },
+            "returnMode": "human"
+          }
+        ]
+      },
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "upgrade": {
+        "winner": 0,
+        "steps": 3,
+        "beforeLevels": [
+          "5",
+          "A"
+        ],
+        "levels": [
+          "8",
+          "A"
+        ],
+        "passedA": false,
+        "aMessage": "本副打 A，但获胜队在本副开始前的等级不是 A：按正常规则升级，本副不触发过 A。"
+      },
+      "actions": 87
+    },
+    {
+      "deal": 7,
+      "level": "8",
+      "leadSeat": 1,
+      "levelsBefore": [
+        "8",
+        "A"
+      ],
+      "tribute": {
+        "level": "8",
+        "kind": "double",
+        "donors": [
+          1,
+          3
+        ],
+        "resisted": false,
+        "leadSeat": 1,
+        "exchanges": [
+          {
+            "from": 1,
+            "tribute": {
+              "id": "1-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            },
+            "to": 2,
+            "returned": {
+              "id": "0-H-2",
+              "rank": "2",
+              "suit": "H",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          },
+          {
+            "from": 3,
+            "tribute": {
+              "id": "1-SJ",
+              "rank": "SJ",
+              "suit": null,
+              "naturalPower": 16
+            },
+            "to": 0,
+            "returned": {
+              "id": "1-H-9",
+              "rank": "9",
+              "suit": "H",
+              "naturalPower": 9
+            },
+            "returnMode": "human"
+          }
+        ]
+      },
+      "nextTribute": {
+        "level": "9",
+        "kind": "single",
+        "donors": [
+          1
+        ],
+        "resisted": false,
+        "leadSeat": 1,
+        "exchanges": [
+          {
+            "from": 1,
+            "tribute": {
+              "id": "0-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            },
+            "to": 2,
+            "returned": {
+              "id": "1-D-2",
+              "rank": "2",
+              "suit": "D",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          }
+        ]
+      },
+      "result": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "upgrade": {
+        "winner": 0,
+        "steps": 1,
+        "beforeLevels": [
+          "8",
+          "A"
+        ],
+        "levels": [
+          "9",
+          "A"
+        ],
+        "passedA": false,
+        "aMessage": ""
+      },
+      "actions": 101
+    },
+    {
+      "deal": 8,
+      "level": "9",
+      "leadSeat": 1,
+      "levelsBefore": [
+        "9",
+        "A"
+      ],
+      "tribute": {
+        "level": "9",
+        "kind": "single",
+        "donors": [
+          1
+        ],
+        "resisted": false,
+        "leadSeat": 1,
+        "exchanges": [
+          {
+            "from": 1,
+            "tribute": {
+              "id": "0-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            },
+            "to": 2,
+            "returned": {
+              "id": "1-D-2",
+              "rank": "2",
+              "suit": "D",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          }
+        ]
+      },
+      "nextTribute": {
+        "level": "J",
+        "kind": "single",
+        "donors": [
+          3
+        ],
+        "resisted": false,
+        "leadSeat": 3,
+        "exchanges": [
+          {
+            "from": 3,
+            "tribute": {
+              "id": "0-D-J",
+              "rank": "J",
+              "suit": "D",
+              "naturalPower": 11
+            },
+            "to": 2,
+            "returned": {
+              "id": "0-D-2",
+              "rank": "2",
+              "suit": "D",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          }
+        ]
+      },
+      "result": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "upgrade": {
+        "winner": 0,
+        "steps": 2,
+        "beforeLevels": [
+          "9",
+          "A"
+        ],
+        "levels": [
+          "J",
+          "A"
+        ],
+        "passedA": false,
+        "aMessage": ""
+      },
+      "actions": 105
+    },
+    {
+      "deal": 9,
+      "level": "J",
+      "leadSeat": 3,
+      "levelsBefore": [
+        "J",
+        "A"
+      ],
+      "tribute": {
+        "level": "J",
+        "kind": "single",
+        "donors": [
+          3
+        ],
+        "resisted": false,
+        "leadSeat": 3,
+        "exchanges": [
+          {
+            "from": 3,
+            "tribute": {
+              "id": "0-D-J",
+              "rank": "J",
+              "suit": "D",
+              "naturalPower": 11
+            },
+            "to": 2,
+            "returned": {
+              "id": "0-D-2",
+              "rank": "2",
+              "suit": "D",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          }
+        ]
+      },
+      "nextTribute": {
+        "level": "A",
+        "kind": "double",
+        "donors": [
+          3,
+          1
+        ],
+        "resisted": false,
+        "leadSeat": 1,
+        "exchanges": [
+          {
+            "from": 1,
+            "tribute": {
+              "id": "1-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            },
+            "to": 0,
+            "returned": {
+              "id": "0-D-8",
+              "rank": "8",
+              "suit": "D",
+              "naturalPower": 8
+            },
+            "returnMode": "human"
+          },
+          {
+            "from": 3,
+            "tribute": {
+              "id": "1-C-A",
+              "rank": "A",
+              "suit": "C",
+              "naturalPower": 14
+            },
+            "to": 2,
+            "returned": {
+              "id": "0-D-2",
+              "rank": "2",
+              "suit": "D",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          }
+        ]
+      },
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "upgrade": {
+        "winner": 0,
+        "steps": 3,
+        "beforeLevels": [
+          "J",
+          "A"
+        ],
+        "levels": [
+          "A",
+          "A"
+        ],
+        "passedA": false,
+        "aMessage": ""
+      },
+      "actions": 89
+    },
+    {
+      "deal": 10,
+      "level": "A",
+      "leadSeat": 1,
+      "levelsBefore": [
+        "A",
+        "A"
+      ],
+      "tribute": {
+        "level": "A",
+        "kind": "double",
+        "donors": [
+          3,
+          1
+        ],
+        "resisted": false,
+        "leadSeat": 1,
+        "exchanges": [
+          {
+            "from": 1,
+            "tribute": {
+              "id": "1-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            },
+            "to": 0,
+            "returned": {
+              "id": "0-D-8",
+              "rank": "8",
+              "suit": "D",
+              "naturalPower": 8
+            },
+            "returnMode": "human"
+          },
+          {
+            "from": 3,
+            "tribute": {
+              "id": "1-C-A",
+              "rank": "A",
+              "suit": "C",
+              "naturalPower": 14
+            },
+            "to": 2,
+            "returned": {
+              "id": "0-D-2",
+              "rank": "2",
+              "suit": "D",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          }
+        ]
+      },
+      "nextTribute": {
+        "level": "A",
+        "kind": "single",
+        "donors": [
+          0
+        ],
+        "resisted": false,
+        "leadSeat": 0,
+        "exchanges": [
+          {
+            "from": 0,
+            "tribute": {
+              "id": "0-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            },
+            "to": 1,
+            "returned": {
+              "id": "0-S-2",
+              "rank": "2",
+              "suit": "S",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          }
+        ]
+      },
+      "result": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "upgrade": {
+        "winner": 1,
+        "steps": 1,
+        "beforeLevels": [
+          "A",
+          "A"
+        ],
+        "levels": [
+          "A",
+          "A"
+        ],
+        "passedA": false,
+        "aMessage": "头游的搭档为末游，未过 A，继续留在 A 级。"
+      },
+      "actions": 72
+    },
+    {
+      "deal": 11,
+      "level": "A",
+      "leadSeat": 0,
+      "levelsBefore": [
+        "A",
+        "A"
+      ],
+      "tribute": {
+        "level": "A",
+        "kind": "single",
+        "donors": [
+          0
+        ],
+        "resisted": false,
+        "leadSeat": 0,
+        "exchanges": [
+          {
+            "from": 0,
+            "tribute": {
+              "id": "0-BJ",
+              "rank": "BJ",
+              "suit": null,
+              "naturalPower": 17
+            },
+            "to": 1,
+            "returned": {
+              "id": "0-S-2",
+              "rank": "2",
+              "suit": "S",
+              "naturalPower": 2
+            },
+            "returnMode": "ai"
+          }
+        ]
+      },
+      "nextTribute": null,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "upgrade": {
+        "winner": 1,
+        "steps": 3,
+        "beforeLevels": [
+          "A",
+          "A"
+        ],
+        "levels": [
+          "A",
+          "A"
+        ],
+        "passedA": true,
+        "aMessage": ""
+      },
+      "actions": 85
+    }
+  ],
+  "actions": 999,
+  "decisions": 257,
+  "winner": 1,
+  "recordCharacters": 1112976,
+  "summary": {
+    "deals": 11,
+    "completedDeals": 11,
+    "status": "ended",
+    "winner": 1,
+    "passedA": true,
+    "result": "对方过 A 获胜",
+    "totalActions": 999,
+    "yourActions": 257,
+    "suboptimal": 7,
+    "costlier": 18,
+    "bombs": 12,
+    "passes": 155,
+    "levels": [
+      "A",
+      "A"
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "scope": "Final R1 file audit against the snapshot taken after Step 0. No deleted files or paths outside Poker-Lab. This file excludes its own hash.",
+  "executedAt": "2026-11-28T02:17:05.881761+00:00",
+  "p2BaselineReset": {
+    "path": "tests/evidence/p2-baseline.json",
+    "changedFields": [
+      "scope",
+      "files[\"tests/browser.js\"]"
+    ],
+    "reason": "2026-11-28 授权的 P3 浏览器测试适配",
+    "oldBrowserHash": "dc340e0ba38dd36b3acaaf2fa8aabe61069084024b67ab2509bba5ae2818765a",
+    "newBrowserHash": "bade1dfacc787cd63065bf8c9bc56e8789710041f9363b0828bf2db9932d9055",
+    "otherFileHashesUnchanged": 21,
+    "step0P2Results": {
+      "tests": 16,
+      "passed": 16,
+      "failed": 0
+    }
+  },
+  "changedAfterStep0": [
+    {
+      "path": "RECEIPT.md",
+      "beforeSha256": "483e0ba1d90a2b1e8d22a8f44f2ab1363d99fc8e701c2c4d736a4b26216d6f57",
+      "afterSha256": "b1ae6908717777e9d12b1da7c902413fc251423f8cbebfc89a7d41fc6b9d4f5a"
+    },
+    {
+      "path": "index.html",
+      "beforeSha256": "2d7427cd4f7134c21faf79df94f55ca5175716b80e722416bfbe7487ec87cbec",
+      "afterSha256": "4a3b70903d81d77168245b182ce596cc08f18c8afe96d52d5470a7ea41d34025"
+    },
+    {
+      "path": "js/app.js",
+      "beforeSha256": "d948573f9f8bac7045a33cff21b85165320d48579fc153fe861cb07f17f7b0a7",
+      "afterSha256": "0522eb75f1b52e0fd0646436de7022ad9e19313bc435137065c2396745925f5b"
+    },
+    {
+      "path": "styles.css",
+      "beforeSha256": "185afb228933e9b57f12c436bbf88c2e0c22eb74dfdf27f896b5e951a0fb0a60",
+      "afterSha256": "83efbc49bcfbcaeeed2883f870f2faeb4b1afb25757bc037301cd0bcbd2eb766"
+    },
+    {
+      "path": "tests/evidence/engine-results.json",
+      "beforeSha256": "9d4e1669ef668250816af1559faaeb47271e9dc31403cb2c873db535509d3b69",
+      "afterSha256": "6994b3b527c5722acf34893aff4047af7b061db40bb98e4125f01bc9eb68e6e6"
+    },
+    {
+      "path": "tests/evidence/file-results.json",
+      "beforeSha256": "7c38a9833fc384f29709b65946c2a540759b983e6e14f9841a0908dc8bea3560",
+      "afterSha256": "34a98a9ff48fd92e210504194426ecaf532e071e0685695a5bc45aa17c743d74"
+    },
+    {
+      "path": "tests/evidence/p1-results.json",
+      "beforeSha256": "476f4f41740b827591f53ecc00340a1fae09a12bfaa4c7ac01524a5c11457c71",
+      "afterSha256": "fd1a0fb6f4a4773dfc5910cd176e509670ce088080bc83516ae4f08bf1e23480"
+    },
+    {
+      "path": "tests/evidence/p2-results.json",
+      "beforeSha256": "c1ba1820a6982a426b9bcc2d47bd072231c736f8732976b1f3d07e931bd33044",
+      "afterSha256": "f4204a69e0216eaa4b2661c8e4e6405386cf5d09d0876cecc8ed8b00d73f2e6c"
+    },
+    {
+      "path": "tests/evidence/p2-sample-report.json",
+      "beforeSha256": "292ad36cba99c1cc6aaa4accd20c6bcdf0d8b14d65485e1872ec4caa0152d7c5",
+      "afterSha256": "f13ee24a703fb15320b1d9894e509cf7efae638387619b29ccbd4515e0a3055d"
+    },
+    {
+      "path": "tests/evidence/p2-sample-report.md",
+      "beforeSha256": "3f9d4abe2f0e39c282bd687b56b370f8c29ace2ed5eea3df7a49afc37a4daa83",
+      "afterSha256": "2f6d9d754ff287c68e1cda1cf6596313416d3eb82b2fada8ad719c49a67ed29c"
+    }
+  ],
+  "newFiles": [
+    {
+      "path": "js/rules-view.js",
+      "sha256": "a2ba74797bb9c59741c0494ad75139dcbbe620d89b97fdfecea33f5d0f41d6e0"
+    },
+    {
+      "path": "js/rules.js",
+      "sha256": "a85e7cc2a6121930f10f6e2dc934573fce96b9632fcb67c6cb41fc3c622dadb8"
+    },
+    {
+      "path": "tests/evidence/r1-baseline.json",
+      "sha256": "8a1cb3c7c6f86980c3bbf4915997f12fe5664e1367bc535be202276f086600c8"
+    },
+    {
+      "path": "tests/evidence/r1-results.json",
+      "sha256": "1237ae7e29bf9fe0993ed914e449bca28dda283f88c334685e699a11f265bb65"
+    },
+    {
+      "path": "tests/run-r1.mjs",
+      "sha256": "5dee82202b785ee3b63a53dc22ad9501cba609a965168c896db0950535312085"
+    }
+  ],
+  "protectedChecks": [
+    {
+      "path": "js/questions.js",
+      "unchangedAfterStep0": true,
+      "sha256": "60bb9007a52b19f4d64b17a5547391feae312016c67ed830c2bdb3543db2524c"
+    },
+    {
+      "path": "js/engine.js",
+      "unchangedAfterStep0": true,
+      "sha256": "3ab99201dffe1715b987ede488339b2a6b54aed1f53929650d8a5afbccf96608"
+    },
+    {
+      "path": "js/storage.js",
+      "unchangedAfterStep0": true,
+      "sha256": "21eb44c80b82c1cf1164433af174c006037a44cc75d3bbe901d135c273d21a64"
+    },
+    {
+      "path": "server.py",
+      "unchangedAfterStep0": true,
+      "sha256": "47125f8198018d70a8b5dc2f7cfd1acf5c5000af18deb5e5cb6d7b3eca838356"
+    },
+    {
+      "path": "js/learning.js",
+      "unchangedAfterStep0": true,
+      "sha256": "2f9a44b24a95166f8efa03e755bdd01a9d8c37452af436ce89a0aec112a0176d"
+    },
+    {
+      "path": "js/reports.js",
+      "unchangedAfterStep0": true,
+      "sha256": "2fde654787e93a85063883be880e8c939995938f4eab71977fddd26e93410234"
+    },
+    {
+      "path": "tests/browser.js",
+      "unchangedAfterStep0": true,
+      "sha256": "bade1dfacc787cd63065bf8c9bc56e8789710041f9363b0828bf2db9932d9055"
+    },
+    {
+      "path": "tests/browser.html",
+      "unchangedAfterStep0": true,
+      "sha256": "e3babcbf18ca3c003309710b188c25d55c964e8de8ef5be1aed88c25652fc041"
+    },
+    {
+      "path": "tests/run-engine.mjs",
+      "unchangedAfterStep0": true,
+      "sha256": "12615baac89a2278ef129750933ad951a6dbbe27f3658398c432a281615d5380"
+    },
+    {
+      "path": "tests/run-p1.mjs",
+      "unchangedAfterStep0": true,
+      "sha256": "a7cae400ec36a65d466bd3a4806a7d4b0a736f15c8d7f96b4e55012260f5e401"
+    },
+    {
+      "path": "tests/run-p2.mjs",
+      "unchangedAfterStep0": true,
+      "sha256": "73e3eb1162bb6570ed912a1b3a0f2b1e260824e88d4c01dae01de2cd7d24cb62"
+    },
+    {
+      "path": "tests/engine-tests.js",
+      "unchangedAfterStep0": true,
+      "sha256": "568a5d17152ad629e177529dd05193d7732e1785ca14ac427f1fc77f76860f06"
+    },
+    {
+      "path": "tests/check-files.py",
+      "unchangedAfterStep0": true,
+      "sha256": "ba380e593e58c6d944981d335d702c076edd95867d585c360c70fbc4cd14ca77"
+    },
+    {
+      "path": "tests/evidence/p1-baseline.json",
+      "unchangedAfterStep0": true,
+      "sha256": "b61c1eede6fa50397226b6d4d34aeeda9ed6b2f2bec8b8500fbe6b2fbd691c2d"
+    },
+    {
+      "path": "tests/evidence/p2-baseline.json",
+      "unchangedAfterStep0": true,
+      "sha256": "b4a1c15eef5244486cedb83edb824d957e96b3526340c1affb54ca7206cea2a5"
+    }
+  ],
+  "regressions": {
+    "engine": {
+      "tests": 49,
+      "passed": 49,
+      "failed": 0,
+      "syntaxFiles": 14,
+      "syntaxPassed": 14
+    },
+    "p1": {
+      "tests": 49,
+      "passed": 49,
+      "failed": 0
+    },
+    "p2": {
+      "tests": 16,
+      "passed": 16,
+      "failed": 0
+    },
+    "r1": {
+      "tests": 15,
+      "passed": 15,
+      "failed": 0
+    },
+    "file": {
+      "checks": 4,
+      "passed": 4
+    }
+  },
+  "browserAcceptance": "Pending initiator execution; no HTTP server or browser started."
+}

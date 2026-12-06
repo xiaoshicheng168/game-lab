@@ -1,0 +1,5341 @@
+{
+  "task": "GUANDAN-G5",
+  "startedAt": "2026-11-28T14:10:07.054Z",
+  "completedAt": "2026-11-28T14:11:36.318Z",
+  "durationMs": 89263,
+  "passed": true,
+  "passedCount": 33,
+  "total": 33,
+  "httpServerStarted": false,
+  "browserLayoutVerified": false,
+  "coverage": "原27项及存储收窄：11副/5场字符预算、8条和原总数、完整内存导出、旧格式迁移、全部回归/哈希",
+  "simulation": {
+    "seed": 1194675265,
+    "deals": 11,
+    "actions": 999,
+    "decisions": 257,
+    "winner": 1,
+    "recordCharacters": 1112976
+  },
+  "regression": [
+    {
+      "stage": "g0",
+      "exitCode": 0,
+      "total": 55,
+      "passedCount": 55,
+      "completedAt": "2026-11-28T14:10:13.407Z"
+    },
+    {
+      "stage": "g1",
+      "exitCode": 0,
+      "total": 99,
+      "passedCount": 99,
+      "completedAt": "2026-11-28T14:10:13.525Z"
+    },
+    {
+      "stage": "g2",
+      "exitCode": 0,
+      "total": 23,
+      "passedCount": 23,
+      "completedAt": "2026-11-28T14:10:15.216Z"
+    },
+    {
+      "stage": "g3",
+      "exitCode": 0,
+      "total": 55,
+      "passedCount": 55,
+      "completedAt": "2026-11-28T14:10:27.579Z"
+    },
+    {
+      "stage": "g4",
+      "exitCode": 0,
+      "total": 62,
+      "passedCount": 62,
+      "completedAt": "2026-11-28T14:11:36.211Z"
+    }
+  ],
+  "layout": [
+    {
+      "viewport": 320,
+      "innerWidth": 320,
+      "pageScrollWidth": 305,
+      "pageClientWidth": 305,
+      "decisionCount": 7,
+      "boxes": [
+        {
+          "class": "main-nav",
+          "left": 12,
+          "right": 263.3125,
+          "width": 251.3125,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "",
+          "left": 12,
+          "right": 293,
+          "width": 281,
+          "scrollWidth": 279,
+          "clientWidth": 279
+        },
+        {
+          "class": "button secondary",
+          "left": 12,
+          "right": 68,
+          "width": 56,
+          "scrollWidth": 54,
+          "clientWidth": 54
+        },
+        {
+          "class": "button secondary",
+          "left": 76,
+          "right": 158,
+          "width": 82,
+          "scrollWidth": 80,
+          "clientWidth": 80
+        },
+        {
+          "class": "button secondary",
+          "left": 166,
+          "right": 274,
+          "width": 108,
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "class": "button primary",
+          "left": 12,
+          "right": 106.234375,
+          "width": 94.234375,
+          "scrollWidth": 92,
+          "clientWidth": 92
+        },
+        {
+          "class": "button primary",
+          "left": 114.234375,
+          "right": 236.5,
+          "width": 122.265625,
+          "scrollWidth": 120,
+          "clientWidth": 120
+        },
+        {
+          "class": "review-decision",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 98.5,
+          "right": 131.703125,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 135.703125,
+          "right": 168.90625,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 172.90625,
+          "right": 205.59375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.6875,
+          "right": 96.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 60.203125,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 64.203125,
+          "right": 97.40625,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice review-highlight",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 265,
+          "width": 225,
+          "scrollWidth": 225,
+          "clientWidth": 225
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 73.203125,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 77.203125,
+          "right": 110.40625,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 265,
+          "width": 225,
+          "scrollWidth": 225,
+          "clientWidth": 225
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 71.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 75.75,
+          "right": 107.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.546875,
+          "right": 96.09375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 100.09375,
+          "right": 132.875,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 136.875,
+          "right": 169.65625,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 173.65625,
+          "right": 206.078125,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 210.078125,
+          "right": 242.5,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.546875,
+          "right": 96.09375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 100.09375,
+          "right": 132.875,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 136.875,
+          "right": 169.65625,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 173.65625,
+          "right": 206.078125,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 210.078125,
+          "right": 242.5,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.546875,
+          "right": 96.09375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice review-highlight",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 265,
+          "width": 225,
+          "scrollWidth": 225,
+          "clientWidth": 225
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 72.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 265,
+          "width": 225,
+          "scrollWidth": 225,
+          "clientWidth": 225
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 72.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 76.546875,
+          "right": 109.09375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 113.09375,
+          "right": 145.875,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 149.875,
+          "right": 182.65625,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 186.65625,
+          "right": 219.078125,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 223.078125,
+          "right": 255.5,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 98.5,
+          "right": 131.1875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.6875,
+          "right": 96.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 265,
+          "width": 225,
+          "scrollWidth": 225,
+          "clientWidth": 225
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 71.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 75.75,
+          "right": 107.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 60.65625,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "game-played-card",
+          "left": 64.65625,
+          "right": 98.3125,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "game-played-card",
+          "left": 102.3125,
+          "right": 134.859375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 138.859375,
+          "right": 170.03125,
+          "width": 31.171875,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 174.03125,
+          "right": 206.640625,
+          "width": 32.609375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 210.640625,
+          "right": 243.421875,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.40625,
+          "width": 31.40625,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.40625,
+          "right": 95.25,
+          "width": 32.84375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 99.25,
+          "right": 131.671875,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 135.671875,
+          "right": 166.71875,
+          "width": 31.046875,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 170.71875,
+          "right": 203.203125,
+          "width": 32.484375,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 207.203125,
+          "right": 239.890625,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 243.890625,
+          "right": 275.203125,
+          "width": 31.3125,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.734375,
+          "width": 32.734375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.734375,
+          "right": 95.484375,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 99.484375,
+          "right": 129.859375,
+          "width": 30.375,
+          "scrollWidth": 30,
+          "clientWidth": 30
+        },
+        {
+          "class": "game-played-card",
+          "left": 133.859375,
+          "right": 165.65625,
+          "width": 31.796875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 169.65625,
+          "right": 202.375,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 206.375,
+          "right": 237.71875,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 241.71875,
+          "right": 274.484375,
+          "width": 32.765625,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.6875,
+          "right": 95,
+          "width": 31.3125,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 99,
+          "right": 131.734375,
+          "width": 32.734375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 135.734375,
+          "right": 174.671875,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 178.671875,
+          "right": 216.234375,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 220.234375,
+          "right": 259.21875,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 60.203125,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.734375,
+          "width": 32.734375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.734375,
+          "right": 95.046875,
+          "width": 31.3125,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 99.046875,
+          "right": 131.734375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 135.734375,
+          "right": 174.71875,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 178.71875,
+          "right": 216.28125,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 220.28125,
+          "right": 259.21875,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 65.984375,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 69.984375,
+          "right": 107.546875,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 111.546875,
+          "right": 150.484375,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 60.65625,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 60.65625,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "game-played-card",
+          "left": 64.65625,
+          "right": 98.3125,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 265,
+          "width": 225,
+          "scrollWidth": 225,
+          "clientWidth": 225
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 72.734375,
+          "width": 32.734375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 76.734375,
+          "right": 108.046875,
+          "width": 31.3125,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 112.046875,
+          "right": 144.734375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 148.734375,
+          "right": 187.71875,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 191.71875,
+          "right": 229.28125,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 78.9375,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 265,
+          "width": 225,
+          "scrollWidth": 225,
+          "clientWidth": 225
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 78.984375,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 82.984375,
+          "right": 120.546875,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 124.546875,
+          "right": 163.484375,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "review-decision",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 98.5,
+          "right": 131.21875,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 135.21875,
+          "right": 167.9375,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 171.9375,
+          "right": 203.28125,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 207.28125,
+          "right": 238.625,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 242.625,
+          "right": 275.171875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.6875,
+          "right": 96.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.34375,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.34375,
+          "right": 95.0625,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 99.0625,
+          "right": 130.40625,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 134.40625,
+          "right": 167.125,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice review-highlight",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 265,
+          "width": 225,
+          "scrollWidth": 225,
+          "clientWidth": 225
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 71.34375,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 75.34375,
+          "right": 108.0625,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 112.0625,
+          "right": 143.40625,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 147.40625,
+          "right": 180.125,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 265,
+          "width": 225,
+          "scrollWidth": 225,
+          "clientWidth": 225
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 71.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 75.75,
+          "right": 107.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 98.5,
+          "right": 131.1875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.6875,
+          "right": 96.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 265,
+          "width": 225,
+          "scrollWidth": 225,
+          "clientWidth": 225
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 71.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 75.75,
+          "right": 107.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 265,
+          "width": 225,
+          "scrollWidth": 225,
+          "clientWidth": 225
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 71.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 75.75,
+          "right": 107.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 98.5,
+          "right": 131.1875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.6875,
+          "right": 96.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 265,
+          "width": 225,
+          "scrollWidth": 225,
+          "clientWidth": 225
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 71.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 75.75,
+          "right": 107.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 278,
+          "width": 251,
+          "scrollWidth": 249,
+          "clientWidth": 249
+        }
+      ],
+      "columns": "251px"
+    },
+    {
+      "viewport": 375,
+      "innerWidth": 375,
+      "pageScrollWidth": 360,
+      "pageClientWidth": 360,
+      "decisionCount": 7,
+      "boxes": [
+        {
+          "class": "main-nav",
+          "left": 12,
+          "right": 263.3125,
+          "width": 251.3125,
+          "scrollWidth": 251,
+          "clientWidth": 251
+        },
+        {
+          "class": "",
+          "left": 12,
+          "right": 348,
+          "width": 336,
+          "scrollWidth": 334,
+          "clientWidth": 334
+        },
+        {
+          "class": "button secondary",
+          "left": 12,
+          "right": 68,
+          "width": 56,
+          "scrollWidth": 54,
+          "clientWidth": 54
+        },
+        {
+          "class": "button secondary",
+          "left": 76,
+          "right": 158,
+          "width": 82,
+          "scrollWidth": 80,
+          "clientWidth": 80
+        },
+        {
+          "class": "button secondary",
+          "left": 166,
+          "right": 274,
+          "width": 108,
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "class": "button primary",
+          "left": 12,
+          "right": 106.234375,
+          "width": 94.234375,
+          "scrollWidth": 92,
+          "clientWidth": 92
+        },
+        {
+          "class": "button primary",
+          "left": 114.234375,
+          "right": 236.5,
+          "width": 122.265625,
+          "scrollWidth": 120,
+          "clientWidth": 120
+        },
+        {
+          "class": "review-decision",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 98.5,
+          "right": 131.703125,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 135.703125,
+          "right": 168.90625,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 172.90625,
+          "right": 205.59375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.6875,
+          "right": 96.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 60.203125,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 64.203125,
+          "right": 97.40625,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice review-highlight",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 304,
+          "clientWidth": 304
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 320,
+          "width": 280,
+          "scrollWidth": 280,
+          "clientWidth": 280
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 73.203125,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 77.203125,
+          "right": 110.40625,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 304,
+          "clientWidth": 304
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 320,
+          "width": 280,
+          "scrollWidth": 280,
+          "clientWidth": 280
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 71.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 75.75,
+          "right": 107.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.546875,
+          "right": 96.09375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 100.09375,
+          "right": 132.875,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 136.875,
+          "right": 169.65625,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 173.65625,
+          "right": 206.078125,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 210.078125,
+          "right": 242.5,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 246.5,
+          "right": 279.1875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.546875,
+          "right": 96.09375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 100.09375,
+          "right": 132.875,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 136.875,
+          "right": 169.65625,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 173.65625,
+          "right": 206.078125,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 210.078125,
+          "right": 242.5,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.546875,
+          "right": 96.09375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice review-highlight",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 304,
+          "clientWidth": 304
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 320,
+          "width": 280,
+          "scrollWidth": 280,
+          "clientWidth": 280
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 72.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 304,
+          "clientWidth": 304
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 320,
+          "width": 280,
+          "scrollWidth": 280,
+          "clientWidth": 280
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 72.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 76.546875,
+          "right": 109.09375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 113.09375,
+          "right": 145.875,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 149.875,
+          "right": 182.65625,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 186.65625,
+          "right": 219.078125,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 223.078125,
+          "right": 255.5,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 98.5,
+          "right": 131.1875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.6875,
+          "right": 96.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 304,
+          "clientWidth": 304
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 304,
+          "clientWidth": 304
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 320,
+          "width": 280,
+          "scrollWidth": 280,
+          "clientWidth": 280
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 71.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 75.75,
+          "right": 107.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 60.65625,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "game-played-card",
+          "left": 64.65625,
+          "right": 98.3125,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "game-played-card",
+          "left": 102.3125,
+          "right": 134.859375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 138.859375,
+          "right": 170.03125,
+          "width": 31.171875,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 174.03125,
+          "right": 206.640625,
+          "width": 32.609375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 210.640625,
+          "right": 243.421875,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 247.421875,
+          "right": 278.828125,
+          "width": 31.40625,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 282.828125,
+          "right": 315.671875,
+          "width": 32.84375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.421875,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.421875,
+          "right": 94.46875,
+          "width": 31.046875,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 98.46875,
+          "right": 130.953125,
+          "width": 32.484375,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 134.953125,
+          "right": 167.640625,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 171.640625,
+          "right": 202.953125,
+          "width": 31.3125,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 206.953125,
+          "right": 239.6875,
+          "width": 32.734375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 243.6875,
+          "right": 275.4375,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 279.4375,
+          "right": 309.8125,
+          "width": 30.375,
+          "scrollWidth": 30,
+          "clientWidth": 30
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.796875,
+          "width": 31.796875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.796875,
+          "right": 95.515625,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 99.515625,
+          "right": 130.859375,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 134.859375,
+          "right": 167.625,
+          "width": 32.765625,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 171.625,
+          "right": 204.3125,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 208.3125,
+          "right": 239.625,
+          "width": 31.3125,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 243.625,
+          "right": 276.359375,
+          "width": 32.734375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 280.359375,
+          "right": 319.296875,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 64.5625,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 68.5625,
+          "right": 107.546875,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 111.546875,
+          "right": 144.75,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.734375,
+          "width": 32.734375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.734375,
+          "right": 95.046875,
+          "width": 31.3125,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 99.046875,
+          "right": 131.734375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 135.734375,
+          "right": 174.71875,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 178.71875,
+          "right": 216.28125,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 220.28125,
+          "right": 259.21875,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 65.984375,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 69.984375,
+          "right": 107.546875,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 111.546875,
+          "right": 150.484375,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 60.65625,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 60.65625,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "game-played-card",
+          "left": 64.65625,
+          "right": 98.3125,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 304,
+          "clientWidth": 304
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 320,
+          "width": 280,
+          "scrollWidth": 280,
+          "clientWidth": 280
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 72.734375,
+          "width": 32.734375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 76.734375,
+          "right": 108.046875,
+          "width": 31.3125,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 112.046875,
+          "right": 144.734375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 148.734375,
+          "right": 187.71875,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 191.71875,
+          "right": 229.28125,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 233.28125,
+          "right": 272.21875,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 304,
+          "clientWidth": 304
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 320,
+          "width": 280,
+          "scrollWidth": 280,
+          "clientWidth": 280
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 78.984375,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 82.984375,
+          "right": 120.546875,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 124.546875,
+          "right": 163.484375,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "review-decision",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 98.5,
+          "right": 131.21875,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 135.21875,
+          "right": 167.9375,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 171.9375,
+          "right": 203.28125,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 207.28125,
+          "right": 238.625,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 242.625,
+          "right": 275.171875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.6875,
+          "right": 96.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.34375,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.34375,
+          "right": 95.0625,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 99.0625,
+          "right": 130.40625,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 134.40625,
+          "right": 167.125,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice review-highlight",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 304,
+          "clientWidth": 304
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 320,
+          "width": 280,
+          "scrollWidth": 280,
+          "clientWidth": 280
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 71.34375,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 75.34375,
+          "right": 108.0625,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 112.0625,
+          "right": 143.40625,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 147.40625,
+          "right": 180.125,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 304,
+          "clientWidth": 304
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 320,
+          "width": 280,
+          "scrollWidth": 280,
+          "clientWidth": 280
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 71.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 75.75,
+          "right": 107.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 98.5,
+          "right": 131.1875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.6875,
+          "right": 96.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 304,
+          "clientWidth": 304
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 320,
+          "width": 280,
+          "scrollWidth": 280,
+          "clientWidth": 280
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 71.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 75.75,
+          "right": 107.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 304,
+          "clientWidth": 304
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 320,
+          "width": 280,
+          "scrollWidth": 280,
+          "clientWidth": 280
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 71.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 75.75,
+          "right": 107.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 98.5,
+          "right": 131.1875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 59.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 63.6875,
+          "right": 96.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-cards",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 306,
+          "clientWidth": 306
+        },
+        {
+          "class": "game-played-card",
+          "left": 27,
+          "right": 58.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 62.75,
+          "right": 94.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 304,
+          "clientWidth": 304
+        },
+        {
+          "class": "game-played-cards",
+          "left": 40,
+          "right": 320,
+          "width": 280,
+          "scrollWidth": 280,
+          "clientWidth": 280
+        },
+        {
+          "class": "game-played-card",
+          "left": 40,
+          "right": 71.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 75.75,
+          "right": 107.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 27,
+          "right": 333,
+          "width": 306,
+          "scrollWidth": 304,
+          "clientWidth": 304
+        }
+      ],
+      "columns": "306px"
+    },
+    {
+      "viewport": 1100,
+      "innerWidth": 1100,
+      "pageScrollWidth": 1085,
+      "pageClientWidth": 1085,
+      "decisionCount": 7,
+      "boxes": [
+        {
+          "class": "main-nav",
+          "left": 20,
+          "right": 195,
+          "width": 175,
+          "scrollWidth": 175,
+          "clientWidth": 175
+        },
+        {
+          "class": "",
+          "left": 252,
+          "right": 1049,
+          "width": 797,
+          "scrollWidth": 795,
+          "clientWidth": 795
+        },
+        {
+          "class": "button secondary",
+          "left": 252,
+          "right": 308,
+          "width": 56,
+          "scrollWidth": 54,
+          "clientWidth": 54
+        },
+        {
+          "class": "button secondary",
+          "left": 316,
+          "right": 398,
+          "width": 82,
+          "scrollWidth": 80,
+          "clientWidth": 80
+        },
+        {
+          "class": "button secondary",
+          "left": 406,
+          "right": 514,
+          "width": 108,
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "class": "button primary",
+          "left": 522,
+          "right": 616.234375,
+          "width": 94.234375,
+          "scrollWidth": 92,
+          "clientWidth": 92
+        },
+        {
+          "class": "button primary",
+          "left": 624.234375,
+          "right": 746.5,
+          "width": 122.265625,
+          "scrollWidth": 120,
+          "clientWidth": 120
+        },
+        {
+          "class": "review-decision",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 312.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 316.75,
+          "right": 348.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 352.5,
+          "right": 385.703125,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 389.703125,
+          "right": 422.90625,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 426.90625,
+          "right": 459.59375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 313.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 317.6875,
+          "right": 350.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 314.203125,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 318.203125,
+          "right": 351.40625,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice review-highlight",
+          "left": 281,
+          "right": 644.5,
+          "width": 363.5,
+          "scrollWidth": 362,
+          "clientWidth": 362
+        },
+        {
+          "class": "game-played-cards",
+          "left": 294,
+          "right": 631.5,
+          "width": 337.5,
+          "scrollWidth": 338,
+          "clientWidth": 338
+        },
+        {
+          "class": "game-played-card",
+          "left": 294,
+          "right": 327.203125,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 331.203125,
+          "right": 364.40625,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice",
+          "left": 656.5,
+          "right": 1020,
+          "width": 363.5,
+          "scrollWidth": 362,
+          "clientWidth": 362
+        },
+        {
+          "class": "game-played-cards",
+          "left": 669.5,
+          "right": 1007,
+          "width": 337.5,
+          "scrollWidth": 338,
+          "clientWidth": 338
+        },
+        {
+          "class": "game-played-card",
+          "left": 669.5,
+          "right": 701.25,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 705.25,
+          "right": 737,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 313.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 317.546875,
+          "right": 350.09375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 354.09375,
+          "right": 386.875,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 390.875,
+          "right": 423.65625,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 427.65625,
+          "right": 460.078125,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 464.078125,
+          "right": 496.5,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 500.5,
+          "right": 533.1875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 313.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 313.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 317.546875,
+          "right": 350.09375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 354.09375,
+          "right": 386.875,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 390.875,
+          "right": 423.65625,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 427.65625,
+          "right": 460.078125,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 464.078125,
+          "right": 496.5,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-move",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 313.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 317.546875,
+          "right": 350.09375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice review-highlight",
+          "left": 281,
+          "right": 644.5,
+          "width": 363.5,
+          "scrollWidth": 362,
+          "clientWidth": 362
+        },
+        {
+          "class": "game-played-cards",
+          "left": 294,
+          "right": 631.5,
+          "width": 337.5,
+          "scrollWidth": 338,
+          "clientWidth": 338
+        },
+        {
+          "class": "game-played-card",
+          "left": 294,
+          "right": 326.546875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice",
+          "left": 656.5,
+          "right": 1020,
+          "width": 363.5,
+          "scrollWidth": 362,
+          "clientWidth": 362
+        },
+        {
+          "class": "game-played-cards",
+          "left": 669.5,
+          "right": 1007,
+          "width": 337.5,
+          "scrollWidth": 338,
+          "clientWidth": 338
+        },
+        {
+          "class": "game-played-card",
+          "left": 669.5,
+          "right": 702.046875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 706.046875,
+          "right": 738.59375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 742.59375,
+          "right": 775.375,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 779.375,
+          "right": 812.15625,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 816.15625,
+          "right": 848.578125,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 852.578125,
+          "right": 885,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 312.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 316.75,
+          "right": 348.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 352.5,
+          "right": 385.1875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 313.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 317.6875,
+          "right": 350.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 312.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 316.75,
+          "right": 348.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 281,
+          "right": 644.5,
+          "width": 363.5,
+          "scrollWidth": 362,
+          "clientWidth": 362
+        },
+        {
+          "class": "review-choice",
+          "left": 656.5,
+          "right": 1020,
+          "width": 363.5,
+          "scrollWidth": 362,
+          "clientWidth": 362
+        },
+        {
+          "class": "game-played-cards",
+          "left": 669.5,
+          "right": 1007,
+          "width": 337.5,
+          "scrollWidth": 338,
+          "clientWidth": 338
+        },
+        {
+          "class": "game-played-card",
+          "left": 669.5,
+          "right": 701.25,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 705.25,
+          "right": 737,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 314.65625,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "game-played-card",
+          "left": 318.65625,
+          "right": 352.3125,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "game-played-card",
+          "left": 356.3125,
+          "right": 388.859375,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 392.859375,
+          "right": 424.03125,
+          "width": 31.171875,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 428.03125,
+          "right": 460.640625,
+          "width": 32.609375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 464.640625,
+          "right": 497.421875,
+          "width": 32.78125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 501.421875,
+          "right": 532.828125,
+          "width": 31.40625,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 536.828125,
+          "right": 569.671875,
+          "width": 32.84375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 573.671875,
+          "right": 606.09375,
+          "width": 32.421875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 610.09375,
+          "right": 641.140625,
+          "width": 31.046875,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 645.140625,
+          "right": 677.625,
+          "width": 32.484375,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 681.625,
+          "right": 714.3125,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 718.3125,
+          "right": 749.625,
+          "width": 31.3125,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 753.625,
+          "right": 786.359375,
+          "width": 32.734375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 790.359375,
+          "right": 822.109375,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 826.109375,
+          "right": 856.484375,
+          "width": 30.375,
+          "scrollWidth": 30,
+          "clientWidth": 30
+        },
+        {
+          "class": "game-played-card",
+          "left": 860.484375,
+          "right": 892.28125,
+          "width": 31.796875,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 896.28125,
+          "right": 929,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 933,
+          "right": 964.34375,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 968.34375,
+          "right": 1001.109375,
+          "width": 32.765625,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 313.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 317.6875,
+          "right": 349,
+          "width": 31.3125,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 353,
+          "right": 385.734375,
+          "width": 32.734375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 389.734375,
+          "right": 428.671875,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 432.671875,
+          "right": 470.234375,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 474.234375,
+          "right": 513.21875,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 517.21875,
+          "right": 550.421875,
+          "width": 33.203125,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 313.734375,
+          "width": 32.734375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 317.734375,
+          "right": 349.046875,
+          "width": 31.3125,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 353.046875,
+          "right": 385.734375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 389.734375,
+          "right": 428.71875,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 432.71875,
+          "right": 470.28125,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 474.28125,
+          "right": 513.21875,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "review-move",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 319.984375,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 323.984375,
+          "right": 361.546875,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 365.546875,
+          "right": 404.484375,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "review-move",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 314.65625,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "review-move",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 314.65625,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "game-played-card",
+          "left": 318.65625,
+          "right": 352.3125,
+          "width": 33.65625,
+          "scrollWidth": 34,
+          "clientWidth": 34
+        },
+        {
+          "class": "review-choice",
+          "left": 281,
+          "right": 644.5,
+          "width": 363.5,
+          "scrollWidth": 362,
+          "clientWidth": 362
+        },
+        {
+          "class": "game-played-cards",
+          "left": 294,
+          "right": 631.5,
+          "width": 337.5,
+          "scrollWidth": 338,
+          "clientWidth": 338
+        },
+        {
+          "class": "game-played-card",
+          "left": 294,
+          "right": 326.734375,
+          "width": 32.734375,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 330.734375,
+          "right": 362.046875,
+          "width": 31.3125,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 366.046875,
+          "right": 398.734375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 402.734375,
+          "right": 441.71875,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 445.71875,
+          "right": 483.28125,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 487.28125,
+          "right": 526.21875,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "review-choice",
+          "left": 656.5,
+          "right": 1020,
+          "width": 363.5,
+          "scrollWidth": 362,
+          "clientWidth": 362
+        },
+        {
+          "class": "game-played-cards",
+          "left": 669.5,
+          "right": 1007,
+          "width": 337.5,
+          "scrollWidth": 338,
+          "clientWidth": 338
+        },
+        {
+          "class": "game-played-card",
+          "left": 669.5,
+          "right": 708.484375,
+          "width": 38.984375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "game-played-card",
+          "left": 712.484375,
+          "right": 750.046875,
+          "width": 37.5625,
+          "scrollWidth": 38,
+          "clientWidth": 38
+        },
+        {
+          "class": "game-played-card",
+          "left": 754.046875,
+          "right": 792.984375,
+          "width": 38.9375,
+          "scrollWidth": 39,
+          "clientWidth": 39
+        },
+        {
+          "class": "review-decision",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 312.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 316.75,
+          "right": 348.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 352.5,
+          "right": 385.21875,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 389.21875,
+          "right": 421.9375,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 425.9375,
+          "right": 457.28125,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 461.28125,
+          "right": 492.625,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 496.625,
+          "right": 529.171875,
+          "width": 32.546875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 313.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 317.6875,
+          "right": 350.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 312.34375,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 316.34375,
+          "right": 349.0625,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 353.0625,
+          "right": 384.40625,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 388.40625,
+          "right": 421.125,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 312.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 316.75,
+          "right": 348.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice review-highlight",
+          "left": 281,
+          "right": 644.5,
+          "width": 363.5,
+          "scrollWidth": 362,
+          "clientWidth": 362
+        },
+        {
+          "class": "game-played-cards",
+          "left": 294,
+          "right": 631.5,
+          "width": 337.5,
+          "scrollWidth": 338,
+          "clientWidth": 338
+        },
+        {
+          "class": "game-played-card",
+          "left": 294,
+          "right": 325.34375,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 329.34375,
+          "right": 362.0625,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 366.0625,
+          "right": 397.40625,
+          "width": 31.34375,
+          "scrollWidth": 31,
+          "clientWidth": 31
+        },
+        {
+          "class": "game-played-card",
+          "left": 401.40625,
+          "right": 434.125,
+          "width": 32.71875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-choice",
+          "left": 656.5,
+          "right": 1020,
+          "width": 363.5,
+          "scrollWidth": 362,
+          "clientWidth": 362
+        },
+        {
+          "class": "game-played-cards",
+          "left": 669.5,
+          "right": 1007,
+          "width": 337.5,
+          "scrollWidth": 338,
+          "clientWidth": 338
+        },
+        {
+          "class": "game-played-card",
+          "left": 669.5,
+          "right": 701.25,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 705.25,
+          "right": 737,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 312.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 316.75,
+          "right": 348.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 352.5,
+          "right": 385.1875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 313.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 317.6875,
+          "right": 350.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 312.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 316.75,
+          "right": 348.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 281,
+          "right": 644.5,
+          "width": 363.5,
+          "scrollWidth": 362,
+          "clientWidth": 362
+        },
+        {
+          "class": "game-played-cards",
+          "left": 294,
+          "right": 631.5,
+          "width": 337.5,
+          "scrollWidth": 338,
+          "clientWidth": 338
+        },
+        {
+          "class": "game-played-card",
+          "left": 294,
+          "right": 325.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 329.75,
+          "right": 361.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 656.5,
+          "right": 1020,
+          "width": 363.5,
+          "scrollWidth": 362,
+          "clientWidth": 362
+        },
+        {
+          "class": "game-played-cards",
+          "left": 669.5,
+          "right": 1007,
+          "width": 337.5,
+          "scrollWidth": 338,
+          "clientWidth": 338
+        },
+        {
+          "class": "game-played-card",
+          "left": 669.5,
+          "right": 701.25,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 705.25,
+          "right": 737,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-decision",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 312.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 316.75,
+          "right": 348.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 352.5,
+          "right": 385.1875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 313.6875,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "game-played-card",
+          "left": 317.6875,
+          "right": 350.375,
+          "width": 32.6875,
+          "scrollWidth": 33,
+          "clientWidth": 33
+        },
+        {
+          "class": "review-move",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-cards",
+          "left": 281,
+          "right": 1020,
+          "width": 739,
+          "scrollWidth": 739,
+          "clientWidth": 739
+        },
+        {
+          "class": "game-played-card",
+          "left": 281,
+          "right": 312.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 316.75,
+          "right": 348.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 281,
+          "right": 644.5,
+          "width": 363.5,
+          "scrollWidth": 362,
+          "clientWidth": 362
+        },
+        {
+          "class": "game-played-cards",
+          "left": 294,
+          "right": 631.5,
+          "width": 337.5,
+          "scrollWidth": 338,
+          "clientWidth": 338
+        },
+        {
+          "class": "game-played-card",
+          "left": 294,
+          "right": 325.75,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "game-played-card",
+          "left": 329.75,
+          "right": 361.5,
+          "width": 31.75,
+          "scrollWidth": 32,
+          "clientWidth": 32
+        },
+        {
+          "class": "review-choice",
+          "left": 656.5,
+          "right": 1020,
+          "width": 363.5,
+          "scrollWidth": 362,
+          "clientWidth": 362
+        }
+      ],
+      "columns": "363.5px 363.5px"
+    }
+  ],
+  "storageSize": {
+    "matches": 5,
+    "dealsPerMatch": 11,
+    "decisionsPerMatch": 257,
+    "storageVersion": 2,
+    "fiveChars": 639747,
+    "fiveCharacterBudget": 1000000,
+    "fiveUTF16Bytes": 1279494,
+    "estimatedUTF16BytesIncludingKey": 1279532,
+    "retainedMovesPerDecision": 8,
+    "losslessExceptLegalMovesTail": true,
+    "singleChars": 127975,
+    "singleCharacterBudget": 200000,
+    "singleUTF16Bytes": 255950,
+    "before": {
+      "seed": 1194675265,
+      "deals": 11,
+      "decisions": 257,
+      "actions": 999,
+      "rawRecordChars": 1112976,
+      "rawRecordUTF8Bytes": 1172536,
+      "storageVersion": 1,
+      "singleChars": 481559,
+      "fiveChars": 2388264,
+      "fiveUTF16Bytes": 4776528,
+      "fiveUTF16BytesIncludingKey": 4776566
+    },
+    "fiveCharacterReductionPercent": 73.21
+  },
+  "aiModelCalls": 0,
+  "results": [
+    {
+      "name": "§5.1 · 完整 108 张多副模拟至过 A，每个用户决策及全部 AI 动作/结算字段齐全",
+      "passed": true
+    },
+    {
+      "name": "§5.2 · 分散抽查 20 决策，实际选择在 legalMoves 内或为 pass；所存出法逐一可识别/可压",
+      "passed": true
+    },
+    {
+      "name": "§5.3 · 同型更小可选未用：suboptimal 及中文解释",
+      "passed": true
+    },
+    {
+      "name": "§5.3 · 有普通牌却用炸弹：suboptimal 及中文解释",
+      "passed": true
+    },
+    {
+      "name": "§5.3 · 领出张数更少：costlier 及中文解释",
+      "passed": true
+    },
+    {
+      "name": "§5.3 · 一致/未触发：none 及中文解释",
+      "passed": true
+    },
+    {
+      "name": "§5.3 · pass：none 及中文解释",
+      "passed": true
+    },
+    {
+      "name": "§5.3 · 无参考：reference_unavailable 及中文解释",
+      "passed": true
+    },
+    {
+      "name": "机械口径 · none 不要求与参考相同，四大天王/同花顺均算炸弹；无参考优先",
+      "passed": true
+    },
+    {
+      "name": "§5.2 · 超 30 条：完整总数、实际实体/解释、偏离依据均保留，判定不受截断影响",
+      "passed": true
+    },
+    {
+      "name": "§5.2 · 手选等价的另一组实体，也必须出现于保存的合法出法",
+      "passed": true
+    },
+    {
+      "name": "§5.4 · 原 decide 的参考不改 Table、手牌、观察输入、随机源与注入洗牌种子",
+      "passed": true
+    },
+    {
+      "name": "参考容错 · undefined/非法返回/领出过牌/异物牌均记录 unavailable，仍可继续下一步",
+      "passed": true
+    },
+    {
+      "name": "记录隔离 · 选牌/失败不重复记，下一次轮到才重算；用时含 AI 等待",
+      "passed": true
+    },
+    {
+      "name": "§5.5 · JSON 格式/版本/教练说明齐全；Markdown 摘要/每副/逐点可读且不修改记录",
+      "passed": true
+    },
+    {
+      "name": "导出按钮的实际下载适配器生成正确 MIME/扩展名，释放 URL，不改内存",
+      "passed": true
+    },
+    {
+      "name": "§5.6 · 连存 7 场只留最近 5 场；乱序存入仍按开场时间淘汰，同场更新不重复",
+      "passed": true
+    },
+    {
+      "name": "存储容量与恢复 · 完整样本连存 5 场，字符数 ≤ 1,000,000，逐项还原且独立",
+      "passed": true
+    },
+    {
+      "name": "紧凑单场预算 · ≥ 11 副整场 ≤ 200,000 字符，牌为短字符串，不重复存可推导字段",
+      "passed": true
+    },
+    {
+      "name": "紧凑还原 · 108 实体/10/大小王/逢人配声明、前 8 条、原总数及三家张数逐项一致",
+      "passed": true
+    },
+    {
+      "name": "导出隔离 · 保存 5 场前后内存、JSON/Markdown 逐字不变，仍含全部 30 条与完整牌对象",
+      "passed": true
+    },
+    {
+      "name": "旧格式兼容 · 原始 JSON/v1 牌与出法字典可读，再保存迁移 v2，重复写入总数不缩水",
+      "passed": true
+    },
+    {
+      "name": "紧凑存储容错 · 坏牌码/字典引用/总数拒绝读取，超额不报已保存且完整内存仍可导出",
+      "passed": true
+    },
+    {
+      "name": "存储容错 · 不可用、坏 JSON、错误形状、配额不足均不丢内存也不中断对局",
+      "passed": true
+    },
+    {
+      "name": "§5.7 · DOM 摘要数字、按副分组、展开信息、偏离/炸弹筛选与导出按钮",
+      "passed": true
+    },
+    {
+      "name": "§5.7 · 实际 DOM + index/CSS 离线排版：320/375px 全部展开无横向溢出，桌面并排",
+      "passed": true
+    },
+    {
+      "name": "对局提示 · 思路开启才显示 suboptimal 中性提示，不弹窗、不打断，AI 理由保留",
+      "passed": true
+    },
+    {
+      "name": "重开与暂停 · 旧场保留为未完成、当前新场隔离、取消过时 AI，返回可继续",
+      "passed": true
+    },
+    {
+      "name": "实际 app 路由 · 无记录复盘禁用/直达回退，有记录开放；切换保留游戏与 G0 进度",
+      "passed": true
+    },
+    {
+      "name": "§5.8 · 硬边界：全部 engine/ai/match/G0 不变、无依赖，旧范围只放行 G5 接入",
+      "passed": true
+    },
+    {
+      "name": "§5.8 · 实际运行 G0 55 / G1 99 / G2 23 / G3 55 / G4 62，全部回归通过",
+      "passed": true
+    },
+    {
+      "name": "§5.8 · Poker-Lab 全目录 SHA-256 与本轮开工一致，含隐藏项/目录/符号链接",
+      "passed": true
+    },
+    {
+      "name": "存储收窄硬边界 · 仅 codec/store/G5测试/README/RECEIPT，Poker-Lab 与本轮新基线一致",
+      "passed": true
+    }
+  ]
+}

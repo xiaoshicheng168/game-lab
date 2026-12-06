@@ -1,0 +1,29 @@
+{
+  "matches": 5,
+  "dealsPerMatch": 11,
+  "decisionsPerMatch": 257,
+  "storageVersion": 2,
+  "fiveChars": 639747,
+  "fiveCharacterBudget": 1000000,
+  "fiveUTF16Bytes": 1279494,
+  "estimatedUTF16BytesIncludingKey": 1279532,
+  "retainedMovesPerDecision": 8,
+  "losslessExceptLegalMovesTail": true,
+  "singleChars": 127975,
+  "singleCharacterBudget": 200000,
+  "singleUTF16Bytes": 255950,
+  "before": {
+    "seed": 1194675265,
+    "deals": 11,
+    "decisions": 257,
+    "actions": 999,
+    "rawRecordChars": 1112976,
+    "rawRecordUTF8Bytes": 1172536,
+    "storageVersion": 1,
+    "singleChars": 481559,
+    "fiveChars": 2388264,
+    "fiveUTF16Bytes": 4776528,
+    "fiveUTF16BytesIncludingKey": 4776566
+  },
+  "fiveCharacterReductionPercent": 73.21
+}

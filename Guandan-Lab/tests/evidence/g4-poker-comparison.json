@@ -1,0 +1,14 @@
+{
+  "unchanged": true,
+  "beforeCapturedAt": "2026-11-28T09:21:20.358841+00:00",
+  "afterCapturedAt": "2026-11-28T14:11:36.207111+00:00",
+  "fileCountBefore": 35,
+  "fileCountAfter": 35,
+  "directoryCount": 3,
+  "symlinkCount": 0,
+  "beforeEntriesSha256": "6ec6336d7a972fffd45f1f591c221bb0ee479ecc3d5977304d12b9a08a0c53d6",
+  "afterEntriesSha256": "6ec6336d7a972fffd45f1f591c221bb0ee479ecc3d5977304d12b9a08a0c53d6",
+  "added": [],
+  "removed": [],
+  "changed": []
+}

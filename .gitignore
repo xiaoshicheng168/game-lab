@@ -1,0 +1,14 @@
+# 施工日志与生成物，不入库
+*.log
+Poker-Lab/browser-screenshots/
+Guandan-Lab/evidence/g4-results.json
+Guandan-Lab/evidence/g4-simulation.json
+node_modules/
+.DS_Store
+# 与两个训练室无关的本目录文件
+M01-*.md
+M02-*.md
+Poker-Lab-V01-*
+Poker-Lab-V02-*
+browser-screenshots/
+训练室入口/

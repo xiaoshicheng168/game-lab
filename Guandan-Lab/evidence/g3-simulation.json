@@ -1,0 +1,5134 @@
+{
+  "seed": 1196769614,
+  "deals": 200,
+  "stepLimit": 600,
+  "completed": 200,
+  "unresolved": [],
+  "illegal": [],
+  "overStepLimit": [],
+  "steps": [
+    87,
+    92,
+    96,
+    84,
+    92,
+    106,
+    105,
+    105,
+    90,
+    87,
+    89,
+    89,
+    95,
+    75,
+    94,
+    74,
+    97,
+    77,
+    87,
+    75,
+    78,
+    92,
+    90,
+    81,
+    81,
+    87,
+    80,
+    93,
+    78,
+    91,
+    81,
+    65,
+    101,
+    95,
+    72,
+    88,
+    79,
+    64,
+    74,
+    75,
+    91,
+    89,
+    75,
+    68,
+    84,
+    85,
+    93,
+    72,
+    79,
+    91,
+    91,
+    76,
+    102,
+    82,
+    84,
+    79,
+    82,
+    88,
+    73,
+    86,
+    77,
+    90,
+    108,
+    97,
+    88,
+    90,
+    108,
+    105,
+    78,
+    93,
+    89,
+    76,
+    96,
+    79,
+    94,
+    101,
+    107,
+    91,
+    55,
+    94,
+    90,
+    84,
+    71,
+    90,
+    87,
+    106,
+    77,
+    91,
+    87,
+    85,
+    79,
+    82,
+    85,
+    86,
+    85,
+    90,
+    96,
+    82,
+    83,
+    90,
+    87,
+    80,
+    77,
+    80,
+    110,
+    81,
+    79,
+    88,
+    92,
+    97,
+    102,
+    91,
+    82,
+    87,
+    78,
+    95,
+    75,
+    89,
+    91,
+    100,
+    96,
+    94,
+    78,
+    99,
+    82,
+    90,
+    94,
+    99,
+    111,
+    82,
+    90,
+    91,
+    80,
+    90,
+    95,
+    94,
+    107,
+    85,
+    87,
+    95,
+    98,
+    76,
+    115,
+    97,
+    86,
+    104,
+    91,
+    88,
+    92,
+    104,
+    81,
+    87,
+    82,
+    75,
+    86,
+    94,
+    101,
+    88,
+    97,
+    89,
+    85,
+    89,
+    80,
+    89,
+    79,
+    89,
+    80,
+    72,
+    78,
+    96,
+    105,
+    77,
+    95,
+    69,
+    94,
+    104,
+    100,
+    102,
+    105,
+    95,
+    92,
+    73,
+    98,
+    67,
+    88,
+    96,
+    106,
+    96,
+    81,
+    113,
+    88,
+    94,
+    89,
+    93,
+    70,
+    114,
+    78,
+    86,
+    71,
+    78
+  ],
+  "results": [
+    {
+      "game": 0,
+      "dealSeed": 1196769614,
+      "level": "2",
+      "steps": 87,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "game": 1,
+      "dealSeed": 2463444791,
+      "level": "3",
+      "steps": 92,
+      "result": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "finishOrder": [
+        3,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 2,
+      "dealSeed": 44587252,
+      "level": "4",
+      "steps": 96,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "game": 3,
+      "dealSeed": 249323413,
+      "level": "5",
+      "steps": 84,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 4,
+      "dealSeed": 2409980778,
+      "level": "6",
+      "steps": 92,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 5,
+      "dealSeed": 3213917443,
+      "level": "7",
+      "steps": 106,
+      "result": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "finishOrder": [
+        3,
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 6,
+      "dealSeed": 2691123760,
+      "level": "8",
+      "steps": 105,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 7,
+      "dealSeed": 2278989569,
+      "level": "9",
+      "steps": 105,
+      "result": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "finishOrder": [
+        0,
+        3,
+        2
+      ],
+      "remaining": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 8,
+      "dealSeed": 1323150022,
+      "level": "10",
+      "steps": 90,
+      "result": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "finishOrder": [
+        3,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 9,
+      "dealSeed": 1963401487,
+      "level": "J",
+      "steps": 87,
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "finishOrder": [
+        0,
+        1,
+        2
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "game": 10,
+      "dealSeed": 2026321580,
+      "level": "Q",
+      "steps": 89,
+      "result": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "finishOrder": [
+        1,
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 11,
+      "dealSeed": 1047757485,
+      "level": "K",
+      "steps": 89,
+      "result": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "finishOrder": [
+        3,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 12,
+      "dealSeed": 1725502306,
+      "level": "A",
+      "steps": 95,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 13,
+      "dealSeed": 800933723,
+      "level": "2",
+      "steps": 75,
+      "result": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "finishOrder": [
+        0,
+        1,
+        3
+      ],
+      "remaining": [
+        0,
+        0,
+        6,
+        0
+      ]
+    },
+    {
+      "game": 14,
+      "dealSeed": 229325416,
+      "level": "3",
+      "steps": 94,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        4
+      ]
+    },
+    {
+      "game": 15,
+      "dealSeed": 4017477273,
+      "level": "4",
+      "steps": 74,
+      "result": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "finishOrder": [
+        2,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 16,
+      "dealSeed": 2185353534,
+      "level": "5",
+      "steps": 97,
+      "result": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "finishOrder": [
+        2,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 17,
+      "dealSeed": 3351206887,
+      "level": "6",
+      "steps": 77,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "game": 18,
+      "dealSeed": 759935332,
+      "level": "7",
+      "steps": 87,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 19,
+      "dealSeed": 2833688261,
+      "level": "8",
+      "steps": 75,
+      "result": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "finishOrder": [
+        0,
+        2,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "game": 20,
+      "dealSeed": 2943187034,
+      "level": "9",
+      "steps": 78,
+      "result": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "finishOrder": [
+        2,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 21,
+      "dealSeed": 506333875,
+      "level": "10",
+      "steps": 92,
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "finishOrder": [
+        0,
+        1,
+        2
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 22,
+      "dealSeed": 2519873440,
+      "level": "J",
+      "steps": 90,
+      "result": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "finishOrder": [
+        0,
+        2,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 23,
+      "dealSeed": 1799438129,
+      "level": "Q",
+      "steps": 81,
+      "result": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "finishOrder": [
+        3,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 24,
+      "dealSeed": 3296242870,
+      "level": "K",
+      "steps": 81,
+      "result": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "finishOrder": [
+        0,
+        2,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        7
+      ]
+    },
+    {
+      "game": 25,
+      "dealSeed": 352993215,
+      "level": "A",
+      "steps": 87,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 26,
+      "dealSeed": 443918620,
+      "level": "2",
+      "steps": 80,
+      "result": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "finishOrder": [
+        2,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 27,
+      "dealSeed": 3269405661,
+      "level": "3",
+      "steps": 93,
+      "result": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "finishOrder": [
+        1,
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 28,
+      "dealSeed": 1218671186,
+      "level": "4",
+      "steps": 78,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "game": 29,
+      "dealSeed": 3175163659,
+      "level": "5",
+      "steps": 91,
+      "result": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "finishOrder": [
+        0,
+        1,
+        3
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 30,
+      "dealSeed": 506864088,
+      "level": "6",
+      "steps": 81,
+      "result": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "finishOrder": [
+        1,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "game": 31,
+      "dealSeed": 3852744905,
+      "level": "7",
+      "steps": 65,
+      "result": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "finishOrder": [
+        0,
+        3,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        15,
+        0
+      ]
+    },
+    {
+      "game": 32,
+      "dealSeed": 3740075310,
+      "level": "8",
+      "steps": 101,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        7
+      ]
+    },
+    {
+      "game": 33,
+      "dealSeed": 3875024023,
+      "level": "9",
+      "steps": 95,
+      "result": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "finishOrder": [
+        1,
+        2,
+        3
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 34,
+      "dealSeed": 2371419604,
+      "level": "10",
+      "steps": 72,
+      "result": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "finishOrder": [
+        1,
+        2,
+        3
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 35,
+      "dealSeed": 552235509,
+      "level": "J",
+      "steps": 88,
+      "result": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "finishOrder": [
+        1,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 36,
+      "dealSeed": 1844437322,
+      "level": "Q",
+      "steps": 79,
+      "result": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "finishOrder": [
+        3,
+        1,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        10,
+        0
+      ]
+    },
+    {
+      "game": 37,
+      "dealSeed": 2149121123,
+      "level": "K",
+      "steps": 64,
+      "result": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "finishOrder": [
+        3,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        9,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 38,
+      "dealSeed": 2760169744,
+      "level": "A",
+      "steps": 74,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "finishOrder": [
+        3,
+        1,
+        2
+      ],
+      "remaining": [
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 39,
+      "dealSeed": 2746098529,
+      "level": "2",
+      "steps": 75,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 40,
+      "dealSeed": 2164114086,
+      "level": "3",
+      "steps": 91,
+      "result": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "finishOrder": [
+        1,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 41,
+      "dealSeed": 1830650479,
+      "level": "4",
+      "steps": 89,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 42,
+      "dealSeed": 693997452,
+      "level": "5",
+      "steps": 75,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "finishOrder": [
+        3,
+        1,
+        2
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 43,
+      "dealSeed": 4042905869,
+      "level": "6",
+      "steps": 68,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 44,
+      "dealSeed": 2658903362,
+      "level": "7",
+      "steps": 84,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 45,
+      "dealSeed": 3357272763,
+      "level": "8",
+      "steps": 85,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        4
+      ]
+    },
+    {
+      "game": 46,
+      "dealSeed": 3992993096,
+      "level": "9",
+      "steps": 93,
+      "result": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "finishOrder": [
+        0,
+        1,
+        3
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 47,
+      "dealSeed": 2257739513,
+      "level": "10",
+      "steps": 72,
+      "result": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "finishOrder": [
+        2,
+        1,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        12
+      ]
+    },
+    {
+      "game": 48,
+      "dealSeed": 2407384350,
+      "level": "J",
+      "steps": 79,
+      "result": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "finishOrder": [
+        3,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 49,
+      "dealSeed": 2987565383,
+      "level": "Q",
+      "steps": 91,
+      "result": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "finishOrder": [
+        3,
+        2,
+        1
+      ],
+      "remaining": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 50,
+      "dealSeed": 3149872708,
+      "level": "K",
+      "steps": 91,
+      "result": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "finishOrder": [
+        2,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 51,
+      "dealSeed": 2212675877,
+      "level": "A",
+      "steps": 76,
+      "result": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "finishOrder": [
+        3,
+        1,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "game": 52,
+      "dealSeed": 3567492666,
+      "level": "2",
+      "steps": 102,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "game": 53,
+      "dealSeed": 578048531,
+      "level": "3",
+      "steps": 82,
+      "result": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "finishOrder": [
+        2,
+        1,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    {
+      "game": 54,
+      "dealSeed": 18755200,
+      "level": "4",
+      "steps": 84,
+      "result": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "finishOrder": [
+        3,
+        1,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 55,
+      "dealSeed": 1562921873,
+      "level": "5",
+      "steps": 79,
+      "result": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "finishOrder": [
+        2,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 56,
+      "dealSeed": 3291737238,
+      "level": "6",
+      "steps": 82,
+      "result": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "finishOrder": [
+        3,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "game": 57,
+      "dealSeed": 1626597663,
+      "level": "7",
+      "steps": 88,
+      "result": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "finishOrder": [
+        0,
+        3,
+        2
+      ],
+      "remaining": [
+        0,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 58,
+      "dealSeed": 3742231036,
+      "level": "8",
+      "steps": 73,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "game": 59,
+      "dealSeed": 3873344061,
+      "level": "9",
+      "steps": 86,
+      "result": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "finishOrder": [
+        1,
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "game": 60,
+      "dealSeed": 226012210,
+      "level": "10",
+      "steps": 77,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        12,
+        0
+      ]
+    },
+    {
+      "game": 61,
+      "dealSeed": 361796203,
+      "level": "J",
+      "steps": 90,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "game": 62,
+      "dealSeed": 1902677176,
+      "level": "Q",
+      "steps": 108,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 63,
+      "dealSeed": 1164658985,
+      "level": "K",
+      "steps": 97,
+      "result": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "finishOrder": [
+        2,
+        3,
+        1
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 64,
+      "dealSeed": 2639993102,
+      "level": "A",
+      "steps": 88,
+      "result": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "finishOrder": [
+        2,
+        1,
+        3
+      ],
+      "remaining": [
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 65,
+      "dealSeed": 451000823,
+      "level": "2",
+      "steps": 90,
+      "result": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "finishOrder": [
+        2,
+        3,
+        1
+      ],
+      "remaining": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 66,
+      "dealSeed": 1856860852,
+      "level": "3",
+      "steps": 108,
+      "result": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "finishOrder": [
+        2,
+        1,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "game": 67,
+      "dealSeed": 2366280789,
+      "level": "4",
+      "steps": 105,
+      "result": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "finishOrder": [
+        1,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 68,
+      "dealSeed": 541044522,
+      "level": "5",
+      "steps": 78,
+      "result": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "finishOrder": [
+        3,
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 69,
+      "dealSeed": 2124614595,
+      "level": "6",
+      "steps": 93,
+      "result": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "finishOrder": [
+        2,
+        1,
+        3
+      ],
+      "remaining": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 70,
+      "dealSeed": 2063415280,
+      "level": "7",
+      "steps": 89,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        11
+      ]
+    },
+    {
+      "game": 71,
+      "dealSeed": 502970305,
+      "level": "8",
+      "steps": 76,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 72,
+      "dealSeed": 2636262022,
+      "level": "9",
+      "steps": 96,
+      "result": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "finishOrder": [
+        3,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 73,
+      "dealSeed": 1551922127,
+      "level": "10",
+      "steps": 79,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 74,
+      "dealSeed": 3394615404,
+      "level": "J",
+      "steps": 94,
+      "result": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "finishOrder": [
+        3,
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 75,
+      "dealSeed": 149438317,
+      "level": "Q",
+      "steps": 101,
+      "result": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "finishOrder": [
+        2,
+        1,
+        3
+      ],
+      "remaining": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 76,
+      "dealSeed": 3857811234,
+      "level": "K",
+      "steps": 107,
+      "result": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "finishOrder": [
+        1,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "game": 77,
+      "dealSeed": 2132942363,
+      "level": "A",
+      "steps": 91,
+      "result": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "finishOrder": [
+        2,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 78,
+      "dealSeed": 3993899048,
+      "level": "2",
+      "steps": 55,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        9,
+        0
+      ]
+    },
+    {
+      "game": 79,
+      "dealSeed": 127530841,
+      "level": "3",
+      "steps": 94,
+      "result": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "finishOrder": [
+        0,
+        1,
+        3
+      ],
+      "remaining": [
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "game": 80,
+      "dealSeed": 3643539710,
+      "level": "4",
+      "steps": 90,
+      "result": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "finishOrder": [
+        3,
+        2,
+        1
+      ],
+      "remaining": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 81,
+      "dealSeed": 4084758183,
+      "level": "5",
+      "steps": 84,
+      "result": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "finishOrder": [
+        2,
+        1,
+        3
+      ],
+      "remaining": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 82,
+      "dealSeed": 3918699300,
+      "level": "6",
+      "steps": 71,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "game": 83,
+      "dealSeed": 3588025221,
+      "level": "7",
+      "steps": 90,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 84,
+      "dealSeed": 2965050394,
+      "level": "8",
+      "steps": 87,
+      "result": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "finishOrder": [
+        0,
+        3,
+        2
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 85,
+      "dealSeed": 4199033203,
+      "level": "9",
+      "steps": 106,
+      "result": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "finishOrder": [
+        1,
+        2,
+        3
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 86,
+      "dealSeed": 3932222816,
+      "level": "10",
+      "steps": 77,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 87,
+      "dealSeed": 4138756081,
+      "level": "J",
+      "steps": 91,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    {
+      "game": 88,
+      "dealSeed": 3658447990,
+      "level": "Q",
+      "steps": 87,
+      "result": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "finishOrder": [
+        0,
+        3,
+        2
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 89,
+      "dealSeed": 66462335,
+      "level": "K",
+      "steps": 85,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "finishOrder": [
+        3,
+        1,
+        2
+      ],
+      "remaining": [
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 90,
+      "dealSeed": 1061419740,
+      "level": "A",
+      "steps": 79,
+      "result": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "finishOrder": [
+        3,
+        2,
+        1
+      ],
+      "remaining": [
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 91,
+      "dealSeed": 833747101,
+      "level": "2",
+      "steps": 82,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 92,
+      "dealSeed": 326972946,
+      "level": "3",
+      "steps": 85,
+      "result": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "finishOrder": [
+        3,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 93,
+      "dealSeed": 2727579083,
+      "level": "4",
+      "steps": 86,
+      "result": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "finishOrder": [
+        2,
+        1,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "game": 94,
+      "dealSeed": 1792001944,
+      "level": "5",
+      "steps": 85,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "finishOrder": [
+        3,
+        1,
+        2
+      ],
+      "remaining": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 95,
+      "dealSeed": 1422485897,
+      "level": "6",
+      "steps": 90,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 96,
+      "dealSeed": 3403119854,
+      "level": "7",
+      "steps": 96,
+      "result": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "finishOrder": [
+        3,
+        1,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 97,
+      "dealSeed": 2653542231,
+      "level": "8",
+      "steps": 82,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 98,
+      "dealSeed": 1830664084,
+      "level": "9",
+      "steps": 83,
+      "result": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "finishOrder": [
+        2,
+        1,
+        3
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 99,
+      "dealSeed": 102024885,
+      "level": "10",
+      "steps": 90,
+      "result": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "finishOrder": [
+        1,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "game": 100,
+      "dealSeed": 4182560010,
+      "level": "J",
+      "steps": 87,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 101,
+      "dealSeed": 2537990947,
+      "level": "Q",
+      "steps": 80,
+      "result": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "finishOrder": [
+        0,
+        2,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "game": 102,
+      "dealSeed": 2697488080,
+      "level": "K",
+      "steps": 77,
+      "result": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "finishOrder": [
+        3,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        6,
+        0
+      ]
+    },
+    {
+      "game": 103,
+      "dealSeed": 2987678753,
+      "level": "A",
+      "steps": 80,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "game": 104,
+      "dealSeed": 4169327206,
+      "level": "2",
+      "steps": 110,
+      "result": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "finishOrder": [
+        1,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "game": 105,
+      "dealSeed": 3821532463,
+      "level": "3",
+      "steps": 81,
+      "result": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "finishOrder": [
+        3,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 106,
+      "dealSeed": 3341267276,
+      "level": "4",
+      "steps": 79,
+      "result": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "finishOrder": [
+        0,
+        1,
+        3
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 107,
+      "dealSeed": 3793139149,
+      "level": "5",
+      "steps": 88,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 108,
+      "dealSeed": 217233666,
+      "level": "6",
+      "steps": 92,
+      "result": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "finishOrder": [
+        2,
+        3,
+        1
+      ],
+      "remaining": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 109,
+      "dealSeed": 2447892859,
+      "level": "7",
+      "steps": 97,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 110,
+      "dealSeed": 533508872,
+      "level": "8",
+      "steps": 102,
+      "result": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "finishOrder": [
+        2,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 111,
+      "dealSeed": 2263130041,
+      "level": "9",
+      "steps": 91,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 112,
+      "dealSeed": 2709818590,
+      "level": "10",
+      "steps": 82,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 113,
+      "dealSeed": 3179863047,
+      "level": "J",
+      "steps": 87,
+      "result": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "finishOrder": [
+        1,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 114,
+      "dealSeed": 2805843972,
+      "level": "Q",
+      "steps": 78,
+      "result": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "finishOrder": [
+        1,
+        3,
+        2
+      ],
+      "remaining": [
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 115,
+      "dealSeed": 61679077,
+      "level": "K",
+      "steps": 95,
+      "result": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "finishOrder": [
+        0,
+        3,
+        2
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 116,
+      "dealSeed": 1886116346,
+      "level": "A",
+      "steps": 75,
+      "result": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "finishOrder": [
+        1,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        0,
+        4,
+        0
+      ]
+    },
+    {
+      "game": 117,
+      "dealSeed": 2747371731,
+      "level": "2",
+      "steps": 89,
+      "result": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "finishOrder": [
+        1,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "game": 118,
+      "dealSeed": 3639774272,
+      "level": "3",
+      "steps": 91,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 119,
+      "dealSeed": 87135313,
+      "level": "4",
+      "steps": 100,
+      "result": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "finishOrder": [
+        1,
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 120,
+      "dealSeed": 356736086,
+      "level": "5",
+      "steps": 96,
+      "result": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "finishOrder": [
+        0,
+        3,
+        2
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 121,
+      "dealSeed": 547941343,
+      "level": "6",
+      "steps": 94,
+      "result": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "finishOrder": [
+        1,
+        3,
+        2
+      ],
+      "remaining": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 122,
+      "dealSeed": 2425347004,
+      "level": "7",
+      "steps": 78,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 123,
+      "dealSeed": 1899067133,
+      "level": "8",
+      "steps": 99,
+      "result": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "finishOrder": [
+        1,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 124,
+      "dealSeed": 3295219698,
+      "level": "9",
+      "steps": 82,
+      "result": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "finishOrder": [
+        2,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 125,
+      "dealSeed": 2204244267,
+      "level": "10",
+      "steps": 90,
+      "result": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "finishOrder": [
+        1,
+        2,
+        3
+      ],
+      "remaining": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 126,
+      "dealSeed": 3865301624,
+      "level": "J",
+      "steps": 94,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "finishOrder": [
+        3,
+        1,
+        2
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 127,
+      "dealSeed": 4195785193,
+      "level": "Q",
+      "steps": 99,
+      "result": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "finishOrder": [
+        3,
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 128,
+      "dealSeed": 597307598,
+      "level": "K",
+      "steps": 111,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "finishOrder": [
+        3,
+        1,
+        2
+      ],
+      "remaining": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 129,
+      "dealSeed": 3832054967,
+      "level": "A",
+      "steps": 82,
+      "result": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "finishOrder": [
+        2,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 130,
+      "dealSeed": 589417588,
+      "level": "2",
+      "steps": 90,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "finishOrder": [
+        3,
+        1,
+        2
+      ],
+      "remaining": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 131,
+      "dealSeed": 585173269,
+      "level": "3",
+      "steps": 91,
+      "result": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "finishOrder": [
+        2,
+        1,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "game": 132,
+      "dealSeed": 2144287466,
+      "level": "4",
+      "steps": 80,
+      "result": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "finishOrder": [
+        2,
+        1,
+        3
+      ],
+      "remaining": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 133,
+      "dealSeed": 1780210307,
+      "level": "5",
+      "steps": 90,
+      "result": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "finishOrder": [
+        2,
+        1,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 134,
+      "dealSeed": 652109232,
+      "level": "6",
+      "steps": 95,
+      "result": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "finishOrder": [
+        0,
+        2,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "game": 135,
+      "dealSeed": 3209891969,
+      "level": "7",
+      "steps": 94,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 136,
+      "dealSeed": 3696749126,
+      "level": "8",
+      "steps": 107,
+      "result": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "finishOrder": [
+        2,
+        3,
+        1
+      ],
+      "remaining": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 137,
+      "dealSeed": 663488143,
+      "level": "9",
+      "steps": 85,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 138,
+      "dealSeed": 3746265644,
+      "level": "10",
+      "steps": 87,
+      "result": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "finishOrder": [
+        2,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 139,
+      "dealSeed": 1012743213,
+      "level": "J",
+      "steps": 95,
+      "result": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "finishOrder": [
+        3,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 140,
+      "dealSeed": 2536979170,
+      "level": "Q",
+      "steps": 98,
+      "result": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "finishOrder": [
+        3,
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 141,
+      "dealSeed": 2172990683,
+      "level": "K",
+      "steps": 76,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "finishOrder": [
+        3,
+        1,
+        2
+      ],
+      "remaining": [
+        15,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 142,
+      "dealSeed": 2838767080,
+      "level": "A",
+      "steps": 115,
+      "result": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "finishOrder": [
+        1,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 143,
+      "dealSeed": 1019893785,
+      "level": "2",
+      "steps": 97,
+      "result": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "finishOrder": [
+        0,
+        1,
+        3
+      ],
+      "remaining": [
+        0,
+        0,
+        4,
+        0
+      ]
+    },
+    {
+      "game": 144,
+      "dealSeed": 2663344318,
+      "level": "3",
+      "steps": 86,
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "finishOrder": [
+        0,
+        1,
+        2
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 145,
+      "dealSeed": 1172033895,
+      "level": "4",
+      "steps": 104,
+      "result": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "finishOrder": [
+        3,
+        1,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "game": 146,
+      "dealSeed": 3107505380,
+      "level": "5",
+      "steps": 91,
+      "result": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "finishOrder": [
+        0,
+        1,
+        3
+      ],
+      "remaining": [
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "game": 147,
+      "dealSeed": 1445687365,
+      "level": "6",
+      "steps": 88,
+      "result": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "finishOrder": [
+        0,
+        3,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 148,
+      "dealSeed": 1953361882,
+      "level": "7",
+      "steps": 92,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "finishOrder": [
+        3,
+        1,
+        2
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 149,
+      "dealSeed": 3774384179,
+      "level": "8",
+      "steps": 104,
+      "result": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "finishOrder": [
+        3,
+        2,
+        1
+      ],
+      "remaining": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 150,
+      "dealSeed": 3888837408,
+      "level": "9",
+      "steps": 81,
+      "result": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "finishOrder": [
+        0,
+        3,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "game": 151,
+      "dealSeed": 4194554033,
+      "level": "10",
+      "steps": 87,
+      "result": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "finishOrder": [
+        1,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 152,
+      "dealSeed": 2030537782,
+      "level": "J",
+      "steps": 82,
+      "result": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "finishOrder": [
+        3,
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 153,
+      "dealSeed": 1571046719,
+      "level": "Q",
+      "steps": 75,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        4
+      ]
+    },
+    {
+      "game": 154,
+      "dealSeed": 2087292060,
+      "level": "K",
+      "steps": 86,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        11
+      ]
+    },
+    {
+      "game": 155,
+      "dealSeed": 3610576221,
+      "level": "A",
+      "steps": 94,
+      "result": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "finishOrder": [
+        1,
+        3,
+        2
+      ],
+      "remaining": [
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 156,
+      "dealSeed": 1039415762,
+      "level": "2",
+      "steps": 101,
+      "result": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "finishOrder": [
+        0,
+        3,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "game": 157,
+      "dealSeed": 454309003,
+      "level": "3",
+      "steps": 88,
+      "result": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "finishOrder": [
+        1,
+        2,
+        3
+      ],
+      "remaining": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 158,
+      "dealSeed": 3558649176,
+      "level": "4",
+      "steps": 97,
+      "result": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "finishOrder": [
+        3,
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 159,
+      "dealSeed": 1068161609,
+      "level": "5",
+      "steps": 89,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "game": 160,
+      "dealSeed": 3621467310,
+      "level": "6",
+      "steps": 85,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 161,
+      "dealSeed": 1698021911,
+      "level": "7",
+      "steps": 89,
+      "result": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "finishOrder": [
+        3,
+        1,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "game": 162,
+      "dealSeed": 4281446740,
+      "level": "8",
+      "steps": 80,
+      "result": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "finishOrder": [
+        0,
+        1,
+        3
+      ],
+      "remaining": [
+        0,
+        0,
+        7,
+        0
+      ]
+    },
+    {
+      "game": 163,
+      "dealSeed": 1581734773,
+      "level": "9",
+      "steps": 89,
+      "result": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "finishOrder": [
+        1,
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "game": 164,
+      "dealSeed": 1853814986,
+      "level": "10",
+      "steps": 79,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 165,
+      "dealSeed": 1530567139,
+      "level": "J",
+      "steps": 89,
+      "result": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "finishOrder": [
+        2,
+        1,
+        3
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 166,
+      "dealSeed": 2989962384,
+      "level": "Q",
+      "steps": 80,
+      "result": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "finishOrder": [
+        1,
+        3,
+        2
+      ],
+      "remaining": [
+        10,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 167,
+      "dealSeed": 1225708769,
+      "level": "K",
+      "steps": 72,
+      "result": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "finishOrder": [
+        2,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 168,
+      "dealSeed": 2245607974,
+      "level": "A",
+      "steps": 78,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        14,
+        0
+      ]
+    },
+    {
+      "game": 169,
+      "dealSeed": 3496257519,
+      "level": "2",
+      "steps": 96,
+      "result": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "finishOrder": [
+        1,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "game": 170,
+      "dealSeed": 641274636,
+      "level": "3",
+      "steps": 105,
+      "result": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "finishOrder": [
+        1,
+        0,
+        2
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 171,
+      "dealSeed": 999543437,
+      "level": "4",
+      "steps": 77,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 172,
+      "dealSeed": 3161918658,
+      "level": "5",
+      "steps": 95,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 173,
+      "dealSeed": 319952955,
+      "level": "6",
+      "steps": 69,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "finishOrder": [
+        3,
+        1,
+        2
+      ],
+      "remaining": [
+        6,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 174,
+      "dealSeed": 3292293320,
+      "level": "7",
+      "steps": 94,
+      "result": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "finishOrder": [
+        1,
+        3,
+        2
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 175,
+      "dealSeed": 2242060409,
+      "level": "8",
+      "steps": 104,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "game": 176,
+      "dealSeed": 4212429982,
+      "level": "9",
+      "steps": 100,
+      "result": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "finishOrder": [
+        2,
+        1,
+        3
+      ],
+      "remaining": [
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 177,
+      "dealSeed": 3322500807,
+      "level": "10",
+      "steps": 102,
+      "result": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "finishOrder": [
+        2,
+        1,
+        3
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 178,
+      "dealSeed": 3086717380,
+      "level": "J",
+      "steps": 105,
+      "result": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "finishOrder": [
+        3,
+        2,
+        0
+      ],
+      "remaining": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 179,
+      "dealSeed": 4197436069,
+      "level": "Q",
+      "steps": 95,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "finishOrder": [
+        3,
+        1,
+        2
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 180,
+      "dealSeed": 1366906298,
+      "level": "K",
+      "steps": 92,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "finishOrder": [
+        3,
+        1,
+        2
+      ],
+      "remaining": [
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 181,
+      "dealSeed": 939855763,
+      "level": "A",
+      "steps": 73,
+      "result": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "finishOrder": [
+        1,
+        3,
+        2
+      ],
+      "remaining": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 182,
+      "dealSeed": 3319933440,
+      "level": "2",
+      "steps": 98,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 183,
+      "dealSeed": 3934199057,
+      "level": "3",
+      "steps": 67,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        7
+      ]
+    },
+    {
+      "game": 184,
+      "dealSeed": 4237560854,
+      "level": "4",
+      "steps": 88,
+      "result": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "finishOrder": [
+        3,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "game": 185,
+      "dealSeed": 3850383007,
+      "level": "5",
+      "steps": 96,
+      "result": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "finishOrder": [
+        2,
+        0,
+        1
+      ],
+      "remaining": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "game": 186,
+      "dealSeed": 4787580,
+      "level": "6",
+      "steps": 106,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "game": 187,
+      "dealSeed": 4187268029,
+      "level": "7",
+      "steps": 96,
+      "result": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "finishOrder": [
+        2,
+        0,
+        3
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 188,
+      "dealSeed": 1373025202,
+      "level": "8",
+      "steps": 81,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        16,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 189,
+      "dealSeed": 281141227,
+      "level": "9",
+      "steps": 113,
+      "result": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "finishOrder": [
+        3,
+        2,
+        1
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 190,
+      "dealSeed": 938629176,
+      "level": "10",
+      "steps": 88,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 191,
+      "dealSeed": 1407068841,
+      "level": "J",
+      "steps": 94,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "finishOrder": [
+        3,
+        1,
+        2
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 192,
+      "dealSeed": 2345830542,
+      "level": "Q",
+      "steps": 89,
+      "result": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "finishOrder": [
+        3,
+        1,
+        2
+      ],
+      "remaining": [
+        11,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 193,
+      "dealSeed": 2619969399,
+      "level": "K",
+      "steps": 93,
+      "result": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "finishOrder": [
+        2,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 194,
+      "dealSeed": 1137010228,
+      "level": "A",
+      "steps": 70,
+      "result": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "finishOrder": [
+        2,
+        1,
+        3
+      ],
+      "remaining": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 195,
+      "dealSeed": 387956181,
+      "level": "2",
+      "steps": 114,
+      "result": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "finishOrder": [
+        0,
+        2,
+        3
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 196,
+      "dealSeed": 3021211306,
+      "level": "3",
+      "steps": 78,
+      "result": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "finishOrder": [
+        2,
+        1,
+        3
+      ],
+      "remaining": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 197,
+      "dealSeed": 2461722947,
+      "level": "4",
+      "steps": 86,
+      "result": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "finishOrder": [
+        2,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "game": 198,
+      "dealSeed": 2076889968,
+      "level": "5",
+      "steps": 71,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        4,
+        0
+      ]
+    },
+    {
+      "game": 199,
+      "dealSeed": 4137658689,
+      "level": "6",
+      "steps": 78,
+      "result": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "finishOrder": [
+        1,
+        3,
+        0
+      ],
+      "remaining": [
+        0,
+        0,
+        9,
+        0
+      ]
+    }
+  ],
+  "windFallbacks": [
+    {
+      "game": 0,
+      "step": 81,
+      "lastSeat": 3,
+      "leadSeat": 0
+    },
+    {
+      "game": 2,
+      "step": 94,
+      "lastSeat": 3,
+      "leadSeat": 0
+    },
+    {
+      "game": 4,
+      "step": 88,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 17,
+      "step": 75,
+      "lastSeat": 0,
+      "leadSeat": 1
+    },
+    {
+      "game": 18,
+      "step": 85,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 20,
+      "step": 71,
+      "lastSeat": 0,
+      "leadSeat": 1
+    },
+    {
+      "game": 22,
+      "step": 85,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 28,
+      "step": 76,
+      "lastSeat": 3,
+      "leadSeat": 0
+    },
+    {
+      "game": 32,
+      "step": 97,
+      "lastSeat": 0,
+      "leadSeat": 1
+    },
+    {
+      "game": 36,
+      "step": 74,
+      "lastSeat": 1,
+      "leadSeat": 2
+    },
+    {
+      "game": 43,
+      "step": 64,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 44,
+      "step": 78,
+      "lastSeat": 3,
+      "leadSeat": 0
+    },
+    {
+      "game": 52,
+      "step": 100,
+      "lastSeat": 0,
+      "leadSeat": 1
+    },
+    {
+      "game": 55,
+      "step": 70,
+      "lastSeat": 0,
+      "leadSeat": 1
+    },
+    {
+      "game": 60,
+      "step": 73,
+      "lastSeat": 3,
+      "leadSeat": 0
+    },
+    {
+      "game": 61,
+      "step": 86,
+      "lastSeat": 0,
+      "leadSeat": 1
+    },
+    {
+      "game": 62,
+      "step": 106,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 70,
+      "step": 83,
+      "lastSeat": 0,
+      "leadSeat": 1
+    },
+    {
+      "game": 73,
+      "step": 77,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 82,
+      "step": 69,
+      "lastSeat": 0,
+      "leadSeat": 1
+    },
+    {
+      "game": 83,
+      "step": 88,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 86,
+      "step": 75,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 87,
+      "step": 89,
+      "lastSeat": 0,
+      "leadSeat": 1
+    },
+    {
+      "game": 91,
+      "step": 76,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 94,
+      "step": 81,
+      "lastSeat": 1,
+      "leadSeat": 2
+    },
+    {
+      "game": 95,
+      "step": 80,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 96,
+      "step": 93,
+      "lastSeat": 1,
+      "leadSeat": 2
+    },
+    {
+      "game": 97,
+      "step": 78,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 100,
+      "step": 79,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 112,
+      "step": 78,
+      "lastSeat": 0,
+      "leadSeat": 1
+    },
+    {
+      "game": 118,
+      "step": 83,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 121,
+      "step": 91,
+      "lastSeat": 3,
+      "leadSeat": 0
+    },
+    {
+      "game": 122,
+      "step": 72,
+      "lastSeat": 3,
+      "leadSeat": 0
+    },
+    {
+      "game": 126,
+      "step": 92,
+      "lastSeat": 1,
+      "leadSeat": 2
+    },
+    {
+      "game": 128,
+      "step": 107,
+      "lastSeat": 1,
+      "leadSeat": 2
+    },
+    {
+      "game": 130,
+      "step": 86,
+      "lastSeat": 1,
+      "leadSeat": 2
+    },
+    {
+      "game": 137,
+      "step": 83,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 141,
+      "step": 60,
+      "lastSeat": 1,
+      "leadSeat": 2
+    },
+    {
+      "game": 160,
+      "step": 83,
+      "lastSeat": 3,
+      "leadSeat": 0
+    },
+    {
+      "game": 171,
+      "step": 69,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 175,
+      "step": 100,
+      "lastSeat": 0,
+      "leadSeat": 1
+    },
+    {
+      "game": 179,
+      "step": 89,
+      "lastSeat": 1,
+      "leadSeat": 2
+    },
+    {
+      "game": 182,
+      "step": 92,
+      "lastSeat": 2,
+      "leadSeat": 3
+    },
+    {
+      "game": 183,
+      "step": 59,
+      "lastSeat": 0,
+      "leadSeat": 1
+    },
+    {
+      "game": 185,
+      "step": 94,
+      "lastSeat": 0,
+      "leadSeat": 1
+    },
+    {
+      "game": 186,
+      "step": 100,
+      "lastSeat": 3,
+      "leadSeat": 0
+    },
+    {
+      "game": 187,
+      "step": 89,
+      "lastSeat": 0,
+      "leadSeat": 1
+    },
+    {
+      "game": 191,
+      "step": 90,
+      "lastSeat": 1,
+      "leadSeat": 2
+    },
+    {
+      "game": 192,
+      "step": 83,
+      "lastSeat": 1,
+      "leadSeat": 2
+    },
+    {
+      "game": 198,
+      "step": 67,
+      "lastSeat": 3,
+      "leadSeat": 0
+    }
+  ],
+  "decisions": 17638,
+  "plays": 8282,
+  "passes": 9356,
+  "reasons": 17638,
+  "timeouts": 0,
+  "metrics": {
+    "samples": 17638,
+    "meanMs": 0.46245966793287163,
+    "p50Ms": 0.2859579999999369,
+    "p95Ms": 1.38412500000004,
+    "p99Ms": 1.8080829999998969,
+    "maxMs": 8.714332999999897,
+    "over200Ms": 0,
+    "timeoutFallbacks": 0,
+    "maxSteps": 115
+  },
+  "engineUnmodified": true,
+  "engineChanges": [],
+  "ruleAdjudication": "R-接风-1（此前业务方核定，本轮原样保留）"
+}

@@ -1,0 +1,184 @@
+{
+  "scope": "Offline static file and direct Python handler checks; no server startup, HTTP or browser verification.",
+  "executedAt": "2026-12-05T22:05:02.216032+00:00",
+  "pythonVersion": "3.12.10",
+  "totals": {
+    "checks": 4,
+    "passed": 4
+  },
+  "checks": [
+    {
+      "label": "Python AST syntax",
+      "passed": true,
+      "detail": [
+        "server.py",
+        "tests/check-files.py"
+      ]
+    },
+    {
+      "label": "HTML resources, delivery document links, JavaScript imports and static IDs",
+      "passed": true,
+      "detail": [
+        "index.html -> ./favicon.svg",
+        "index.html -> ./styles.css",
+        "index.html -> ./js/app.js",
+        "index.html -> ./README.md",
+        "tests/browser.html -> ../favicon.svg",
+        "tests/browser.html -> ../styles.css",
+        "tests/browser.html -> ./browser.js",
+        "js/ai.js -> ./cards.js",
+        "js/ai.js -> ./equity.js",
+        "js/app.js -> ./questions.js",
+        "js/app.js -> ./engine.js",
+        "js/app.js -> ./storage.js",
+        "js/app.js -> ./reports.js",
+        "js/app.js -> ./learning.js",
+        "js/app.js -> ./rules-view.js",
+        "js/app.js -> ./play-view.js",
+        "js/equity.js -> ./cards.js",
+        "js/equity.js -> ./evaluator.js",
+        "js/evaluator.js -> ./cards.js",
+        "js/learning.js -> ./questions.js",
+        "js/learning.js -> ./engine.js",
+        "js/play-engine.js -> ./cards.js",
+        "js/play-engine.js -> ./evaluator.js",
+        "js/play-session.js -> ./play-engine.js",
+        "js/play-session.js -> ./ai.js",
+        "js/play-session.js -> ./cards.js",
+        "js/play-session.js -> ./equity.js",
+        "js/play-view.js -> ./play-session.js",
+        "js/play-view.js -> ./play-engine.js",
+        "js/play-view.js -> ./cards.js",
+        "js/reports.js -> ./engine.js",
+        "js/reports.js -> ./questions.js",
+        "js/reports.js -> ./learning.js",
+        "js/rules-view.js -> ./engine.js",
+        "js/rules-view.js -> ./questions.js",
+        "js/rules-view.js -> ./rules.js",
+        "js/rules.js -> ./engine.js",
+        "js/rules.js -> ./questions.js",
+        "tests/browser.js -> ./engine-tests.js",
+        "tests/browser.js -> ../js/storage.js",
+        "tests/browser.js -> ../js/reports.js",
+        "tests/engine-tests.js -> ../js/questions.js",
+        "tests/engine-tests.js -> ../js/engine.js",
+        "tests/engine-tests.js -> ../js/reports.js",
+        "tests/h1-fix-browser.js -> ../js/storage.js",
+        "tests/h1-fix-browser.js -> ../js/play-session.js",
+        "tests/h1-fix-browser.js -> ../js/play-view.js",
+        "README.md -> ./DELIVERY.md",
+        "README.md -> ./RECEIPT.md",
+        "README.md -> ./DELIVERY.md#供-game-theory-coach-阅读的交接说明",
+        "DELIVERY.md -> ./index.html",
+        "DELIVERY.md -> ./styles.css",
+        "DELIVERY.md -> ./js/app.js",
+        "DELIVERY.md -> ./favicon.svg",
+        "DELIVERY.md -> ./js/questions.js",
+        "DELIVERY.md -> ./js/questions.js",
+        "DELIVERY.md -> ./js/app.js",
+        "DELIVERY.md -> ./js/engine.js",
+        "DELIVERY.md -> ./js/app.js",
+        "DELIVERY.md -> ./js/engine.js",
+        "DELIVERY.md -> ./js/app.js",
+        "DELIVERY.md -> ./js/engine.js",
+        "DELIVERY.md -> ./js/app.js",
+        "DELIVERY.md -> ./js/engine.js",
+        "DELIVERY.md -> ./js/app.js",
+        "DELIVERY.md -> ./js/storage.js",
+        "DELIVERY.md -> ./js/app.js",
+        "DELIVERY.md -> ./js/reports.js",
+        "DELIVERY.md -> ./server.py",
+        "DELIVERY.md -> ./README.md",
+        "DELIVERY.md -> ./DELIVERY.md",
+        "DELIVERY.md -> ./tests/evidence/engine-results.json",
+        "DELIVERY.md -> ./tests/evidence/file-results.json",
+        "DELIVERY.md -> ./tests/run-engine.mjs",
+        "DELIVERY.md -> ./tests/check-files.py",
+        "DELIVERY.md -> ./tests/engine-tests.js",
+        "DELIVERY.md -> ./tests/browser.js",
+        "DELIVERY.md -> ./tests/browser.html",
+        "DELIVERY.md -> ./README.md"
+      ]
+    },
+    {
+      "label": "Static server hidden/traversal/directory-list guards (offline)",
+      "passed": true,
+      "detail": {
+        "method": "Direct handler calls; no sockets opened, no HTTP request performed.",
+        "rejections": [
+          [
+            403,
+            "Hidden paths are not served"
+          ],
+          [
+            403,
+            "Hidden paths are not served"
+          ],
+          [
+            403,
+            "Hidden paths are not served"
+          ],
+          [
+            403,
+            "Directory listing is disabled"
+          ]
+        ]
+      }
+    },
+    {
+      "label": "Project files resolve inside Poker-Lab without file symlinks",
+      "passed": true,
+      "detail": {
+        "root": "/Users/xiaoshicheng168/OpenBot/Agents/agent-cb8bea18-527f-4e3a-8cf9-cab0ccbbc3cb/Poker-Lab",
+        "filesChecked": 48
+      }
+    }
+  ],
+  "productManifest": [
+    {
+      "path": "index.html",
+      "bytes": 4773,
+      "sha256": "b298022bec4b49dcb718a548974951404ab398848c9064ed70e1ecb9c390acae"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 40477,
+      "sha256": "3d68d381eabedf7bdaa13a82f9107273e144b13f315426a1dd027e70fe37d568"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 240,
+      "sha256": "39bf8f33583d8fb5fc3bcf97f6a2d86da7e128e4286df6c8c15b6dbc4c585cb9"
+    },
+    {
+      "path": "server.py",
+      "bytes": 2564,
+      "sha256": "47125f8198018d70a8b5dc2f7cfd1acf5c5000af18deb5e5cb6d7b3eca838356"
+    },
+    {
+      "path": "js/app.js",
+      "bytes": 48020,
+      "sha256": "bff3932c6dd083d2881efc3e03049fadbabbf6a6f7a276cc57534922039d5cac"
+    },
+    {
+      "path": "js/engine.js",
+      "bytes": 7594,
+      "sha256": "289c5d52579fa971906f0d71b68a3e3bde727a5e7bf4db6f9f8831dcc65e47dd"
+    },
+    {
+      "path": "js/questions.js",
+      "bytes": 40825,
+      "sha256": "6965dfbcf5e0167569056776af534e80dd99d4bb66d7d6089e735e398c259ac5"
+    },
+    {
+      "path": "js/storage.js",
+      "bytes": 3368,
+      "sha256": "54ac6ef23ebad34495eaa3be826de5a494c59dd8e26598acd32f9ed0b45babf9"
+    },
+    {
+      "path": "js/reports.js",
+      "bytes": 8702,
+      "sha256": "8bfece9c58129d3774440229c891b7e7ab5b92db3b611293fe51173c94dea672"
+    }
+  ]
+}

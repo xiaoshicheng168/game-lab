@@ -1,0 +1,91 @@
+{
+  "scope": "P2 final file scope versus pre-edit snapshot; all writes within Poker-Lab. Manifest excludes this report itself.",
+  "executedAt": "2026-11-27T23:57:46.348602+00:00",
+  "changed": [
+    "README.md",
+    "RECEIPT.md",
+    "js/app.js",
+    "js/reports.js",
+    "styles.css",
+    "tests/evidence/engine-results.json",
+    "tests/evidence/file-results.json",
+    "tests/evidence/p1-results.json",
+    "tests/run-p1.mjs"
+  ],
+  "added": [
+    "js/learning.js",
+    "tests/evidence/p2-baseline.json",
+    "tests/evidence/p2-files.json",
+    "tests/evidence/p2-results.json",
+    "tests/evidence/p2-sample-report.json",
+    "tests/evidence/p2-sample-report.md",
+    "tests/run-p2.mjs"
+  ],
+  "deleted": [],
+  "protectedUnchanged": [
+    "js/questions.js",
+    "js/engine.js",
+    "js/storage.js",
+    "server.py",
+    "tests/engine-tests.js",
+    "tests/browser.js",
+    "tests/run-engine.mjs",
+    "tests/check-files.py",
+    "DELIVERY.md"
+  ],
+  "productFilesMatchPostTestManifest": true,
+  "p1ReceiptUnchanged": true,
+  "checks": {
+    "engine-results": {
+      "tests": 49,
+      "passed": 49,
+      "failed": 0,
+      "syntaxFiles": 11,
+      "syntaxPassed": 11
+    },
+    "p1-results": {
+      "tests": 49,
+      "passed": 49,
+      "failed": 0
+    },
+    "p2-results": {
+      "tests": 16,
+      "passed": 16,
+      "failed": 0
+    },
+    "file-results": {
+      "checks": 4,
+      "passed": 4
+    }
+  },
+  "files": {
+    "DELIVERY.md": "a8b16193acb80d59155fd9e215b435fe3f5281cdb01267f28bcbe1256ad10af3",
+    "README.md": "2f6e9318e7102a10a8503b3fdc60c94416164fd3c3dd293993f1ea837f6e8969",
+    "RECEIPT.md": "1561fdff6aebf7186f177adc9cd8ba792c57d3999a9dd907168a4c3952c38795",
+    "favicon.svg": "39bf8f33583d8fb5fc3bcf97f6a2d86da7e128e4286df6c8c15b6dbc4c585cb9",
+    "index.html": "2d7427cd4f7134c21faf79df94f55ca5175716b80e722416bfbe7487ec87cbec",
+    "js/app.js": "12920bb0c25df9b90feb4c0a7381b78e16f460ca99d632c94aca95990b7cf28b",
+    "js/engine.js": "3ab99201dffe1715b987ede488339b2a6b54aed1f53929650d8a5afbccf96608",
+    "js/learning.js": "2f9a44b24a95166f8efa03e755bdd01a9d8c37452af436ce89a0aec112a0176d",
+    "js/questions.js": "60bb9007a52b19f4d64b17a5547391feae312016c67ed830c2bdb3543db2524c",
+    "js/reports.js": "2fde654787e93a85063883be880e8c939995938f4eab71977fddd26e93410234",
+    "js/storage.js": "21eb44c80b82c1cf1164433af174c006037a44cc75d3bbe901d135c273d21a64",
+    "server.py": "47125f8198018d70a8b5dc2f7cfd1acf5c5000af18deb5e5cb6d7b3eca838356",
+    "styles.css": "11ca4021844efd82a7ea506cf7405daeb20c0c800f0a1663f881e75f0e64383e",
+    "tests/browser.html": "e3babcbf18ca3c003309710b188c25d55c964e8de8ef5be1aed88c25652fc041",
+    "tests/browser.js": "dc340e0ba38dd36b3acaaf2fa8aabe61069084024b67ab2509bba5ae2818765a",
+    "tests/check-files.py": "ba380e593e58c6d944981d335d702c076edd95867d585c360c70fbc4cd14ca77",
+    "tests/engine-tests.js": "568a5d17152ad629e177529dd05193d7732e1785ca14ac427f1fc77f76860f06",
+    "tests/evidence/engine-results.json": "d8b845fb4eb19777a06c2c5c0fbb41515c2d5b6fd0c655e45a6e02c903992966",
+    "tests/evidence/file-results.json": "7c38a9833fc384f29709b65946c2a540759b983e6e14f9841a0908dc8bea3560",
+    "tests/evidence/p1-baseline.json": "dfffbc13f9897cded0730303f2c736d0c18fae9f94a070522478bc5623a2b69b",
+    "tests/evidence/p1-results.json": "c2a545870be867fa62a02fbe3eadab9c27476457c20bbee121161f6ad69eb17e",
+    "tests/evidence/p2-baseline.json": "adeb1029b88f5a967c4422929fddf4926bec1d5819566768ba2d1b64e286d931",
+    "tests/evidence/p2-results.json": "e97d7d15c74753d94ef223576eb135f8b73dda31fc10cf7e23be0f2089c8a50c",
+    "tests/evidence/p2-sample-report.json": "9823ecc5abbbd633612443f1404bb22b85d42f44e88dacf9c864aab2750be3de",
+    "tests/evidence/p2-sample-report.md": "ff0b9a99b667c7138c48a426aa1abd48e0f79e40848f4b887b3d763660c2e61b",
+    "tests/run-engine.mjs": "12615baac89a2278ef129750933ad951a6dbbe27f3658398c432a281615d5380",
+    "tests/run-p1.mjs": "a7cae400ec36a65d466bd3a4806a7d4b0a736f15c8d7f96b4e55012260f5e401",
+    "tests/run-p2.mjs": "73e3eb1162bb6570ed912a1b3a0f2b1e260824e88d4c01dae01de2cd7d24cb62"
+  }
+}

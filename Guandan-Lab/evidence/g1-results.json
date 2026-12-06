@@ -1,0 +1,410 @@
+{
+  "task": "GUANDAN-G1",
+  "startedAt": "2026-11-28T14:11:33.398Z",
+  "completedAt": "2026-11-28T14:11:33.481Z",
+  "durationMs": 81,
+  "passed": true,
+  "passedCount": 99,
+  "total": 99,
+  "httpServerStarted": false,
+  "browserLayoutVerified": false,
+  "coverage": "TASK §1.6；每牌型至少 3 正例与 3 反例；逢人配 10 组；A 作 1 四类型；比较与 Table 流程",
+  "results": [
+    {
+      "name": "1.6.1 · 108 张：13 种点数各 8 张，大小王各 2 张，每个牌面两实体、id 唯一",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · single 正例 1: 3",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · single 正例 2: BJ",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · single 正例 3: S2",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · single 反例 1: 空手",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · single 反例 2: 3 3",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · single 反例 3: 3 4",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · pair 正例 1: 4 4",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · pair 正例 2: K K",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · pair 正例 3: S2 D2",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · pair 反例 1: 3 4",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · pair 反例 2: SJ SJ",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · pair 反例 3: 3 3 3",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · triple 正例 1: 6 6 6",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · triple 正例 2: A A A",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · triple 正例 3: S2 D2 C2",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · triple 反例 1: 3 3 4",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · triple 反例 2: SJ SJ BJ",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · triple 反例 3: 3 3 3 3",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · triplePair 正例 1: 6 6 6 7 7",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · triplePair 正例 2: A A A K K",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · triplePair 正例 3: S2 D2 C2 3 3",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · triplePair 反例 1: 6 6 6 7 8",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · triplePair 反例 2: 6 6 6 6 7",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · triplePair 反例 3: 6 6 6 SJ SJ",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · tripleRun 正例 1: 3 3 4 4 5 5",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · tripleRun 正例 2: Q Q K K A A",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · tripleRun 正例 3: A A S2 D2 3 3",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · tripleRun 反例 1: 3 3 4 4 6 6",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · tripleRun 反例 2: 3 3 4 4 5 5 6 6",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · tripleRun 反例 3: SJ SJ 4 4 5 5",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · tripleLadder 正例 1: 3 3 3 4 4 4",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · tripleLadder 正例 2: K K K A A A",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · tripleLadder 正例 3: A A A S2 D2 C2",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · tripleLadder 反例 1: 3 3 3 5 5 5",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · tripleLadder 反例 2: 3 3 3 4 4 4 5 5 5",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · tripleLadder 反例 3: SJ SJ BJ 4 4 4",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · straight 正例 1: S4 D5 C6 H7 S8",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · straight 正例 2: S10 DJ CQ HK SA",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · straight 正例 3: SA D2 C3 H4 S5",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · straight 反例 1: 3 4 5 6",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · straight 反例 2: 3 4 5 6 7 8",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · straight 反例 3: K A S2 3 4",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · straight 反例 4: 3 4 5 6 SJ",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · straightFlush 正例 1: S4 S5 S6 S7 S8",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · straightFlush 正例 2: D10 DJ DQ DK DA",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · straightFlush 正例 3: CA C2 C3 C4 C5",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · straightFlush 反例 1: S4 S5 S6 S7 D8",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · straightFlush 反例 2: S3 S4 S5 S6 S7 S8",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · straightFlush 反例 3: SK SA S2 S3 S4",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · straightFlush 反例 4: S3 S4 S5 S6 SJ",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · bomb 正例 1: 7 7 7 7",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · bomb 正例 2: A A A A A",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · bomb 正例 3: S2 S2 D2 D2 C2 C2",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · bomb 反例 1: 7 7 7 8",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · bomb 反例 2: 7 7 7",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · bomb 反例 3: SJ SJ BJ BJ",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · jokerBomb 正例 1: SJ SJ BJ BJ",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · jokerBomb 正例 2: BJ SJ BJ SJ",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · jokerBomb 正例 3: BJ BJ SJ SJ",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · jokerBomb 反例 1: SJ SJ BJ",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · jokerBomb 反例 2: SJ SJ BJ H2",
+      "passed": true
+    },
+    {
+      "name": "1.6.2 · jokerBomb 反例 3: SJ SJ 3 3",
+      "passed": true
+    },
+    {
+      "name": "1.6.3 · 单逢人配凑对子：四种花色替代全部保留",
+      "passed": true
+    },
+    {
+      "name": "1.6.3 · 单逢人配凑顺子，同时保留 34567 / 45678 两种点数",
+      "passed": true
+    },
+    {
+      "name": "1.6.3 · 单逢人配凑四张炸弹",
+      "passed": true
+    },
+    {
+      "name": "1.6.3 · 双逢人配凑同花顺：三个顶张 × 两张实体互换，共六种",
+      "passed": true
+    },
+    {
+      "name": "1.6.3 · 双逢人配组成任意普通对子，不能组成王对",
+      "passed": true
+    },
+    {
+      "name": "1.6.3 · 逢人配不能补王对、王三张或四大天王",
+      "passed": true
+    },
+    {
+      "name": "1.6.3 · 未替代的红桃级牌仍可当级牌，级牌单张 power 15",
+      "passed": true
+    },
+    {
+      "name": "1.6.3 · 双逢人配三带对保留两个不同三张点数",
+      "passed": true
+    },
+    {
+      "name": "1.6.3 · 单逢人配凑三连对、三同连张与三张",
+      "passed": true
+    },
+    {
+      "name": "1.6.3 · 可识别超过八张的炸弹：八个 7 加两逢人配",
+      "passed": true
+    },
+    {
+      "name": "1.6.4–5 · straight：A 作 1，级牌按自然点插带，顶张 5",
+      "passed": true
+    },
+    {
+      "name": "1.6.4–5 · straightFlush：A 作 1，级牌按自然点插带，顶张 5",
+      "passed": true
+    },
+    {
+      "name": "1.6.4–5 · tripleRun：A 作 1，级牌按自然点插带，顶张 3",
+      "passed": true
+    },
+    {
+      "name": "1.6.4–5 · tripleLadder：A 作 1，级牌按自然点插带，顶张 2",
+      "passed": true
+    },
+    {
+      "name": "连张顶张恰好是当前级牌时仍取自然点数；A 高端与低端不绕回",
+      "passed": true
+    },
+    {
+      "name": "1.6.6 · 同花顺 > 五张炸",
+      "passed": true
+    },
+    {
+      "name": "1.6.6 · 六张炸 > 同花顺",
+      "passed": true
+    },
+    {
+      "name": "1.6.6 · 666+77 == 666+KK",
+      "passed": true
+    },
+    {
+      "name": "1.6.6 · 对子 vs 单张不可比",
+      "passed": true
+    },
+    {
+      "name": "1.6.6 · 四张炸 < 五张炸",
+      "passed": true
+    },
+    {
+      "name": "1.6.6 · 级牌炸 > A 炸",
+      "passed": true
+    },
+    {
+      "name": "1.6.6 · 四大天王 > 十张炸",
+      "passed": true
+    },
+    {
+      "name": "1.6.6 · 六档全序、相等、普通牌不同类型/张数不可比",
+      "passed": true
+    },
+    {
+      "name": "1.6.7 · 领出不能过牌；连续三人过牌结束并由最后出牌者领出",
+      "passed": true
+    },
+    {
+      "name": "1.6.7 · 后续压牌重置连续过牌计数；已过牌者在下一次轮到时可再压",
+      "passed": true
+    },
+    {
+      "name": "1.6.7 · 出完者移出轮转，三家均不压后搭档接风",
+      "passed": true
+    },
+    {
+      "name": "1.6.7 · 三人出完即结束，返回上游/二游/三游/下游四席",
+      "passed": true
+    },
+    {
+      "name": "原未决接风边界 · 已按 R-接风-1 裁决：搭档也出完，由出完者下家领出",
+      "passed": true
+    },
+    {
+      "name": "R-接风-1 · 双下四席轮换：剩余两家过牌后，出完者的逆时针下家接风并续打",
+      "passed": true
+    },
+    {
+      "name": "R-接风-1 · 搭档仍在局中优先接风：四席分别覆盖上游与二游出完",
+      "passed": true
+    },
+    {
+      "name": "R-接风-1 · 只剩一人有牌立即结束：四席结果完整，不再等待过牌或接风",
+      "passed": true
+    },
+    {
+      "name": "出牌校验无副作用：轮次、归属、重复实体、牌型、不能压过与平手",
+      "passed": true
+    },
+    {
+      "name": "逢人配声明须由调用方选择，伪造声明被拒；单牌实体不会被替代牌面污染",
+      "passed": true
+    },
+    {
+      "name": "识别不改输入、顺序无关、canonical 保留实体、无重复解释",
+      "passed": true
+    },
+    {
+      "name": "提示来自引擎：十种类型均可发现，全部建议可复核，能过滤不可压与平手",
+      "passed": true
+    },
+    {
+      "name": "逢人配完整性：独立 52^w 穷举参考器核对九组全部解释，无遗漏与多报",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+你是掼蛋-Lab 的施工方，执行任务 GUANDAN-G0「规则入门」模块（仅此一阶段）。
+
+需求唯一来源（先完整读）：
+/Users/xiaoshicheng168/OpenBot/Agents/agent-cb8bea18-527f-4e3a-8cf9-cab0ccbbc3cb/Guandan-Lab-handoff/G0-规则入门/TASK.md
+
+请严格按该任务书实施。核心要点复述（冲突时以任务书为准）：
+
+1. 新建独立项目目录 /Users/xiaoshicheng168/OpenBot/Agents/agent-cb8bea18-527f-4e3a-8cf9-cab0ccbbc3cb/Guandan-Lab 。
+2. 纯前端 HTML + CSS + 原生 ES Module + Python 标准库静态服务，端口 8766，保留与 Poker-Lab server.py 同类的安全头（CSP、nosniff、仅 127.0.0.1、隐藏路径 403、目录列表禁用、越界防护）。
+3. 六节规则入门 + 每节小测（共 19 题），内容必须与 TASK.md 第四节逐字一致，**不得自行编写或改写任何规则、数值、顺序**。
+4. 两处交互演示：第 4 节牌型对压演示（至少 5 组，必须含「同花顺 vs 五张炸弹」「六张炸弹 vs 同花顺」「666+77 vs 666+KK」）；第 5 节红桃级牌替代某张牌的演示。
+5. 小测进度只写 localStorage（键 guandan-lab:progress），不建 IndexedDB、不写库。
+6. 页面底部必须显示规则来源与你指定引用条目；必须有「变体提示」段落（任务书第六节原文）。
+7. 新增 tests/run-g0.mjs 离线测试：六节内容与 TASK.md 逐字比对、19 题答案正确、牌型层级顺序正确、源码中无 indexedDB 引用。
+8. 视觉沿用 Poker-Lab 的设计语言（配色变量、卡片圆角、字体栈、focus-visible 轮廓、skip-link），但代码完全独立。
+9. 桌面与 320px / 375px 不得横向溢出。
+
+【极重要 · 边界】绝对不得修改 Poker-Lab 目录内任何文件。开工前先对 Poker-Lab 全目录做一份 SHA-256 快照，收尾时再算一次并对比，把「全部文件哈希未变」的证据写入 RECEIPT.md。若发现有差异，立即停止并如实汇报。
+
+交付：写 Guandan-Lab/README.md（启动方式、六节说明、规则来源、变体提示）与 Guandan-Lab/RECEIPT.md（新增文件、六节落地、逐字核对、演示实现、测试结果、Poker-Lab 哈希对比、未决项）。
+
+跑测试：/Applications/ChatGPT.app/Contents/Resources/node tests/run-g0.mjs，确保全绿。
+不要启动 HTTP 服务器（浏览器验收由发起方执行）。
+不要做对局引擎、AI 对手、随机发牌、概率计算——本轮完全不需要。
+
+遇权限不足、并发写入冲突、测试失败、或必须改动 Poker-Lab 才能实现时，停止并如实汇报，不扩大范围。

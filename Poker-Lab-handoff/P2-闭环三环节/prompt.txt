@@ -1,0 +1,41 @@
+你是 Poker-Lab 的施工方，执行任务 POKER-ITER-002 · P2（仅此，不做 P3/P4）。P1 已闭环：题库现为 42 题，新增方向 handRanking=「规则与牌型」。
+
+先阅读这些文件理解现状：
+- js/questions.js（42 题、TOPICS 含 handRanking、make/choice/numeric/strategy）
+- js/engine.js（validateDecision/evaluate/summarize、feedback 结构）
+- js/storage.js（IndexedDB attempts 仓库，keyPath=id，索引 createdAt/questionId）
+- js/app.js（视图与状态 state/draft/renderPractice/renderStats/renderHistory、提交流程）
+- js/reports.js（buildReport/reportMarkdown 导出）
+- tests/engine-tests.js、tests/run-p1.mjs（测试结构）
+
+实现 P2：补齐刻意练习闭环三个环节。业务要求：
+
+A. 诊断 onboarding（轻量，可跳过）
+1. 练习前出现诊断流程：5–8 道情境题，覆盖牌型识别、位置、赔率、下注流程（每类 1–2 题，可从现有 42 题选代表题，或新增少量诊断题）。
+2. 记录误区：答错的题映射到对应 topic。
+3. 完成后引导到对应方向（如牌型错→建议先练「规则与牌型」），而不是一律从第一题开始。
+4. 可跳过、不阻塞；结果计入记录（新增可选字段，向后兼容）。
+
+B. 错误归因（提交后）
+1. 提交后反馈页先让学员「自释」：这一步我卡在哪/为什么这么选（可选短文）。
+2. 再按 6 类标签归因（可多选）：规则 / 位置 / 范围 / 概率 / 结果偏差 / 情绪。
+3. 自释 + 标签进入训练记录（新增可选字段），导出 JSON/Markdown 可见。
+
+C. 阶段检验（轻量门槛，不强制锁死）
+1. 某方向客观通过率 ≥ 阈值（如 60%，题量≥5）或覆盖题数达标时，提示「可进入下一方向」。
+2. 仅提示与标记，不阻止继续练习。
+
+工程约束（必须遵守）：
+- 向后兼容：attempts 仓库的 keyPath/索引不变；新增字段（如 diagnosis、attribution: {selfNote, tags[]}、stageHint）全部可选，旧记录读取、汇总、导出不受影响；不迁移旧数据、不清库。
+- 复用现有架构与引擎；不修改 V0.1 旧 18 题对象、不引入 Solver、不做多人/云/真钱、不改 server.py 端口与安全头。
+- 统计口径更新要保证「决策质量与输赢分离」不被破坏。
+
+验收样例（实现后保证）：
+1. 提交一道牌型题后，反馈页出现「自释输入 + 规则/位置/范围/概率/结果偏差/情绪 六类标签」。
+2. 导出 JSON 含归因字段；Markdown 显示归因。
+3. 诊断流程完成后能按误区引导方向；诊断结果可追溯。
+4. 某方向通过率达标时出现「可进入下一方向」提示。
+
+交付：完成后在 Poker-Lab 根目录更新 RECEIPT.md（新增 P2 章节：改动文件与关键行、新增/修改字段、兼容性说明、自查结果、未决项）。运行 `/Applications/ChatGPT.app/Contents/Resources/node tests/run-engine.mjs` 与 `/Applications/ChatGPT.app/Contents/Resources/node tests/run-p1.mjs`（如 run-p1 未覆盖 P2 则新增 run-p2.mjs 覆盖三环节），确保回归不失败；不要启动 HTTP 服务器，不要进入 P3/P4。
+
+边界：遇权限不足、并发冲突、回归失败或验收样例无法满足时停止并如实汇报；只改 Poker-Lab 内文件，不修改其他 Agent 配置。

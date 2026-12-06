@@ -1,0 +1,161 @@
+{
+  "task": "GUANDAN-G3",
+  "startedAt": "2026-11-28T07:05:37.539Z",
+  "completedAt": "2026-11-28T07:05:49.797Z",
+  "durationMs": 12249,
+  "passed": false,
+  "passedCount": 26,
+  "total": 27,
+  "httpServerStarted": false,
+  "browserLayoutVerified": false,
+  "coverage": "TASK 第四节 1–10；纯策略、实际 Table 200 副、DOM/定时器、现有未决接风、原回归与全目录哈希",
+  "metrics": {
+    "samples": 17455,
+    "meanMs": 0.4475909370380976,
+    "p50Ms": 0.2827919999999722,
+    "p95Ms": 1.3149579999999332,
+    "p99Ms": 1.7275419999996302,
+    "maxMs": 39.447541999999885,
+    "over200Ms": 0,
+    "timeoutFallbacks": 0,
+    "maxSteps": 115
+  },
+  "regression": [
+    {
+      "stage": "g0",
+      "exitCode": 0,
+      "passed": true,
+      "total": 55,
+      "passedCount": 55,
+      "completedAt": "2026-11-28T07:05:46.663Z"
+    },
+    {
+      "stage": "g1",
+      "exitCode": 0,
+      "passed": true,
+      "total": 96,
+      "passedCount": 96,
+      "completedAt": "2026-11-28T07:05:46.764Z"
+    },
+    {
+      "stage": "g2",
+      "exitCode": 0,
+      "passed": true,
+      "total": 23,
+      "passedCount": 23,
+      "completedAt": "2026-11-28T07:05:49.748Z"
+    }
+  ],
+  "aiModelCalls": 0,
+  "results": [
+    {
+      "name": "§4.3 · 四席均认识对家；队友剩 >5 且自己超过两手时过牌",
+      "passed": true
+    },
+    {
+      "name": "§2.1 · 队友在出牌，但自己能直接出完或已只剩两组时可跟",
+      "passed": true
+    },
+    {
+      "name": "§4.4 · 对手剩 2 张，普通牌能压时必须压；只有炸弹也要拦截",
+      "passed": true
+    },
+    {
+      "name": "§2.1 · 对手即将走完但没有任何能压的牌，只能合法过牌",
+      "passed": true
+    },
+    {
+      "name": "§4.5 · 对手剩 6 张普通牌：四张炸/同花顺/四王均不滥用",
+      "passed": true
+    },
+    {
+      "name": "§2.3 · 对手剩 5 张且只有炸弹能压时允许拦截；6 张不触发",
+      "passed": true
+    },
+    {
+      "name": "§2.3 · 炸后余牌能一手走才触发冲刺例外；普通牌可压则优先普通牌",
+      "passed": true
+    },
+    {
+      "name": "§4.6 · 领出优先低点三连对/三同连张/顺子而非单张",
+      "passed": true
+    },
+    {
+      "name": "§2.1/2.2 · 拆结构代价优先于点数，保留三同张、级牌与王",
+      "passed": true
+    },
+    {
+      "name": "§2.2 · 只有完整炸弹分组时领出整组，不主动拆炸弹成单张",
+      "passed": true
+    },
+    {
+      "name": "§4.7 · 领出和跟牌时，所有能整手出完的类型直接出完（含逢人配和炸弹）",
+      "passed": true
+    },
+    {
+      "name": "§2.4 · 分解覆盖每一实体且互不重叠；逢人配分组稳定、不改变输入",
+      "passed": true
+    },
+    {
+      "name": "§2.1 · 代价关系：完整多张 < 完整单张，小点 < 大点，拆组惩罚最大，炸弹极高",
+      "passed": true
+    },
+    {
+      "name": "§2.6 · 时间预算触发后跟牌过牌、领出最小合法单张，均附原因",
+      "passed": true
+    },
+    {
+      "name": "信息边界 · 仅有自己手牌和公开信息；重复输入确定性、不读其他手牌内容",
+      "passed": true
+    },
+    {
+      "name": "§2.5/§3 · 思路默认开，每步 400ms、真实出牌和剩牌数/最近动作；开关不改变对局",
+      "passed": true
+    },
+    {
+      "name": "§3 · 人类出完后正常接风，AI 继续领出；最近动作跨圈仍保留",
+      "passed": true
+    },
+    {
+      "name": "§3 · 三人出完显示双方游数和下一版本提示，不再安排 AI；重开清空结果",
+      "passed": true
+    },
+    {
+      "name": "§3 · 重新发牌/销毁取消旧回调，迟到回调也不得串局，思路偏好保持",
+      "passed": true
+    },
+    {
+      "name": "已有规则边界 · 双方队友均已出完的接风保持未决并停止调度，不擅自指定领出",
+      "passed": true
+    },
+    {
+      "name": "§4.1 · 200 副完整随机发牌，逐步经 identify/compare/Table 校验：零非法牌",
+      "passed": true
+    },
+    {
+      "name": "§4.2 · 200 副均在 600 步内三人出完；规则待确认不计作已完成",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: 150/200 正常结束；50 副停在 TASK 未规定的双出完接风边界，详见 evidence/g3-simulation.json\n\n150 !== 200\n\n    at file:///Users/xiaoshicheng168/OpenBot/Agents/agent-cb8bea18-527f-4e3a-8cf9-cab0ccbbc3cb/Guandan-Lab/tests/run-g3.mjs:264:10\n    at runTests (file:///Users/xiaoshicheng168/OpenBot/Agents/agent-cb8bea18-527f-4e3a-8cf9-cab0ccbbc3cb/Guandan-Lab/tests/test-runner.mjs:8:17)\n    at async file:///Users/xiaoshicheng168/OpenBot/Agents/agent-cb8bea18-527f-4e3a-8cf9-cab0ccbbc3cb/Guandan-Lab/tests/run-g3.mjs:299:1"
+    },
+    {
+      "name": "§4.8 · 所有随机局决策（出牌/过牌）理由均为非空中文",
+      "passed": true
+    },
+    {
+      "name": "§4.9 · 每一步实测耗时 ≤200ms（含枚举/分解，不含400ms刻意延迟）",
+      "passed": true
+    },
+    {
+      "name": "硬边界 · 全部引擎模块和 G1 测试与 G3 开工快照相同",
+      "passed": true
+    },
+    {
+      "name": "§4.10 · 指定 Node 重跑 G0 55 / G1 96 / G2 23 项，全部通过",
+      "passed": true
+    },
+    {
+      "name": "§4.10 · Poker-Lab 全目录与 G3 开工前逐文件哈希一致",
+      "passed": true
+    }
+  ]
+}

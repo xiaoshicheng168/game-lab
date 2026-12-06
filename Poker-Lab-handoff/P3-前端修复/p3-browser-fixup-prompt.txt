@@ -1,0 +1,17 @@
+你是 Poker-Lab 的施工方，做 P3 之后的浏览器测试适配收尾（仅改测试，不改产品逻辑）。
+
+背景：P1（24 题）、P2（诊断 onboarding + 错误归因 + 阶段检验）、P3（role=group/escape/dialog 回焦/导出 FileReader/320px）均已实现。当前浏览器测试 tests/browser.html 实测 58/62，4 项失败：
+
+1. 「真实导出按钮生成 JSON 与 Markdown 下载，文件内容可读：找不到 #history-view [data-export=json]」
+2. 「位置题选择、无下注时动作状态、草稿切页保留：找不到 [data-topic=position]」
+3. 「信息不足题保留数学检查，不把跟注判为客观错误：找不到 #mode-select」
+4. 「数据库写入失败：真实界面不误报已保存，可导出并重试：断言失败」
+
+根因分析（请自行读 tests/browser.js 核实）：P2 在应用 boot 时新增了「诊断 onboarding」首次展示，测试环境是全新测试库，会先出现诊断页而未进入练习视图；且 P2/P3 改了部分 DOM/选择器。tests/browser.js 仍是 V0.1 写法，未适配。
+
+请完成：
+1. 读 js/app.js 与 tests/browser.js，定位 4 项失败的准确原因（诊断页遮挡 / 选择器改名 / 时序 / 真实断言变化），逐项修复 tests/browser.js，使测试能正确：跳过或走完诊断、进入练习视图、找到导出按钮与 topic/mode 选择器、正确验证数据库写入失败场景。**不得为了通过而删除断言或放松校验**；若某失败其实是产品缺陷，如实报告并说明，不要掩盖。
+2. 同时处理 P1 基线过期：tests/evidence/p1-baseline.json 曾把 tests/browser.js 列为「保护文件字节一致」，P3 已合法修改 tests/browser.js。请核实并更新该基线（或调整 run-p1.mjs 的保护清单），使其不再因 P3 的合法改动而误报失败；但不要因此放松对 js/questions.js / js/engine.js / js/storage.js / server.py 等真正产品文件的保护。
+3. 完成后更新 RECEIPT.md 新增「浏览器测试适配」小节，并说明最终 tests/browser.html 的通过数与你对每项失败根因的判定。
+
+严格边界：只改 tests/browser.js、tests/evidence/p1-baseline.json（及必要的 tests/run-p1.mjs 保护清单）、RECEIPT.md；不改 js/app.js、js/questions.js、js/engine.js、js/storage.js、js/reports.js、js/learning.js、styles.css、server.py 等产品文件；不启动 HTTP 服务器（浏览器复测由发起方执行）；不进入 P4；不修改 Poker-Lab 之外文件。遇无法在不放松断言前提下修复的失败，停止并如实汇报。

@@ -1,0 +1,82 @@
+{
+  "scope": "Offline real app renderer/event/boot execution, real storage functions with asynchronous memory adapters, pure learning/report checks and immutable-file hashes. No HTTP server, browser layout or real IndexedDB verification.",
+  "executedAt": "2026-12-05T22:04:45.922Z",
+  "executable": "/Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node",
+  "nodeVersion": "v24.22.3",
+  "totals": {
+    "tests": 17,
+    "passed": 17,
+    "failed": 0
+  },
+  "stoppedOnFirstFailure": false,
+  "results": [
+    {
+      "label": "题库、引擎、存储、服务器和原有保护文件保持 P2 前字节一致",
+      "passed": true
+    },
+    {
+      "label": "诊断 6 题覆盖四类、每类 1–2 题；沿用有效题目和引擎",
+      "passed": true
+    },
+    {
+      "label": "阶段通过率：至少 5 道不同题、恰好 60% 达标；重复同题不能凑题量",
+      "passed": true
+    },
+    {
+      "label": "覆盖题量独立达标且明确非掌握；不同方向不混计",
+      "passed": true
+    },
+    {
+      "label": "归因仅六标签、去重、短文上限；自述输赢与策略偏离不修改客观统计",
+      "passed": true
+    },
+    {
+      "label": "旧记录缺少 P2 字段可汇总和导出，空报告与旧报告对象仍可读",
+      "passed": true
+    },
+    {
+      "label": "真实 boot 首次展示诊断；跳过不造作答、记偏好、重开不阻塞",
+      "passed": true
+    },
+    {
+      "label": "已有旧记录的用户可跳过诊断，持久化旧对象保持完整不被改写",
+      "passed": true
+    },
+    {
+      "label": "完整诊断真实事件流：牌型错映射方向、策略差异不误判、结果可追溯并跳到错题",
+      "passed": true
+    },
+    {
+      "label": "位置／赔率／流程错误分别映射 topic；全对给出下一方向建议；诊断批次隔离",
+      "passed": true
+    },
+    {
+      "label": "中途跳过原 ID 标记 partial 结果；重开诊断不复用已提交草稿",
+      "passed": true
+    },
+    {
+      "label": "牌型提交先自释再六类多选；保存后展示反馈，补写保持原 ID／时间／评分且刷新可读",
+      "passed": true
+    },
+    {
+      "label": "归因可完全跳过或空保存，不阻塞继续练习且不增加次数",
+      "passed": true
+    },
+    {
+      "label": "模拟补写失败保留归因供导出；刷新不覆盖内存，重试原 ID 不重复",
+      "passed": true
+    },
+    {
+      "label": "第五道题达到 60%：落盘阶段快照、练习／统计提示，可留在本方向或进入下一方向",
+      "passed": true
+    },
+    {
+      "label": "JSON／Markdown 同时导出新旧记录、三种可选字段和口径，不修改历史",
+      "passed": true
+    },
+    {
+      "label": "H1-3 判断依据：不选标签被拦、只选标签可提交、旧记录仍可读",
+      "passed": true
+    }
+  ]
+}

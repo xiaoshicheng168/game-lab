@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153e35">
+  <meta name="description" content="Poker-Lab：用虚拟筹码练习德州扑克决策，记录思考，复盘成长。">
+  <title>Poker-Lab · 决策练习室</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.bundle.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到训练内容</a>
+  <aside class="sidebar">
+    <a class="brand" href="#practice" aria-label="Poker-Lab 练习室"><span class="brand-mark">♠</span><span>Poker<span class="brand-light">-Lab</span><small>GAME THEORY COACH</small></span></a>
+    <div class="sidebar-label">你的决策训练场</div>
+    <nav class="main-nav" aria-label="主导航">
+      <button data-view="rules"><span aria-hidden="true">♧</span>规则入门</button>
+      <button data-view="play"><span aria-hidden="true">♠</span>打一局<small>新</small></button>
+      <button data-view="practice" aria-current="page"><span aria-hidden="true">▦</span>练习室<small>01</small></button>
+      <button data-view="review"><span aria-hidden="true">↺</span>错题回顾<small id="review-count">0</small></button>
+      <button data-view="history"><span aria-hidden="true">☷</span>训练记录</button>
+      <button data-view="stats"><span aria-hidden="true">▥</span>数据概览</button>
+    </nav>
+    <div class="sidebar-note"><span class="note-icon">♧</span><strong>每一步，都有理由。</strong><p>先观察，再判断。<br>比选对更重要的，是知道为什么。</p></div>
+    <div class="sidebar-bottom"><div id="storage-status" class="storage-status" role="status"><i></i>正在连接本地数据库</div><span>V0.1 ALPHA <b>·</b> 仅虚拟筹码</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div>学习空间 <span>/</span> <strong id="view-label">练习室</strong></div><span class="local-badge"><i></i>本地运行 · 无需联网</span></header>
+    <main id="main" tabindex="-1">
+      <div id="notice" role="status" aria-live="polite"></div>
+      <section id="rules-view" aria-label="规则入门" hidden></section>
+      <section id="play-view" aria-label="打一局" hidden></section>
+      <section id="practice-view" aria-label="练习室"><div class="loading">正在准备练习室…</div></section>
+      <section id="review-view" aria-label="错题回顾" hidden></section>
+      <section id="history-view" aria-label="训练记录" hidden></section>
+      <section id="stats-view" aria-label="数据概览" hidden></section>
+      <footer class="page-footer"><span>POKER-LAB <b> / </b> 让思考可见，让进步可循。</span><button class="text-button" id="help-button">使用与教练交接</button></footer>
+    </main>
+  </div>
+  <dialog id="help-dialog" aria-labelledby="help-title">
+    <div class="dialog-heading"><h2 id="help-title">开始一次有记录的练习</h2><button class="icon-button" id="close-help" aria-label="关闭使用说明">×</button></div>
+    <ol class="help-steps"><li>想上手实战，就到「打一局」：单挑 1 个 AI，双方各 100 BB，可打完整一手到摊牌。</li><li>选择训练方向和基础／变式题，观察六人桌上的位置、筹码与行动。</li><li>选择合法动作，回答知识题，勾选判断依据（位置／牌力／赔率与价格／对手范围／直觉），可补充说明，再标记 1–5 级信心。</li><li>提交后查看客观检查、策略参考与不确定性。错题回顾中可重练本题或跳到对应变式。</li><li>在训练记录中导出 JSON 或 Markdown，手动交给 Game Theory Coach。</li></ol>
+    <p>BB 表示一个大盲；所有筹码均为虚拟筹码。下注框的金额表示本轮<strong>总投入</strong>，桌面底池已包含对手下注。</p>
+    <p>记录保存在当前浏览器、当前访问地址的 IndexedDB 中。请固定使用同一浏览器与地址，并定期导出。隐私窗口、清理网站数据或换端口可能导致记录不可见。</p>
+    <p>Alpha 使用固定情境题库，当前题量见练习室与数据概览。策略为人工教学参考，不是 GTO 求解；理由原文留存，不自动语义评分。</p>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><div class="fatal">请开启 JavaScript，并通过 Python 服务访问练习室。直接双击 HTML 无法加载模块与数据库。</div></noscript>
+</body>
+</html>

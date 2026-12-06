@@ -1,0 +1,232 @@
+{
+  "rule": "R-接风-1",
+  "checkedAt": "2026-11-28T07:23:58.389674+00:00",
+  "sourceBaselineSha256": "02f46923919ea6e82a3838d88e8a330292d4ae0a8a8b9b4612375fa706651904",
+  "allowedSourceChangesOnly": true,
+  "changedSourceFiles": [
+    "README.md",
+    "RECEIPT.md",
+    "js/engine/table.js",
+    "tests/run-g1.mjs",
+    "tests/run-g3.mjs"
+  ],
+  "changedEngineFiles": [
+    "js/engine/table.js"
+  ],
+  "changedFiles": [
+    "README.md",
+    "RECEIPT.md",
+    "evidence/g0-results.json",
+    "evidence/g1-results.json",
+    "evidence/g2-results.json",
+    "evidence/g3-results.json",
+    "evidence/g3-simulation.json",
+    "evidence/poker-lab-comparison.json",
+    "evidence/poker-lab.after.json",
+    "js/engine/table.js",
+    "tests/evidence/poker-lab-comparison.json",
+    "tests/run-g1.mjs",
+    "tests/run-g3.mjs"
+  ],
+  "addedEvidenceFiles": [
+    "tests/evidence/r-jiefeng-1-before-g3-results.json",
+    "tests/evidence/r-jiefeng-1-before-g3-simulation.json",
+    "tests/evidence/r-jiefeng-1-poker-after.json",
+    "tests/evidence/r-jiefeng-1-poker-comparison.json",
+    "tests/evidence/r-jiefeng-1-source-before.json"
+  ],
+  "removedFiles": [],
+  "protectedFilesUnchanged": true,
+  "protectedFiles": [
+    {
+      "path": "favicon.svg",
+      "beforeSha256": "c0a3ba6e3a239535866d158c5aa793d598950103a2b2f27a323ddcae4da8494b",
+      "afterSha256": "c0a3ba6e3a239535866d158c5aa793d598950103a2b2f27a323ddcae4da8494b",
+      "unchanged": true
+    },
+    {
+      "path": "index.html",
+      "beforeSha256": "8593d756258dc8e925cf1158c9f348143911405c08719dfe19ee8f56727f1343",
+      "afterSha256": "8593d756258dc8e925cf1158c9f348143911405c08719dfe19ee8f56727f1343",
+      "unchanged": true
+    },
+    {
+      "path": "js/ai.js",
+      "beforeSha256": "17256e60a3764213e300a8716678cb157819e88058ea2bdc961a66064bf4c799",
+      "afterSha256": "17256e60a3764213e300a8716678cb157819e88058ea2bdc961a66064bf4c799",
+      "unchanged": true
+    },
+    {
+      "path": "js/app.js",
+      "beforeSha256": "8626ba46d3e6cd661f625c115c17c768153b02ee0cf88440ce7d2cb86439d5ec",
+      "afterSha256": "8626ba46d3e6cd661f625c115c17c768153b02ee0cf88440ce7d2cb86439d5ec",
+      "unchanged": true
+    },
+    {
+      "path": "js/content-renderer.js",
+      "beforeSha256": "d278858fb4bb940bd43d0149f967c48f573521bcbd6d87863d112101081e80ee",
+      "afterSha256": "d278858fb4bb940bd43d0149f967c48f573521bcbd6d87863d112101081e80ee",
+      "unchanged": true
+    },
+    {
+      "path": "js/demos.js",
+      "beforeSha256": "78c8946642595b108cd9d34169a3a4dff3e133ba72aca76247bbdd08321167f5",
+      "afterSha256": "78c8946642595b108cd9d34169a3a4dff3e133ba72aca76247bbdd08321167f5",
+      "unchanged": true
+    },
+    {
+      "path": "js/engine/cards.js",
+      "beforeSha256": "98082e5a418b8d11049c18d3b012f16db62cb98e07742b81f29ea1d1783d346d",
+      "afterSha256": "98082e5a418b8d11049c18d3b012f16db62cb98e07742b81f29ea1d1783d346d",
+      "unchanged": true
+    },
+    {
+      "path": "js/engine/compare.js",
+      "beforeSha256": "426e0db177f6ddf80dc5709e3433d9aff42938b27409f6ecbdfd0f654d64a559",
+      "afterSha256": "426e0db177f6ddf80dc5709e3433d9aff42938b27409f6ecbdfd0f654d64a559",
+      "unchanged": true
+    },
+    {
+      "path": "js/engine/identify.js",
+      "beforeSha256": "466620233e07fbf96d2f47084927de4ee7a334873ef58ad9c48384857642ed8d",
+      "afterSha256": "466620233e07fbf96d2f47084927de4ee7a334873ef58ad9c48384857642ed8d",
+      "unchanged": true
+    },
+    {
+      "path": "js/engine/index.js",
+      "beforeSha256": "82dc41d66bf1807f6b270b9e3cb13e9d79a5c9155ce9315868ab0dd8e77be89e",
+      "afterSha256": "82dc41d66bf1807f6b270b9e3cb13e9d79a5c9155ce9315868ab0dd8e77be89e",
+      "unchanged": true
+    },
+    {
+      "path": "js/engine/moves.js",
+      "beforeSha256": "cca9b8de9a1a19c99611288b1b6ba75e6556c4afbad181a746ed65fd5b5b72e6",
+      "afterSha256": "cca9b8de9a1a19c99611288b1b6ba75e6556c4afbad181a746ed65fd5b5b72e6",
+      "unchanged": true
+    },
+    {
+      "path": "js/engine/patterns.js",
+      "beforeSha256": "c385e062d1eff5e22b3d4232b407a9ee2a7f299693a5f9590202486a3f7f118c",
+      "afterSha256": "c385e062d1eff5e22b3d4232b407a9ee2a7f299693a5f9590202486a3f7f118c",
+      "unchanged": true
+    },
+    {
+      "path": "js/game-view.js",
+      "beforeSha256": "5c6febe1c3f4977215744481cc60a16797186a4c12ab25d55938fb1d9f9cd342",
+      "afterSha256": "5c6febe1c3f4977215744481cc60a16797186a4c12ab25d55938fb1d9f9cd342",
+      "unchanged": true
+    },
+    {
+      "path": "js/progress.js",
+      "beforeSha256": "83b031adb24ee01bc00dba4c996c369a3507932d16e10705d830ff687bc8e794",
+      "afterSha256": "83b031adb24ee01bc00dba4c996c369a3507932d16e10705d830ff687bc8e794",
+      "unchanged": true
+    },
+    {
+      "path": "js/rules-content.js",
+      "beforeSha256": "b53997aa84dd4a1f38b947d8ab476c939342011eec3cad7957c93d0322d661b2",
+      "afterSha256": "b53997aa84dd4a1f38b947d8ab476c939342011eec3cad7957c93d0322d661b2",
+      "unchanged": true
+    },
+    {
+      "path": "js/rules-view.js",
+      "beforeSha256": "4a073d8f7b3977be7540742e2a3a1c350d58e4efee964e2b3c772b52ddf58053",
+      "afterSha256": "4a073d8f7b3977be7540742e2a3a1c350d58e4efee964e2b3c772b52ddf58053",
+      "unchanged": true
+    },
+    {
+      "path": "package.json",
+      "beforeSha256": "a595483726662d8f10828186b59c2c3b171483701127070573ca9c68cebe3caa",
+      "afterSha256": "a595483726662d8f10828186b59c2c3b171483701127070573ca9c68cebe3caa",
+      "unchanged": true
+    },
+    {
+      "path": "server.py",
+      "beforeSha256": "8ba1b1637c72e6cc138ad0311a0c226bd8dcf5c44d49444a038860ab64bbbb60",
+      "afterSha256": "8ba1b1637c72e6cc138ad0311a0c226bd8dcf5c44d49444a038860ab64bbbb60",
+      "unchanged": true
+    },
+    {
+      "path": "styles.css",
+      "beforeSha256": "9a7ef8b58de08cef0a3fa734a6b850fd153859c11b9fe1b40ab97ff1386aa2d5",
+      "afterSha256": "9a7ef8b58de08cef0a3fa734a6b850fd153859c11b9fe1b40ab97ff1386aa2d5",
+      "unchanged": true
+    },
+    {
+      "path": "tests/card-layout.mjs",
+      "beforeSha256": "90a5ab583d95a64b8e7187896d16e0ea7d9c86846981f47d3257d6c804764b81",
+      "afterSha256": "90a5ab583d95a64b8e7187896d16e0ea7d9c86846981f47d3257d6c804764b81",
+      "unchanged": true
+    },
+    {
+      "path": "tests/check-g1g2-boundary.py",
+      "beforeSha256": "a4152da887cb189010e896ac8bf0f90a129ba4cc9262e9d30ace92c40190f469",
+      "afterSha256": "a4152da887cb189010e896ac8bf0f90a129ba4cc9262e9d30ace92c40190f469",
+      "unchanged": true
+    },
+    {
+      "path": "tests/check-server.py",
+      "beforeSha256": "7d917e40cd87a6c344704db0a740cfa040edd0a9f046b7362d747f499f49256e",
+      "afterSha256": "7d917e40cd87a6c344704db0a740cfa040edd0a9f046b7362d747f499f49256e",
+      "unchanged": true
+    },
+    {
+      "path": "tests/css-geometry.mjs",
+      "beforeSha256": "07d938c6486b829698669683d618b5c687f12d217e6796edf1fcefbb8d28b9a0",
+      "afterSha256": "07d938c6486b829698669683d618b5c687f12d217e6796edf1fcefbb8d28b9a0",
+      "unchanged": true
+    },
+    {
+      "path": "tests/dom-fixture.mjs",
+      "beforeSha256": "30bad7c929807e53f21c6c9a8abbf4c54c8941b94340a199bfada312b5c81d03",
+      "afterSha256": "30bad7c929807e53f21c6c9a8abbf4c54c8941b94340a199bfada312b5c81d03",
+      "unchanged": true
+    },
+    {
+      "path": "tests/engine-fixtures.mjs",
+      "beforeSha256": "fc9efb6860438cb26da6d1767096e633f9510d1dcb955648c8855cc558cade6e",
+      "afterSha256": "fc9efb6860438cb26da6d1767096e633f9510d1dcb955648c8855cc558cade6e",
+      "unchanged": true
+    },
+    {
+      "path": "tests/run-g0.mjs",
+      "beforeSha256": "66a650fb3768440b4c1056741a3e553dbbc601ba7dd12ee6263085882269f7b6",
+      "afterSha256": "66a650fb3768440b4c1056741a3e553dbbc601ba7dd12ee6263085882269f7b6",
+      "unchanged": true
+    },
+    {
+      "path": "tests/run-g2.mjs",
+      "beforeSha256": "201526d966d7cdb00c81ed21bfe4475779a3bf9128cb28ee5ef12b1a49d10c14",
+      "afterSha256": "201526d966d7cdb00c81ed21bfe4475779a3bf9128cb28ee5ef12b1a49d10c14",
+      "unchanged": true
+    },
+    {
+      "path": "tests/snapshot-poker.py",
+      "beforeSha256": "5e22a86ffacbfabeaa8f57dd62dd4cc2209e8795c15645efd68999f8d1577b32",
+      "afterSha256": "5e22a86ffacbfabeaa8f57dd62dd4cc2209e8795c15645efd68999f8d1577b32",
+      "unchanged": true
+    },
+    {
+      "path": "tests/test-runner.mjs",
+      "beforeSha256": "0bdbb3a8abefaa96108e1c71c47b7f615c3a3bab91f454c3578cb04a30db571f",
+      "afterSha256": "0bdbb3a8abefaa96108e1c71c47b7f615c3a3bab91f454c3578cb04a30db571f",
+      "unchanged": true
+    },
+    {
+      "path": "tests/wildcard-oracle.mjs",
+      "beforeSha256": "bc0f5fd55b1357cd48c4d2e8b2e5bf8ca79ff580e8f72919b5cdd491cebea9eb",
+      "afterSha256": "bc0f5fd55b1357cd48c4d2e8b2e5bf8ca79ff580e8f72919b5cdd491cebea9eb",
+      "unchanged": true
+    }
+  ],
+  "g3Task": {
+    "path": "Guandan-Lab-handoff/G3-AI对手/TASK.md",
+    "beforeSha256": "a65589fd43a8f8a289083d822be2309f8e17c139b3fcf38c4b8c7d03255b47b6",
+    "afterSha256": "a65589fd43a8f8a289083d822be2309f8e17c139b3fcf38c4b8c7d03255b47b6",
+    "unchanged": true
+  },
+  "historicalG3ReportsPreservedByteForByte": true,
+  "pokerLabUnchanged": true,
+  "pokerLabSha256": "6ec6336d7a972fffd45f1f591c221bb0ee479ecc3d5977304d12b9a08a0c53d6",
+  "note": "This scope report excludes itself from its file inventory."
+}

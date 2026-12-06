@@ -1,0 +1,27 @@
+{
+  "scope": "Before P2 edits; all existing project files。tests/browser.js 的哈希于 2026-11-28 因授权的 P3 浏览器测试适配而重设，其余受保护文件哈希不变。",
+  "files": {
+    "DELIVERY.md": "a8b16193acb80d59155fd9e215b435fe3f5281cdb01267f28bcbe1256ad10af3",
+    "README.md": "2f6e9318e7102a10a8503b3fdc60c94416164fd3c3dd293993f1ea837f6e8969",
+    "RECEIPT.md": "b1ae6908717777e9d12b1da7c902413fc251423f8cbebfc89a7d41fc6b9d4f5a",
+    "favicon.svg": "39bf8f33583d8fb5fc3bcf97f6a2d86da7e128e4286df6c8c15b6dbc4c585cb9",
+    "index.html": "b298022bec4b49dcb718a548974951404ab398848c9064ed70e1ecb9c390acae",
+    "js/app.js": "57c10408b77a262cc43ffb1d07617dbefb7c0f7f5d3c838230503fc7167b2557",
+    "js/engine.js": "289c5d52579fa971906f0d71b68a3e3bde727a5e7bf4db6f9f8831dcc65e47dd",
+    "js/questions.js": "6965dfbcf5e0167569056776af534e80dd99d4bb66d7d6089e735e398c259ac5",
+    "js/reports.js": "8bfece9c58129d3774440229c891b7e7ab5b92db3b611293fe51173c94dea672",
+    "js/storage.js": "54ac6ef23ebad34495eaa3be826de5a494c59dd8e26598acd32f9ed0b45babf9",
+    "server.py": "47125f8198018d70a8b5dc2f7cfd1acf5c5000af18deb5e5cb6d7b3eca838356",
+    "styles.css": "3d68d381eabedf7bdaa13a82f9107273e144b13f315426a1dd027e70fe37d568",
+    "tests/browser.html": "e3babcbf18ca3c003309710b188c25d55c964e8de8ef5be1aed88c25652fc041",
+    "tests/browser.js": "8a7c5680bbb4141c38c0c9d0988335d2e2b9b804b4ddb6d3ca566aabd17a1e4b",
+    "tests/check-files.py": "ba380e593e58c6d944981d335d702c076edd95867d585c360c70fbc4cd14ca77",
+    "tests/engine-tests.js": "568a5d17152ad629e177529dd05193d7732e1785ca14ac427f1fc77f76860f06",
+    "tests/evidence/engine-results.json": "0b04b178065be754a965044ea27f352cad69274422fccbfe08da0a187518ae7a",
+    "tests/evidence/file-results.json": "e6705b28f08c07ff946f86aacb7eb693ce4e10a954c82bec2a1642e5515fcdef",
+    "tests/evidence/p1-baseline.json": "9dfc7a27baf0cad6ffb6bebd232a11b683453a1b3a11b7b1db38ef25ad91b03a",
+    "tests/evidence/p1-results.json": "03f11dc3bb14d22cf6a9fb186ee287c435137063464668a654eca21ae9a47649",
+    "tests/run-engine.mjs": "12615baac89a2278ef129750933ad951a6dbbe27f3658398c432a281615d5380",
+    "tests/run-p1.mjs": "a7cae400ec36a65d466bd3a4806a7d4b0a736f15c8d7f96b4e55012260f5e401"
+  }
+}

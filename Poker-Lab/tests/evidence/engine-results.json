@@ -1,0 +1,305 @@
+{
+  "scope": "Pure JavaScript engine, question bank, report generation and JavaScript syntax only; no browser, IndexedDB or HTTP integration tested.",
+  "executedAt": "2026-12-05T22:04:45.078Z",
+  "nodeVersion": "v24.22.3",
+  "executable": "/Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node",
+  "totals": {
+    "tests": 49,
+    "passed": 49,
+    "failed": 0,
+    "syntaxFiles": 23,
+    "syntaxPassed": 23
+  },
+  "results": [
+    {
+      "label": "18 题、9 组双向配对、三个方向各 3+3 题",
+      "passed": true
+    },
+    {
+      "label": "PF01-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "PF01-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "PF02-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "PF02-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "PF03-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "PF03-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "PO01-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "PO01-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "PO02-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "PO02-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "PO03-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "PO03-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "OD01-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "OD01-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "OD02-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "OD02-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "OD03-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "OD03-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR01-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR01-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR02-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR02-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR03-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR03-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR04-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR04-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR05-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR05-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR06-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR06-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR07-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR07-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR08-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "HR08-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "RF01-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "RF01-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "RF02-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "RF02-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "RF03-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "RF03-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "RF04-b · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "RF04-v · 牌面、座位、筹码、参考决策及客观答案一致",
+      "passed": true
+    },
+    {
+      "label": "动作边界：过牌、跟注、最小加注、超额、非有限值与半盲单位",
+      "passed": true
+    },
+    {
+      "label": "下注与加注区分；低于最小额仅支持剩余筹码全下",
+      "passed": true
+    },
+    {
+      "label": "必填与范围校验：知识题、理由、信心",
+      "passed": true
+    },
+    {
+      "label": "赔率分母、四舍五入容差与固定模型的决策检查",
+      "passed": true
+    },
+    {
+      "label": "策略差异和信息不足不混入客观错误；低信心、规则拦截进入回顾",
+      "passed": true
+    },
+    {
+      "label": "历史统计与最新回顾分别计算，报告保留理由并转义 Markdown",
+      "passed": true
+    }
+  ],
+  "syntax": [
+    {
+      "path": "js/ai.js",
+      "passed": true
+    },
+    {
+      "path": "js/app.js",
+      "passed": true
+    },
+    {
+      "path": "js/cards.js",
+      "passed": true
+    },
+    {
+      "path": "js/engine.js",
+      "passed": true
+    },
+    {
+      "path": "js/equity.js",
+      "passed": true
+    },
+    {
+      "path": "js/evaluator.js",
+      "passed": true
+    },
+    {
+      "path": "js/learning.js",
+      "passed": true
+    },
+    {
+      "path": "js/play-engine.js",
+      "passed": true
+    },
+    {
+      "path": "js/play-session.js",
+      "passed": true
+    },
+    {
+      "path": "js/play-view.js",
+      "passed": true
+    },
+    {
+      "path": "js/questions.js",
+      "passed": true
+    },
+    {
+      "path": "js/reports.js",
+      "passed": true
+    },
+    {
+      "path": "js/rules-view.js",
+      "passed": true
+    },
+    {
+      "path": "js/rules.js",
+      "passed": true
+    },
+    {
+      "path": "js/storage.js",
+      "passed": true
+    },
+    {
+      "path": "tests/browser.js",
+      "passed": true
+    },
+    {
+      "path": "tests/engine-tests.js",
+      "passed": true
+    },
+    {
+      "path": "tests/h1-fix-browser.js",
+      "passed": true
+    },
+    {
+      "path": "tests/run-engine.mjs",
+      "passed": true
+    },
+    {
+      "path": "tests/run-h1.mjs",
+      "passed": true
+    },
+    {
+      "path": "tests/run-p1.mjs",
+      "passed": true
+    },
+    {
+      "path": "tests/run-p2.mjs",
+      "passed": true
+    },
+    {
+      "path": "tests/run-r1.mjs",
+      "passed": true
+    }
+  ]
+}

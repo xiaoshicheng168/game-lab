@@ -1,0 +1,40 @@
+你是 Poker-Lab 的施工方，执行任务 POKER-ITER-002 · P1（仅此，不做 P2/P3/P4）。
+
+你的工作根目录就是本项目的 Poker-Lab 目录（一个纯前端 + Python 静态服务的德州扑克决策练习室）。
+
+第一步，先阅读这些文件理解现有架构：
+- js/questions.js（题库：TOPICS、POSITIONS、make、choice、numeric、strategy、openingSeats/seatsWith 等）
+- js/engine.js（availableActions/validateAction/validateDecision/evaluate/summarize 等）
+- js/app.js（视图渲染，方向筛选与统计都读 TOPICS）
+- js/reports.js（导出，读 TOPICS）
+- tests/engine-tests.js（现有测试结构，供参考，不要改已有用例的语义）
+
+然后实现 P1：新增训练方向「规则与牌型」，补齐两块内容：
+
+A. 牌型识别与大小比较（新增 topic 键建议 handRanking，中文名「规则与牌型」）：
+1. 10 种牌型识别：皇家同花顺 > 同花顺 > 四条 > 葫芦 > 同花 > 顺子 > 三条 > 两对 > 一对 > 高牌。
+2. 7 张选 5 张最强组合（2 张手牌 + 5 张公共牌，判定最强 5 张及牌型）。
+3. 同类型大小比较：对子比点数；两对先比大对再比小对；顺子比顶张；葫芦先比三条；同花/高牌逐张比。
+4. 踢脚牌 kicker：同点数对子/两对时由其余高张决定。
+建议 6 组基础+变式（约 12 题），以客观选择题为主，答案必须由规则唯一确定（无策略分歧）。
+
+B. 四轮下注流程与基础行动选项（可并入 handRanking 或另立 topic，你定结构并在 RECEIPT 说明）：
+1. 四轮下注：翻牌前 / 翻牌 / 转牌 / 河牌，各轮顺序与公共牌张数 0/3/4/5。
+2. 基础行动选项：弃牌/过牌/跟注/下注/加注各自的合法性条件（过牌仅当无需补筹码；下注仅当无人下注；加注需有人下注）。
+建议 3–4 组基础+变式。
+
+工程约束（必须遵守）：
+- 沿用 questions.js 的 make/choice/numeric/strategy 结构，新增题目走「新增对象」，不修改 V0.1 既有 18 题的 id/family/pairId，不改变 IndexedDB attempts 存储结构；历史数据不得覆盖或丢失。
+- 新方向只需把 topic 键加入 TOPICS（与中文名），app.js/reports.js 会自动读取，方向筛选与统计应自动出现新方向。
+- 牌型/下注流程题客观答案唯一；strategy 参考与客观答案一致，strategyStatus 用 aligned 或客观唯一，不引入 uncertain。
+- 不引入 Solver、不做多人/云/真钱、不改 server.py 端口与安全头。
+
+验收样例（据此自查，实现后保证这些能判对）：
+1. A♠K♠Q♠J♠10♠ = 皇家同花顺，且为最大牌型。
+2. K♥K♦2♣2♠2♥ = 葫芦（三条 2 + 一对 K）。
+3. 一对 A♦A♥7♣6♠2♦ 与 A♣A♠9♣6♥2♥ 相比，后者踢脚 9 更大。
+4. 翻牌前首轮行动顺序：UTG → HJ → CO → BTN → SB → BB（SB/BB 先贴盲、后行动，UTG 才是翻前首个行动者）；河牌公共牌为 5 张。
+
+交付：完成后在 Poker-Lab 根目录写 RECEIPT.md，包含：实际改动的文件与关键行、新增题目清单（family / id / topic / 标题 / 正确答案）、向后兼容性说明、你做了哪些自查、未决项。不要启动 HTTP 服务器，不要进入 P2/P3。
+
+边界：遇权限不足、并发写入冲突、回归失败或验收样例无法判对时，停止并如实汇报，不要扩大范围，不要修改 Poker-Lab 之外的任何文件。
